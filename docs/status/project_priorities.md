@@ -53,9 +53,9 @@ abgeschlossen (`pass`).** Freie Kontrolle und kritischer Vergleich
 bestehen bei $d=1,H=2$ an beiden vorab gewaehlten Messzeiten. Der
 fruehere technische Abbruch vor dem ersten Modellschritt zaehlt nicht.
 
-**Naechster Schritt: nur die Dimension auf 2 erhoehen.** $H=2$, Kernel,
-Rauschskala, Kopplung und Messzeiten bleiben gleich; vor einem eigenen
-Gate die 2D-Grenzvorhersage pro Koordinate festlegen. Querbewegung wird
+**[Gate I-TRANSPORT-02](../../reports/project/meta/preregistration/paper_i_critical_native_gate_2d_2026-12-12.md): nur die Dimension auf 2 erhoehen.**
+$H=2$, Kernel, Rauschskala, Kopplung und Messzeiten bleiben gleich;
+die 2D-Grenzvorhersage pro Koordinate ist vorab festgelegt. Querbewegung wird
 in diesem Zweiplatzfall durch die Innovation ermoeglicht; der
 Memory-Drift bleibt parallel zum letzten Schritt. Ein laengerer
 Speicher oder ein eigendynamisches Abbiege-Gate waere ein spaeterer,
