@@ -94,6 +94,10 @@ kubisches Vorhersageband bestehen; die ungesaettigte lineare
 Gegenrechnung liegt ausserhalb der Intervalle. Das ist eine
 numerische Pruefung eines festen Regimes, nicht des Langzeitexponenten
 oder des Grenzwerts fuer beliebige Horizonte.
+Der [Dimensionsuebertrag in 2D](../../../reports/project/meta/preregistration/paper_i_critical_native_gate_2d_2026-12-12.md#ergebnis-des-freigegebenen-aufrufs)
+besteht fuer dieselben Parameter und Messzeiten. Bei $n\varepsilon/R=4$
+liegen beide 2D-Intervalle unter den beiden 1D-Intervallen; die
+dimensionsspezifische kubische Rechnung trifft das vorab gesetzte Band.
 
 ## Abgrenzung zu unmittelbaren Vorarbeiten
 

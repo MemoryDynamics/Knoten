@@ -44,7 +44,7 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Der fachliche Zaehler fuer diese Runde steht bei **1/4**.
+Der fachliche Zaehler fuer diese Runde steht bei **2/4**.
 
 ## Naechster Pruefpunkt
 
@@ -53,21 +53,27 @@ abgeschlossen (`pass`).** Freie Kontrolle und kritischer Vergleich
 bestehen bei $d=1,H=2$ an beiden vorab gewaehlten Messzeiten. Der
 fruehere technische Abbruch vor dem ersten Modellschritt zaehlt nicht.
 
-**[Gate I-TRANSPORT-02](../../reports/project/meta/preregistration/paper_i_critical_native_gate_2d_2026-12-12.md): nur die Dimension auf 2 erhoehen.**
-$H=2$, Kernel, Rauschskala, Kopplung und Messzeiten bleiben gleich;
-die 2D-Grenzvorhersage pro Koordinate ist vorab festgelegt. Querbewegung wird
-in diesem Zweiplatzfall durch die Innovation ermoeglicht; der
-Memory-Drift bleibt parallel zum letzten Schritt. Ein laengerer
-Speicher oder ein eigendynamisches Abbiege-Gate waere ein spaeterer,
-getrennter Schritt. Ein 2D-Lauf ist noch nicht freigegeben.
+**[Gate I-TRANSPORT-02](../../reports/project/meta/preregistration/paper_i_critical_native_gate_2d_2026-12-12.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`pass`).** Bei sonst gleichen Modellparametern besteht
+auch $d=2,H=2$ die freie Kontrolle und das dimensionsspezifische
+Vorhersageband. Aus diesen Varianzen folgt kein eigenstaendiges Abbiegen.
+
+**Naechster Schritt: nur den Speicher von zwei auf drei Plaetze
+erhoehen.** Pruefbare Frage ist, ob der abgeleitete Vorzeichenwechsel
+der bedingten Querantwort auch auf nativen, selbst geschriebenen
+Historien mit Rauschen sichtbar ist. $d=2$, Gain, Kernel und Rauschskala
+bleiben gleich; die bedingt verschwindende Querdrift bei $H=2$ ist die
+Nullkontrolle.
+Vor einem Lauf Messgroesse, Replikate und Schwellen festlegen. Kein
+Umlaufclaim und kein Wechsel des Rauschmodells in diesem Schritt.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die
 lokale Erneuerung. Ein fehlerhafter P5-D-Ergebnisweg entscheidet
-keine Physik. Der native 1D-Transportabgleich betrifft ein festes
-Regime; weitergehende Transportsaetze und alle Knotenbehauptungen
-werden dadurch nicht numerisch bestaetigt. Kein Wechsel in
-Feld- oder Vektormodellvarianten aus diesem Gate.
+keine Physik. Die nativen 1D- und 2D-Transportabgleiche betreffen
+jeweils ein festes Regime; weitergehende Transportsaetze und alle
+Knotenbehauptungen werden dadurch nicht numerisch bestaetigt.
+Kein Wechsel in Feld- oder Vektormodellvarianten aus diesen Gates.
 
 ## Eine Liste
 

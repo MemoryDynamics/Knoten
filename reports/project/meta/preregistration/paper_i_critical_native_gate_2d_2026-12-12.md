@@ -1,7 +1,7 @@
 # Gate I-TRANSPORT-02: Dieselbe Transportprobe in zwei Dimensionen
 
-Stand: 2026-12-12. Praeregistriert, **nicht zur Ausfuehrung freigegeben**.
-Kein Ergebnis aus dem Grundmodell. Das [bestandene 1D-Gate](paper_i_critical_native_gate_2026-12-12.md#ergebnis-des-freigegebenen-aufrufs)
+Stand: 2026-12-12. Praeregistriert; einmal freigegeben ausgefuehrt und
+**bestanden** (siehe Ergebnis unten). Das [bestandene 1D-Gate](paper_i_critical_native_gate_2026-12-12.md#ergebnis-des-freigegebenen-aufrufs)
 ist der Ausgangspunkt. **Nur $d$ wird von 1 auf 2 geaendert.** $H=2$,
 Kernel, leerer Start, $\varepsilon/R=1/64$, Kopplungen $\eta=0,4$,
 Seed-Listen, Messzeiten, Abbruchbudget und Auswertung sind identisch.
@@ -60,3 +60,31 @@ deterministische Referenzrechnung aus. Ein nativer Aufruf braucht
 eine einmalige Freigabe und einen vorher geprueften, beschreibbaren
 Ausgabeort. Maximal fuenf Minuten auf einem CPU-Thread, nur ein Aufruf,
 kein automatischer Wiederholungsversuch, kein laengerer Speicher.
+
+## Ergebnis des freigegebenen Aufrufs
+
+**Urteil: `pass` fuer genau $d=2,H=2,\varepsilon/R=1/64$.**
+Beide Replikatgruppen mit je 2048 Seeds bestanden die freie Nullkontrolle.
+Die vier Intervalle der freien Varianz relativ zum exakten Soll liegen
+insgesamt zwischen `0.8926` und `1.1267`, innerhalb `0.85..1.15`.
+
+| $n\varepsilon/R$ | Kubische 2D-Referenz | Gruppe 1: Mittel [Intervall] | Gruppe 2: Mittel [Intervall] | Lineare Gegenprobe |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 0.21775 | 0.21071 [0.19451, 0.22692] | 0.20922 [0.19342, 0.22502] | 0.32557 |
+| 4 | 0.82812 | 0.81419 [0.75506, 0.87332] | 0.83451 [0.77717, 0.89185] | 5.30212 |
+
+Die groesste relative Mittelwertabweichung betrug 3.92 Prozent.
+Bei $t=4$ liegen beide 2D-Intervalle vollstaendig unter beiden
+archivierten 1D-Intervallen. Die ungesaettigte lineare Gegenrechnung
+liegt ausserhalb aller kritischen Intervalle. Die acht Intervalle
+wurden aus den Endpunkten ohne erneuten Lauf nachgerechnet.
+[Maschinelles Ergebnis](../../../../paper/paper_i/evidence/critical_native_gate_2d_2026-12-12/summary.json),
+[freie Endpunkte](../../../../paper/paper_i/evidence/critical_native_gate_2d_2026-12-12/free_positions.npy),
+[kritische Endpunkte](../../../../paper/paper_i/evidence/critical_native_gate_2d_2026-12-12/critical_positions.npy).
+
+**Lernpunkt:** Die zusaetzliche Dimension veraendert die kritische
+Varianz pro Koordinate in der vorhergesagten Richtung; damit ist die
+1D-Vorhersage nicht unveraendert auf 2D uebertragbar. Bei $H=2$ wurde
+dadurch keine deterministische Querantwort gezeigt. Naechster
+Einzelschritt ist die Frage nach Richtungsrueckwirkung beim dritten
+Speicherplatz, nicht ein weiterer Dimensions- oder Parameterscan.
