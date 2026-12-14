@@ -92,8 +92,9 @@ Rohantwort des Einzelumlaufs liefern, ohne dass A je erneuert wird.
 Nach starrer Ausrichtung bleiben hoechstens 0.149 Prozent der
 Rohantwort. Als explizite Gegenkontrolle behalten.
 
-**Naechster Pruefpunkt, noch kein Lauf:** Existenz einer konkreten
-Wiederkehr mit zwei erneuerten lokalen Formen und einem Kopf pruefen.
+**[Gate FIFO-PAIR-FLIP-01](../../reports/project/meta/preregistration/fifo_alternating_pair_flip_obstruction_2026-12-14.md):**
+die lokale Verdopplung des Zweipunktwechsels als einfachste
+Wiederkehr mit zwei erneuerten lokalen Formen pruefen. Kein Paarlauf.
 Ein Kandidat muss getrennte Phasen-/Formpraeparation bei gleichem
 Besuchsplan zulassen und eine B-eigene Antwort nach voller Erneuerung
 beider Spuren vorhersagen. Eine gemeinsame Bewegungsreferenz
