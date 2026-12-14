@@ -115,3 +115,47 @@ Vier-Schreibschritt Spektralradius mindestens 1.30 hat, bei negativer
 charakteristischer Ableitung. Andernfalls `inconclusive`. Ein Aufruf,
 ein CPU-Thread, hoechstens 30 Sekunden, maximal 34 eigenstaendige
 Ein-Schritt-Auswertungen; keine simulierte Zeitreihe.
+
+## Ergebnis des freigegebenen Aufrufs
+
+**`flip-obstruction-pass`.** Der festgelegte native Referenzpunkt
+liegt bei $q=0.42525849855$, $r=1.56254271739$ und
+$\eta=11.74506004295$. Der exakte Ortswechsel stimmt bis
+$4.45\times10^{-16}$, die zentrierte native Schreibableitung stimmt
+mit dem analytischen Block bis $1.96\times10^{-10}$ ueberein. Im
+Zweischritt liegt der longitudinale Flip-Multiplikator innerhalb
+$2.07\times10^{-10}$ von $-1$. Quer ergibt der **Vier-Schreibschritt**
+Spektralradius **1.35449767558**, nicht eine weitere neutrale Drehung.
+Der [Maschinenbericht](fifo_alternating_pair_flip_obstruction_2026-12-14.json)
+ist archiviert.
+
+Eine getrennte Dezimalrechnung mit 60 Stellen benutzte beim festen
+$H=4$ den expliziten Querfaktor
+$\lambda^2+[1/(1-q^2)]\lambda+q^2/(1+q^2)$ neben den neutralen
+Wurzeln $\pm1$. Sie liefert $\lambda=-1.07880901270215$ und
+$\lambda^4=1.35449767562588$. Die Differenz zur nativen Ableitung
+betraegt unter $4.28\times10^{-11}$. Dieser eine Abgleich prueft
+nicht alle Horizonte; deren Ausschluss oben ist analytisch.
+
+**Gelernt:** Ein stabiler absoluter Vierzyklus kann bei $H\ge4$
+nicht durch die lokale Verdopplung eines exakten Zweipunktwechsels
+in dieser skalaren Regel gewonnen werden. Keine Suche nach solchen
+lokalen Vierzyklen durch groessere Horizonte oder Gain-Scans.
+
+### Gezielte offene Grenze bei drei Plaetzen
+
+Hier wird kein weiterer Lauf geoeffnet. Am reinen attraktiven
+Einheitsgauss liegt die formale Resonanz fuer $H=3$ bei
+$q=e^{-1}$, $r=\sqrt2$, $\eta=1/w_2$. Fuer einen existierenden
+kollinearen Vierzyklus mit zwei internen Abstaenden $r_A,r_B$ gilt
+eine einfache notwendige Stabilitaetsbedingung. Die transversale
+Dreiplatz-Update-Matrix hat Determinante
+$c_2(n)=\eta w_2\phi(|x_n-x_{n-2}|)$. Ueber vier Writes ist der
+Determinantenfaktor $[\eta^2w_2^2\phi(r_A)\phi(r_B)]^2$.
+Translation und starre Drehung liefern zwei unabhaengige
+Vier-Schritt-Eigenvektoren mit Faktor eins (konstante und
+kollineare periodische Folge). Der Determinantenfaktor ist daher
+der verbleibende transversale Multiplikator. Ein lokal anziehender
+Kandidat muss hier strikt unter eins liegen und zusaetzlich die
+longitudinale Stabilitaet und die Form-/Praeparationskriterien
+bestehen. Das ist eine Pruefbedingung, kein Existenzbeweis.

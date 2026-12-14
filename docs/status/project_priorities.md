@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Der erste Zyklus ist mit **4/4** fachlich abgeschlossenen Gates
-kuratiert. Die zweite Runde steht bei **2/4**.
+kuratiert. Die zweite Runde steht bei **3/4**.
 
 ## Naechster Pruefpunkt
 
@@ -92,9 +92,17 @@ Rohantwort des Einzelumlaufs liefern, ohne dass A je erneuert wird.
 Nach starrer Ausrichtung bleiben hoechstens 0.149 Prozent der
 Rohantwort. Als explizite Gegenkontrolle behalten.
 
-**[Gate FIFO-PAIR-FLIP-01](../../reports/project/meta/preregistration/fifo_alternating_pair_flip_obstruction_2026-12-14.md):**
-die lokale Verdopplung des Zweipunktwechsels als einfachste
-Wiederkehr mit zwei erneuerten lokalen Formen pruefen. Kein Paarlauf.
+**[Gate FIFO-PAIR-FLIP-01](../../reports/project/meta/preregistration/fifo_alternating_pair_flip_obstruction_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`flip-obstruction-pass`).** Bei jedem endlichen
+$H\ge4$ hat die lokale Verdopplung des Zweipunktwechsels bereits am
+Resonanzpunkt eine wachsende Quermode; nativer Gaussabgleich 1.3545
+pro Vier-Schreibschritt. Kein Scan dieses Zweigs.
+
+**Naechster Pruefpunkt, noch kein Lauf:** den analytisch festen
+$H=3$-Grenzfall ohne Parametersuche auf einen kollinearen
+Vier-Schreib-Rueckkehrast pruefen. Zuerst muss die notwendige
+transversale Produktbedingung am selben Ast erfuellt sein; erst
+dann lohnt der volle Praeparationstest.
 Ein Kandidat muss getrennte Phasen-/Formpraeparation bei gleichem
 Besuchsplan zulassen und eine B-eigene Antwort nach voller Erneuerung
 beider Spuren vorhersagen. Eine gemeinsame Bewegungsreferenz
