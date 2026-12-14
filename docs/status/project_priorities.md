@@ -58,8 +58,8 @@ abgeschlossen (`pass`).** Bei sonst gleichen Modellparametern besteht
 auch $d=2,H=2$ die freie Kontrolle und das dimensionsspezifische
 Vorhersageband. Aus diesen Varianzen folgt kein eigenstaendiges Abbiegen.
 
-**Naechster Schritt: nur den Speicher von zwei auf drei Plaetze
-erhoehen.** Pruefbare Frage ist, ob der abgeleitete Vorzeichenwechsel
+**[Gate FIFO-DIRECTION-01](../../reports/project/meta/preregistration/fifo_native_transverse_gate_2026-12-14.md): nur den Speicher von zwei auf drei Plaetze erhoehen.**
+Pruefbare Frage ist, ob der abgeleitete Vorzeichenwechsel
 der bedingten Querantwort auch auf nativen, selbst geschriebenen
 Historien mit Rauschen sichtbar ist. $d=2$, Gain, Kernel und Rauschskala
 bleiben gleich; die bedingt verschwindende Querdrift bei $H=2$ ist die
