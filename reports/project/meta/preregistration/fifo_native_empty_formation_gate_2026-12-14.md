@@ -85,3 +85,36 @@ Ergebnisse: `inconclusive` mit den festen Fallzahlen. Ein technischer
 Ausfall ist kein fachlicher Abschluss. Ein Pass belegt erreichbare
 Bildung im Test, keine universelle Wahrscheinlichkeit, keine autonome
 Rauschquelle, keinen zweiten Traeger, Spin oder Wechselwirkung.
+
+## Ergebnis des freigegebenen Aufrufs
+
+**Pass:** ein regulaer beendeter Aufruf, 8/8 vorbereitete Kontrollen
+und 8/8 leere Starts bestanden. Die Leerstartpanels liefern 4/4 und
+4/4 Treffer, insgesamt drei positive und fuenf negative Drehrichtungen.
+Das ist keine Schaetzung einer Chiralitaetsasymmetrie. Die Ausgangsregel
+und die Innovationsverteilung unterscheiden die Spiegelrichtungen nicht.
+
+| Arm | Treffer | Groesstes $D_0/R$ zum akzeptierten Ziel | Bereich $\lvert\overline{\Delta\varphi}\rvert$ pro Schritt |
+|---|---:|---:|---:|
+| Vorbereitet | 8/8 | 0.000244 | 0.00790585 bis 0.00790799 |
+| Leer | 8/8 | 0.000228 | 0.00790622 bis 0.00790728 |
+
+Gemessen wurde im deklarierten letzten Fenster (3000 Updates, rund
+3.8 Umlaeufe). Der Kandidat wurde anhand einer bekannten Umlauffamilie
+fixiert; die leere Anfangspraeparation selbst enthielt weder Form
+noch Drehsinn. Die Zufallsinnovation bleibt ein Input. Kein Schluss
+auf stationaere Formation, Lebensdauer oder universelle Erfolgsrate.
+
+Der [Maschinenbericht](../../../../paper/paper_i/evidence/native_empty_formation_gate_2026-12-14/summary.json)
+und alle Positionen aus den [vorbereiteten](../../../../paper/paper_i/evidence/native_empty_formation_gate_2026-12-14/prepared_positions.npy)
+und [leeren](../../../../paper/paper_i/evidence/native_empty_formation_gate_2026-12-14/empty_positions.npy)
+Armen sind archiviert. Eine getrennte Rechnung aus den Positionsarrays
+(reelle Rotationsanpassung und Winkel per Determinante/Skalarprodukt)
+reproduzierte alle 16 Entscheidungen. An 112 Stichproben wurden Updates
+aus Historie und gesetzter Innovation separat rekonstruiert; groesster
+absoluter Positionsfehler unter $4.45\times10^{-16}$.
+
+**Gelernt:** Ein einzelner freier Umlauf ist in diesem festen
+klassischen Regime ohne Anfangsspur erreichbar. Die naechste Huerde
+sind zwei getrennt praeparierbare und lokal erneuerte Traeger im
+selben System, nicht ein weiterer Einzelumlauf.

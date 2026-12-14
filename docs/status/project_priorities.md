@@ -44,7 +44,8 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Der fachliche Zaehler fuer diese Runde steht bei **3/4**.
+Der erste Zyklus ist mit **4/4** fachlich abgeschlossenen Gates
+kuratiert. Die naechste Runde beginnt bei **0/4**.
 
 ## Naechster Pruefpunkt
 
@@ -63,19 +64,37 @@ abgeschlossen (`pass`).** Die bedingte Gegenreaktion tritt auch auf
 nativ geschriebenen, verrauschten Historien auf; das ist kein Nachweis
 eines eigenstaendigen Umlaufs.
 
-**[Gate FIFO-FORMATION-01](../../reports/project/meta/preregistration/fifo_native_empty_formation_gate_2026-12-14.md): L3-Umlauf ohne Anfangsspur.**
-P3 und N0 testen vorbereitete Historien; ein freier L3-Umlauf aus
-leerem FIFO bleibt offen. Der feste Kandidat und das Rauschen bleiben
-in beiden Armen identisch, geaendert wird nur die Ausgangshistorie.
-Die vorbereitete Kontrolle muss zuerst bestehen. Kein Horizontscan
-und kein weiteres Gate vor Abschluss und Kuration.
+**[Gate FIFO-FORMATION-01](../../reports/project/meta/preregistration/fifo_native_empty_formation_gate_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`pass`).** 8/8 Leerstarts schreiben selbst eine freie
+L3-Umlaufspur und bestehen den Form- und Drehvergleich ueber ein
+Fenster von mehr als einer vollen FIFO-Erneuerung; beide Drehsinne
+sind vertreten. 8/8 gepaarte positive Kontrollen bestehen.
+Das stuetzt einen Einzeltraeger, keinen Zwei-Traeger-Claim.
+
+### Kuration nach vier Gates
+
+| Befund | Behalten | Nicht als Folgegate wiederholen |
+| --- | --- | --- |
+| Transport 1D und 2D | Nativer Abgleich des kritischen Transportregimes als Paper-I-Kontrolle | Weitere Dimensionen ohne neue Transportvorhersage; kein Uebertrag auf L3 |
+| Richtung | Dritter Speicherplatz im reinen Repulsionsmodell liefert bedingte Gegenreaktion | Horizontscan fuer rauschfreie geschlossene Bahnen bei strikter Repulsion |
+| Formation | Festes L3-Regime erreicht ohne Anfangsspur einen selbst erneuerten Einzelumlauf | Mehr Einzelumlauf-Seeds, mehr Dimensionen oder andere Kernel nur zur Bestaetigung desselben Claims |
+
+**Naechster Pruefpunkt, noch kein Lauf:** den nativen L3-Umlauf als
+Einzelkontrolle behalten. Fuer die Paarfrage zuerst zwei konkrete
+Praeparationen im selben unveraenderten Zustand angeben, bei denen
+eine A-Variation weder Bs Anfangsspur noch dessen Schreibbesuche
+einfach mitvariiert. Vorab angeben, welche spaetere B-Abweichung
+gegen eine unabhaengige L3-Kopie und eine reine Besuchskontrolle
+unterscheidbar waere. Zwei separat gestartete L3-Kopien sind nur
+die Nullkontrolle. Ohne solche Abbildungen kein neuer Paarlauf und
+keine implizite Einfuehrung eines Feldes oder zweiten Schreibers.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die
 lokale Erneuerung. Ein fehlerhafter P5-D-Ergebnisweg entscheidet
 keine Physik. Die nativen 1D- und 2D-Transportabgleiche betreffen
-jeweils ein festes Regime; weitergehende Transportsaetze und alle
-Knotenbehauptungen werden dadurch nicht numerisch bestaetigt.
+jeweils ein festes Regime; weitergehende Transportsaetze und Aussagen
+zur Knotenbildung werden durch diese Transportgates nicht gestuetzt.
 Kein Wechsel in Feld- oder Vektormodellvarianten aus diesen Gates.
 
 ## Eine Liste
