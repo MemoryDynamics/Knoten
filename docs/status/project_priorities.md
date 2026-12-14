@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Der erste Zyklus ist mit **4/4** fachlich abgeschlossenen Gates
-kuratiert. Die zweite Runde steht bei **1/4**.
+kuratiert. Die zweite Runde steht bei **2/4**.
 
 ## Naechster Pruefpunkt
 
@@ -85,18 +85,21 @@ bleiben auch unter idealer Zuteilung hoechstens 57.69 Prozent des
 gemeinsamen lokalen L3-Antriebs. Kein Nachweis gegen neu entstehende
 Paarformen, Aenderung der Zeitordnung oder starken Fremdantrieb.
 
-**[Gate FIFO-PAIR-ECHO-01](../../reports/project/meta/preregistration/fifo_l3_expired_mark_echo_2026-12-14.md):**
-Gegenkontrolle fuer einen Wiederkehrtest in lokaler Besuchszeit.
-Pruefe am Einzelumlauf, ob eine alte Marke nach ihrem Verfall ein
-Rohsignal hinterlaesst, obwohl A nie erneuert wird. Kein Paarlauf.
-Fuer den darauf folgenden Paarvergleich gilt:
-Die getrennten Praeparationen sollen die lokale Phase oder Form
-variieren, nicht nur den Besuchsplan. Der B-Readout muss diese
-Unterscheidung nach kompletter Erneuerung seiner alten Ablagen noch
-tragen. Gegenproben bleiben gleiche Besuchszeiten ohne Formantwort
-und zwei unabhaengige L3-Kopien. Ohne Kandidaten fuer diese Rueckkehr
-kein Paarlauf und keine implizite Einfuehrung eines zweiten Schreibers
-oder eines Feldes.
+**[Gate FIFO-PAIR-ECHO-01](../../reports/project/meta/preregistration/fifo_l3_expired_mark_echo_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`rigid-echo-counterexample-pass`).** Gleiche B-Besuche
+und volle B-Erneuerung koennen trotzdem eine lage-/phasenverschobene
+Rohantwort des Einzelumlaufs liefern, ohne dass A je erneuert wird.
+Nach starrer Ausrichtung bleiben hoechstens 0.149 Prozent der
+Rohantwort. Als explizite Gegenkontrolle behalten.
+
+**Naechster Pruefpunkt, noch kein Lauf:** Existenz einer konkreten
+Wiederkehr mit zwei erneuerten lokalen Formen und einem Kopf pruefen.
+Ein Kandidat muss getrennte Phasen-/Formpraeparation bei gleichem
+Besuchsplan zulassen und eine B-eigene Antwort nach voller Erneuerung
+beider Spuren vorhersagen. Eine gemeinsame Bewegungsreferenz
+entfernen, aber keine relative Phase durch getrenntes Ausrichten
+wegdefinieren. Ohne Kandidaten kein Paarlauf und keine implizite
+Einfuehrung eines zweiten Schreibers oder eines Feldes.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

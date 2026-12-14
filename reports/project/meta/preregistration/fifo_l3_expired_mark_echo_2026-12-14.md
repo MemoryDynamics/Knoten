@@ -72,3 +72,37 @@ als hinreichenden Paarindikator. Fuer den eigentlichen Wiederkehrtest
 sind deshalb die Erneuerung **beider** lokalen Traeger und eine
 gemeinsam bewegungsbereinigte relative Phase oder Form notwendig.
 Ein Negativ- oder unklarer Befund entscheidet nur diese Gegenkontrolle.
+
+## Ergebnis des freigegebenen Aufrufs
+
+**`rigid-echo-counterexample-pass`.** Beide Seed-Paare und alle acht
+Auslesepunkte bestehen. Die Arme schreiben nach dem Eingriff
+ausschliesslich in B; A wird nie erneuert. Der erste Kontrast hat
+Betrag $6.7874\times10^{-10}$ in nativen Positionseinheiten, mit
+maximal $2.02\times10^{-16}$ Abweichung von der Vorhersage. Zum
+fruehesten Auslesepunkt nach 2400 Updates ist jeder alte Slot ersetzt.
+
+Der rohe B-Abstand betraegt ueber die acht Auslesepunkte 88.26 bis
+134.06 Prozent des Impulsbetrags. Nach Abzug von Translation und
+eigentlich starrer Rotation bleiben **0.015 bis 0.149 Prozent** des
+rohen Abstands. Das ist eine ueberwiegend starre Lage- und
+Phasenverschiebung desselben Umlaufs, kein nachgewiesener zweiter
+Formmodus. Die Absolutamplitude ist klein; der Befund beansprucht
+keine grosse oder dauerhaft messbare physikalische Antwort.
+
+[Maschinenbericht](../../../dynamics/rotation/native_expired_mark_echo_2026-12-14/summary.json)
+und [vollstaendige Positionen](../../../dynamics/rotation/native_expired_mark_echo_2026-12-14/positions.npy)
+sind archiviert. Eine getrennte Rechnung aus den Positionsarrays
+rekonstruierte alle acht Entscheidungen, mit einer reellen
+Rotationsanpassung und direkter Doppelgauss-Auswertung. An 20
+Stichproben nachgerechnete Writes weichen absolut um weniger als
+$4.45\times10^{-16}$ ab. Kein weiterer Aufruf.
+
+**Gelernt:** Selbst dieselben B-Besuche und volle FIFO-Erneuerung
+koennen eine reine Lage-/Phasenantwort als vermeintliche Paarkopplung
+erscheinen lassen. Im Paarvergleich muss es eine gemeinsame
+Bewegungsreferenz geben; getrenntes Ausrichten jeder Region
+koennte echte relative Phasen loeschen. Ein gemeinsamer Rest allein
+belegt auch noch kein A-auf-B-Signal: Die B-eigene Antwort bei fixer
+B-Praeparation muss gesondert sichtbar sein, und beide Traeger muessen
+sich weiterhin lokal erneuern.
