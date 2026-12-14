@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Der erste Zyklus ist mit **4/4** fachlich abgeschlossenen Gates
-kuratiert. Die naechste Runde beginnt bei **0/4**.
+kuratiert. Die zweite Runde steht bei **1/4**.
 
 ## Naechster Pruefpunkt
 
@@ -79,17 +79,21 @@ Das stuetzt einen Einzeltraeger, keinen Zwei-Traeger-Claim.
 | Richtung | Dritter Speicherplatz im reinen Repulsionsmodell liefert bedingte Gegenreaktion | Horizontscan fuer rauschfreie geschlossene Bahnen bei strikter Repulsion |
 | Formation | Festes L3-Regime erreicht ohne Anfangsspur einen selbst erneuerten Einzelumlauf | Mehr Einzelumlauf-Seeds, mehr Dimensionen oder andere Kernel nur zur Bestaetigung desselben Claims |
 
-**[Gate FIFO-PAIR-BUDGET-01](../../reports/project/meta/preregistration/fifo_l3_shared_age_budget_2026-12-14.md):**
-vor einem Paarlauf den einfachen Uebertrag zweier L3-Historien auf
-einen FIFO-Slot pro Alter pruefen. Nur archivierte Leerstarts werden
-ausgewertet. Fuer die Paarfrage danach zwei konkrete
-Praeparationen im selben unveraenderten Zustand angeben, bei denen
-eine A-Variation weder Bs Anfangsspur noch dessen Schreibbesuche
-einfach mitvariiert. Vorab angeben, welche spaetere B-Abweichung
-gegen eine unabhaengige L3-Kopie und eine reine Besuchskontrolle
-unterscheidbar waere. Zwei separat gestartete L3-Kopien sind nur
-die Nullkontrolle. Ohne solche Abbildungen kein neuer Paarlauf und
-keine implizite Einfuehrung eines Feldes oder zweiten Schreibers.
+**[Gate FIFO-PAIR-BUDGET-01](../../reports/project/meta/preregistration/fifo_l3_shared_age_budget_2026-12-14.md#ergebnis-des-freigegebenen-archivabgleichs)
+abgeschlossen (`allocation-obstruction-pass`).** Bei gleicher Uhr
+bleiben auch unter idealer Zuteilung hoechstens 57.69 Prozent des
+gemeinsamen lokalen L3-Antriebs. Kein Nachweis gegen neu entstehende
+Paarformen, Aenderung der Zeitordnung oder starken Fremdantrieb.
+
+**Naechster Pruefpunkt, noch kein Lauf:** einen Wiederkehrtest in
+lokaler Besuchszeit statt zweier gleich getakteter Umlaeufe ableiten.
+Die getrennten Praeparationen sollen die lokale Phase oder Form
+variieren, nicht nur den Besuchsplan. Der B-Readout muss diese
+Unterscheidung nach kompletter Erneuerung seiner alten Ablagen noch
+tragen. Gegenproben bleiben gleiche Besuchszeiten ohne Formantwort
+und zwei unabhaengige L3-Kopien. Ohne Kandidaten fuer diese Rueckkehr
+kein Paarlauf und keine implizite Einfuehrung eines zweiten Schreibers
+oder eines Feldes.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

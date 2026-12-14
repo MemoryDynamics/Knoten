@@ -79,3 +79,31 @@ Vergleich zeigt [Arbelaiz, Oza und Bush (2018)](https://doi.org/10.1103/PhysRevF
 ein gebundenes Paar mit zwei physisch vorhandenen Schreibern im selben
 Wellenmedium und angepasster Stossphase. Das ist kein Paarbeweis fuer
 einen einzigen FIFO-Schreibkopf.
+
+## Ergebnis des freigegebenen Archivabgleichs
+
+**`allocation-obstruction-pass`.** Alle 24 Vollhistorien-Reads bestehen
+die Positivkontrolle; groesster Abgleichfehler unter $3.70\times10^{-16}$.
+Der theoretisch beste gemeinsame lokale Antrieb erreicht in den
+zwoelf Paarmessungen nur **57.65 bis 57.69 Prozent** der Summe der zwei
+Referenzantriebe. Mindestens eines der beiden Templates verliert
+damit an jedem dieser Messpunkte mehr als 42 Prozent seines lokalen
+Antriebs. Der zusammen fehlende Anteil betraegt je Update zwischen
+0.0063214 und 0.0063274 in den nativen Verschiebungseinheiten. Ein
+unveraendertes Paar muesste ihn mindestens ueber fremde oder andere
+Writes ergaenzen; gemessen wurde ein solcher Zusatz nicht.
+
+Der [Maschinenbericht](fifo_l3_shared_age_budget_2026-12-14.json)
+enthaelt alle zwoelf Zeilen. Eine getrennte Rechnung aus den rohen
+Positionen verwendete den radialen Doppelgaussfaktor direkt und
+konstruierte die maximierende Zuteilung. Sie reproduzierte alle
+Zeilen bis auf weniger als $10^{-14}$. Kein neuer Bahnlauf und keine
+Auswahl auf Basis der beobachteten Paarantwort.
+
+**Gelernt:** Selbst ohne Reisezeit scheitert die einfachste Paaridee,
+zwei unmodifizierte L3-Umlaeufe auf derselben Uhr. Die naechste native
+Moeglichkeit ist ein wirklich anders getakteter Wiederbesuchszyklus.
+Er muss einen lokalen Rueckkehrzustand angeben, der nach vollstaendiger
+Erneuerung der alten Ablagen noch praeparationsspezifisch bleibt.
+Allein ein Ortswechsel oder ein in den Simulator eingesetzter
+zweiter Schreiber waere kein Test dieser Moeglichkeit.
