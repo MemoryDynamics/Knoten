@@ -98,11 +98,10 @@ $H\ge4$ hat die lokale Verdopplung des Zweipunktwechsels bereits am
 Resonanzpunkt eine wachsende Quermode; nativer Gaussabgleich 1.3545
 pro Vier-Schreibschritt. Kein Scan dieses Zweigs.
 
-**Naechster Pruefpunkt, noch kein Lauf:** den analytisch festen
-$H=3$-Grenzfall ohne Parametersuche auf einen kollinearen
-Vier-Schreib-Rueckkehrast pruefen. Zuerst muss die notwendige
-transversale Produktbedingung am selben Ast erfuellt sein; erst
-dann lohnt der volle Praeparationstest.
+**[Gate FIFO-PAIR-H3-01](../../reports/project/meta/preregistration/fifo_alternating_pair_three_slot_branch_2026-12-14.md):**
+den festen $H=3$-Grenzfall auf einen kollinearen Vier-Schreib-Ast
+pruefen. Analytisch festgelegte Rueckkehr und native Gegenrechnung,
+kein Paarlauf oder Parameterscan.
 Ein Kandidat muss getrennte Phasen-/Formpraeparation bei gleichem
 Besuchsplan zulassen und eine B-eigene Antwort nach voller Erneuerung
 beider Spuren vorhersagen. Eine gemeinsame Bewegungsreferenz
