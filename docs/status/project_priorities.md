@@ -85,8 +85,11 @@ bleiben auch unter idealer Zuteilung hoechstens 57.69 Prozent des
 gemeinsamen lokalen L3-Antriebs. Kein Nachweis gegen neu entstehende
 Paarformen, Aenderung der Zeitordnung oder starken Fremdantrieb.
 
-**Naechster Pruefpunkt, noch kein Lauf:** einen Wiederkehrtest in
-lokaler Besuchszeit statt zweier gleich getakteter Umlaeufe ableiten.
+**[Gate FIFO-PAIR-ECHO-01](../../reports/project/meta/preregistration/fifo_l3_expired_mark_echo_2026-12-14.md):**
+Gegenkontrolle fuer einen Wiederkehrtest in lokaler Besuchszeit.
+Pruefe am Einzelumlauf, ob eine alte Marke nach ihrem Verfall ein
+Rohsignal hinterlaesst, obwohl A nie erneuert wird. Kein Paarlauf.
+Fuer den darauf folgenden Paarvergleich gilt:
 Die getrennten Praeparationen sollen die lokale Phase oder Form
 variieren, nicht nur den Besuchsplan. Der B-Readout muss diese
 Unterscheidung nach kompletter Erneuerung seiner alten Ablagen noch
