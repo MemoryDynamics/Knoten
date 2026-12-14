@@ -63,14 +63,12 @@ abgeschlossen (`pass`).** Die bedingte Gegenreaktion tritt auch auf
 nativ geschriebenen, verrauschten Historien auf; das ist kein Nachweis
 eines eigenstaendigen Umlaufs.
 
-**Naechste Entscheidung: Formationsluecke statt Horizontscan.**
-Strikte Repulsion schliesst nichtkonstante rauschfreie periodische
-Bahnen im Grundupdate unabhaengig von $H$ aus. Zuerst bei den
-archivierten gemischten Kernen pruefen, welche Grenze zwischen
-vorbereitetem Umlauf und eigenstaendiger Formation noch nicht getestet
-ist. Ein viertes Gate nur oeffnen, wenn es diese Grenze mit einem
-festen Kandidaten und einer eindeutigen Gegenprobe prueft; sonst
-vorzeitig kuratieren. Kein weiterer Lauf ist hiermit geoeffnet.
+**[Gate FIFO-FORMATION-01](../../reports/project/meta/preregistration/fifo_native_empty_formation_gate_2026-12-14.md): L3-Umlauf ohne Anfangsspur.**
+P3 und N0 testen vorbereitete Historien; ein freier L3-Umlauf aus
+leerem FIFO bleibt offen. Der feste Kandidat und das Rauschen bleiben
+in beiden Armen identisch, geaendert wird nur die Ausgangshistorie.
+Die vorbereitete Kontrolle muss zuerst bestehen. Kein Horizontscan
+und kein weiteres Gate vor Abschluss und Kuration.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die
