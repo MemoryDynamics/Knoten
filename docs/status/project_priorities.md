@@ -1,6 +1,6 @@
 # Projektprioritaeten
 
-Stand: 2026-12-12. Diese Seite enthaelt die einzige aktive
+Stand: 2026-12-14. Diese Seite enthaelt die einzige aktive
 Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
 [aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
 Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
@@ -44,7 +44,7 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Der fachliche Zaehler fuer diese Runde steht bei **2/4**.
+Der fachliche Zaehler fuer diese Runde steht bei **3/4**.
 
 ## Naechster Pruefpunkt
 
@@ -58,14 +58,19 @@ abgeschlossen (`pass`).** Bei sonst gleichen Modellparametern besteht
 auch $d=2,H=2$ die freie Kontrolle und das dimensionsspezifische
 Vorhersageband. Aus diesen Varianzen folgt kein eigenstaendiges Abbiegen.
 
-**[Gate FIFO-DIRECTION-01](../../reports/project/meta/preregistration/fifo_native_transverse_gate_2026-12-14.md): nur den Speicher von zwei auf drei Plaetze erhoehen.**
-Pruefbare Frage ist, ob der abgeleitete Vorzeichenwechsel
-der bedingten Querantwort auch auf nativen, selbst geschriebenen
-Historien mit Rauschen sichtbar ist. $d=2$, Gain, Kernel und Rauschskala
-bleiben gleich; die bedingt verschwindende Querdrift bei $H=2$ ist die
-Nullkontrolle.
-Vor einem Lauf Messgroesse, Replikate und Schwellen festlegen. Kein
-Umlaufclaim und kein Wechsel des Rauschmodells in diesem Schritt.
+**[Gate FIFO-DIRECTION-01](../../reports/project/meta/preregistration/fifo_native_transverse_gate_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`pass`).** Die bedingte Gegenreaktion tritt auch auf
+nativ geschriebenen, verrauschten Historien auf; das ist kein Nachweis
+eines eigenstaendigen Umlaufs.
+
+**Naechste Entscheidung: Formationsluecke statt Horizontscan.**
+Strikte Repulsion schliesst nichtkonstante rauschfreie periodische
+Bahnen im Grundupdate unabhaengig von $H$ aus. Zuerst bei den
+archivierten gemischten Kernen pruefen, welche Grenze zwischen
+vorbereitetem Umlauf und eigenstaendiger Formation noch nicht getestet
+ist. Ein viertes Gate nur oeffnen, wenn es diese Grenze mit einem
+festen Kandidaten und einer eindeutigen Gegenprobe prueft; sonst
+vorzeitig kuratieren. Kein weiterer Lauf ist hiermit geoeffnet.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

@@ -64,3 +64,52 @@ die Querantwort an real geschriebenen Historien, nicht die Entstehung
 eines eigenstaendigen gleichsinnigen Umlaufs. Ein Fail ist zuerst als
 Widerspruch zwischen Messung, Implementierung und Vorhersage zu
 klaeren, nicht als Ausloeser fuer eine Parametersuche.
+
+## Ergebnis des freigegebenen Aufrufs
+
+**Pass.** Ein regulaer beendeter Aufruf, zuerst $H=2$, dann $H=3$;
+kein erneuter Lauf. Beide Gruppen enthalten je 8192 Bahnen pro Arm.
+Die gemeinsame 95-Prozent-Absicherung bezieht sich auf die vier
+vorab definierten bedingten Intervalle.
+
+| Horizont | Seed-Gruppe | $\hat\beta$ | Intervall |
+|---|---:|---:|---:|
+| $H=2$ | 130000 | -0.01026 | [-0.06729, 0.04676] |
+| $H=2$ | 160000 | -0.00378 | [-0.06171, 0.05415] |
+| $H=3$ | 130000 | -0.98729 | [-1.18523, -0.78935] |
+| $H=3$ | 160000 | -0.93344 | [-1.13355, -0.73334] |
+
+Der [Maschinenbericht](../../../../paper/paper_i/evidence/native_transverse_gate_2026-12-14/summary.json)
+und die Positionen fuer [H=2](../../../../paper/paper_i/evidence/native_transverse_gate_2026-12-14/h2_positions.npy)
+und [H=3](../../../../paper/paper_i/evidence/native_transverse_gate_2026-12-14/h3_positions.npy)
+sind archiviert. Eine getrennte Rechnung aus den Positionsarrays
+(Normalprojektion, `math.fsum` und Normalquantil per Bisektion)
+rekonstruierte alle vier Schaetzungen, Intervalle und die Entscheidung.
+
+**Gelernt:** Selbst geschriebene Historien tragen die vorhergesagte
+bedingte Gegenreaktion. Das ist eine lokale Driftmessung bei einem
+festen Rauschgesetz, keine Messung von Drehsinnpersistenz, spontaner
+Formation oder einer physikalischen Rauschquelle.
+
+### Analytische Grenze fuer die Wahl des Folgegates
+
+Diese Folgerung ist kein weiteres numerisches Gateresultat. In der
+rauschfreien, strikt repulsiven Regel hat jedes Update die Form
+$\Delta x=\sum_{j=1}^{H-1} c_j(x-y_j)$ mit $c_j>0$ fuer belegte
+Ablagen; $y_j$ ist eine fruehere Position. In einer nichtkonstanten
+periodischen Bahn mit $H\ge 2$ waehle einen Punkt $x$ mit maximalem
+Abstand zu einem festen Zentrum $o$, dessen Vorgaenger verschieden
+ist. Ein solcher Punkt existiert: Andernfalls wuerden rueckwaerts
+alle Punkte mit dem gewaehlten Maximalpunkt zusammenfallen.
+Jede Ablage auf der periodischen Bahn erfuellt dann
+
+$$
+2(x-o)\cdot(x-y_j)=\|x-o\|^2-\|y_j-o\|^2+\|x-y_j\|^2\geq 0.
+$$
+
+Der direkte Vorgaenger liefert strikt mehr als null. Also ist
+$\|x+\Delta x-o\|^2-\|x-o\|^2=2(x-o)\cdot\Delta x+\|\Delta x\|^2>0$,
+im Widerspruch zur Maximalitaet. Bloss mehr Speicher kann in dieser
+Klasse keine nichtkonstante rauschfreie periodische Bahn liefern.
+Das Argument gilt nicht fuer gemischte Kerne, verrauschte Pfade oder
+Kohaerenz in einem mitwandernden System.
