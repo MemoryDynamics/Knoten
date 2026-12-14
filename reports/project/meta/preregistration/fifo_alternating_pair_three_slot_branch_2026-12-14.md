@@ -94,3 +94,25 @@ bis $10^{-8}$ mit $e^{(a-b)^2}$ uebereinstimmt und mindestens
 $1.025$ betraegt; andernfalls `inconclusive`. Ein Pass stuetzt
 den instabilen einseitigen Ast und schliesst keine anderen
 Paararchitekturen aus. Er ist kein Paar- oder Stabilitaetspass.
+
+## Ergebnis des freigegebenen Aufrufs
+
+**`one-sided-branch-pass`.** Der native Viererwechsel schreibt
+$(0,1.50358215,0,1.32669013)$ bei $q=0.37173609$ und
+$\eta=11.69992651$. Der groesste Write-Fehler liegt unter
+$2.23\times10^{-16}$, die Abweichung der zwei neutralen
+Quermultiplikatoren von eins unter $2.57\times10^{-10}$. Der
+nichtneutrale Querfaktor betraegt **1.03178548851** im nativen
+Vier-Schreibschritt, gegen $1.03178548877$ aus dem Produkt.
+
+Der [Maschinenbericht](fifo_alternating_pair_three_slot_branch_2026-12-14.json)
+ist archiviert. Eine getrennte Rechnung mit 60 Dezimalstellen
+rekonstruierte die vier exakten Writes und den Produktfaktor
+aus dem radialen Kraftprofil. Der Abstand zum nativen Faktor
+ist kleiner als $2.67\times10^{-10}$. Kein weiterer nativer Aufruf.
+
+**Gelernt:** Bei der lokalen kollinearen Verdopplung am Drei-Platz-
+Gauss-Referenzfall erhaelt man keinen stabilen, beidseitig
+ausgedehnten Traeger. Dies schliesst zusammen mit dem Flip-Gate
+den untersuchten kurzen lokalen Zugang, nicht das gesamte
+Ein-Schreiber-Modell und nicht beliebige Paarbildung.

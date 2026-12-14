@@ -107,6 +107,35 @@ Form. Die Paarrelation bleibt dabei ein Input.
 
 ## Drei unterschiedliche Wege
 
+### Entscheidung nach den Paar-Gates
+
+Stand: 2026-12-14. Die zweite Runde ist [kuratiert](project_priorities.md#kuration-der-paar-gates).
+Der [L3-Umlauf aus leerem FIFO](../../reports/project/meta/preregistration/fifo_native_empty_formation_gate_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+bleibt als nachgewiesene Einzelkontrolle. Weder das Aufteilen
+derselben Altersplaetze noch die lokale Periodenverdopplung liefert
+einen tragfaehigen Paarkandidaten; eine Rohantwort nach Erneuerung
+kann ein Echo der gemeinsamen Bahn sein. Damit ist kein allgemeiner
+Unmoeglichkeitssatz fuer Weg A gewonnen. Ohne konkreten neuen
+Mechanismus ist ein weiterer Geometrie- oder Parameterscan aber
+keine Entscheidung zwischen A, B und C.
+
+Die offene Autorenentscheidung ist, ob der Nachweis zweier Traeger
+weiter ausschliesslich innerhalb der bestehenden Ein-Schreiber-Regel
+gesucht oder parallel eine minimale explizite Erweiterung als
+klassische Referenz zugelassen wird. In beiden Faellen ist der erste
+Vergleich derselbe: B bei festgehaltener eigener Praeparation und
+Transportkontrolle, eine A-Variation und eine B-eigene Zustandsantwort
+nach Erneuerung beider Traeger. Ein nur berechneter Kraftwert in B
+oder das Ankommen des Schreibers ist kein zweiter Traeger. Bei einer
+Erweiterung muss ihr neuer Zustand getrennt vom FIFO messbar sein;
+der [Vorlaeufer mit ruhendem Empfaenger](../../reports/reference/sine_gordon_rest_receiver_2026-12-12.md)
+ist eine Positivkontrolle, keine Wahl einer Mikrodynamik. Erst ein
+kausal und bilanziell definierter Kanal waere ein Ausgangspunkt fuer
+staerkere Tests. Paper I bleibt davon unabhaengig; weder Gravitation
+noch Quantenstruktur wird aus einem klassischen Antworttest gefolgert.
+
+### Optionen
+
 | Weg | Was bleibt / kommt hinzu? | Erstes entscheidendes Ergebnis | Gegenbefund und Konsequenz |
 | --- | --- | --- | --- |
 | A: bestehende Regel ausschoepfen | Einzelprozess, skalare Memory, vorhandene Geometrie und Noise bleiben Inputs. Keine neue Kreuzkopplung, Messregel oder Feldgleichung. | Eine konkrete Abbildung des vollen Zustands auf zwei Teilsysteme, deren Praeparation, Einstellungen und Readouts; Informationszugriff nach der Messwahl explizit. Dieselbe Regel muss diese Beschreibung tragen. | Fehlt die Abbildung, bleibt die II-/III-Deutung unbestimmt. Ist sie Bell-lokal bei unabhaengiger Messwahl, kann sie die betreffenden Quantenkorrelationen nicht liefern. Das beendet diesen Anspruch fuer die betreffende Abbildung, nicht alle klassischen Anwendungen oder jede denkbare andere Abbildung. |
