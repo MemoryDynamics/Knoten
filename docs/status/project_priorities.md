@@ -113,8 +113,11 @@ quer instabil (nativ 1.03178549 pro Vier-Schreibschritt).
 | Echo | Gemeinsame Orts-/Phasenantwort als native Nullkontrolle | Rohantwort nach Erneuerung oder gleiche Besuchszeiten als Paarbeleg |
 | Flip $H\ge4$ und Grenzfall $H=3$ | Analytische Stabilitaetstests vor Praeparationslaeufen | Weitere lokale Zwei-zu-Vier-Scans ohne neuen Mechanismus |
 
-**Naechster Pruefpunkt:** eine [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
-vorbereiten. Der native L3-Umlauf bleibt die Einzelkontrolle. Fuer
+**[Gate ARCH-RECEIVER-CAL-01](../../reports/project/meta/preregistration/shared_memory_receiver_calibration_2026-12-14.md):**
+die [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
+durch einen Abgleich des einlaufenden Signals vorbereiten. Nur die
+bestehende Feldreferenz und ihre Sofortkontrolle vergleichen, kein
+neues Modell und kein Paarlauf. Der native L3-Umlauf bleibt die Einzelkontrolle. Fuer
 einen Fortschritt Richtung Wechselwirkung zuerst einen konkreten
 lokal erneuerten Empfaenger B und einen kausal unterscheidbaren
 A-Eingriff benennen. Ist dafuer ein zweiter Schreiber, ein Feld
