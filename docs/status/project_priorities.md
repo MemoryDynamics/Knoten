@@ -119,9 +119,10 @@ profilabgeglichene Sofortkontrolle hat eine andere Wellenfront;
 gleiche einlaufende Feldspur transportiert auch unterschiedlich
 viel Energie. Das gilt bereits ohne B, nicht erst beim Empfaenger.
 
-**Naechster Pruefpunkt, kein Lauf:** den Sender-ohne-B-Vergleich
-mit Flussnormierung in einem gemeinsamen propagierenden Band
-und einer konkreten Nachlaufgroesse von B spezifizieren. Die
+**[Gate ARCH-RECEIVER-MOMENT-01](../../reports/project/meta/preregistration/shared_memory_receiver_moment_null_2026-12-14.md):**
+vor einem Feldlauf pruefen, welche Nachlaufprojektion der
+flussnormierte, bandbegrenzte Puls am isolierten B-Kern traegt.
+Nur analytischer Vergleich und Rechenkontrolle, kein Paarlauf. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt davon getrennt. Der native L3-Umlauf ist Einzelkontrolle;
 neue Felder, Schreiber oder Ausleseregeln bleiben deklarierte
