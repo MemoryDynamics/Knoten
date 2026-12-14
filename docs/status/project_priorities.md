@@ -44,9 +44,9 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Beide bisherigen Zyklen sind mit jeweils **4/4** fachlich
-abgeschlossenen Gates kuratiert. Die naechste Runde beginnt bei
-**0/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+Die ersten beiden Zyklen sind mit jeweils **4/4** fachlich
+abgeschlossenen Gates kuratiert. Die Architekturrunde steht bei
+**1/4**; derzeit ist kein neuer Modelllauf geoeffnet.
 
 ## Naechster Pruefpunkt
 
@@ -113,17 +113,19 @@ quer instabil (nativ 1.03178549 pro Vier-Schreibschritt).
 | Echo | Gemeinsame Orts-/Phasenantwort als native Nullkontrolle | Rohantwort nach Erneuerung oder gleiche Besuchszeiten als Paarbeleg |
 | Flip $H\ge4$ und Grenzfall $H=3$ | Analytische Stabilitaetstests vor Praeparationslaeufen | Weitere lokale Zwei-zu-Vier-Scans ohne neuen Mechanismus |
 
-**[Gate ARCH-RECEIVER-CAL-01](../../reports/project/meta/preregistration/shared_memory_receiver_calibration_2026-12-14.md):**
-die [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
-durch einen Abgleich des einlaufenden Signals vorbereiten. Nur die
-bestehende Feldreferenz und ihre Sofortkontrolle vergleichen, kein
-neues Modell und kein Paarlauf. Der native L3-Umlauf bleibt die Einzelkontrolle. Fuer
-einen Fortschritt Richtung Wechselwirkung zuerst einen konkreten
-lokal erneuerten Empfaenger B und einen kausal unterscheidbaren
-A-Eingriff benennen. Ist dafuer ein zweiter Schreiber, ein Feld
-oder eine neue Ausleseregel noetig, muss das als Modellannahme
-offengelegt werden, nicht als bisherige Emergenz. Kein neuer Lauf
-vor einem solchen unterscheidenden Vertrag.
+**[Gate ARCH-RECEIVER-CAL-01](../../reports/project/meta/preregistration/shared_memory_receiver_calibration_2026-12-14.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`vacuum-calibration-obstruction-pass`).** Die
+profilabgeglichene Sofortkontrolle hat eine andere Wellenfront;
+gleiche einlaufende Feldspur transportiert auch unterschiedlich
+viel Energie. Das gilt bereits ohne B, nicht erst beim Empfaenger.
+
+**Naechster Pruefpunkt, kein Lauf:** den Sender-ohne-B-Vergleich
+mit Flussnormierung in einem gemeinsamen propagierenden Band
+und einer konkreten Nachlaufgroesse von B spezifizieren. Die
+[Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
+bleibt davon getrennt. Der native L3-Umlauf ist Einzelkontrolle;
+neue Felder, Schreiber oder Ausleseregeln bleiben deklarierte
+Modellannahmen und sind mit diesem Vergleich nicht gewaehlt.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

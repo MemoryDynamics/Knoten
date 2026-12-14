@@ -109,3 +109,42 @@ Nachlaufgroesse bei deklarierter **Flussnormierung** und dokumentierter
 Eingangsspur vergleichen. Gleiche Feldspur und Energiefluss duerfen
 hier nicht als dieselbe Kontrolle ausgegeben werden. Ob ein B-Kern
 einen persistenten relativen Zustand speichert, bleibt offen.
+
+## Ergebnis des freigegebenen Abgleichs
+
+**`vacuum-calibration-obstruction-pass`.** Der
+[Maschinenbericht](shared_memory_receiver_calibration_2026-12-14.json)
+enthaelt die exakten Brueche. Eine getrennte Rechnung mit der
+zweidimensionalen Fourier-Determinante und dem gemittelten
+Wellenfluss reproduzierte beide Verhaeltnisse.
+
+| Kontrolleingang | Folge am festgelegten Referenzpunkt |
+| --- | --- |
+| Statik und Profilfrequenz in der Sofortkontrolle festhalten | Frontgeschwindigkeit relativ zum Vollmodell $\sqrt{51/151}\simeq0.58116$ |
+| Statik und Frontgeschwindigkeit festhalten | Inverse Antwort Vollmodell minus Sofortkontrolle bei $z_0$: $-49/51$ |
+| Gleiche vorwaerts laufende Feldspur bei $z=3/5$ | Energiefluss Vollmodell durch Sofortkontrolle $\sqrt{102/47}\simeq1.47316$ |
+
+Zusaetzlich ist im Intervall $1/2<z<153/302$ das Vollmodell
+propagierend, die profilabgeglichene Kontrolle aber evaneszent.
+Der Vergleich liegt bewusst oberhalb dieser beiden Kanten. Kein
+Wert in dieser Tabelle haengt von einem Empfaenger B ab.
+
+**Gelernt:** Ein Laufzeit- oder Amplitudenvorsprung ist in diesen
+beiden Modellen ohne B bereits eingebaut. Vor einem Empfaengertest
+muessen Quelle und Detektor daher erst im jeweiligen Medium ohne
+B charakterisiert werden. Der konkrete naechste Abgleich kann
+ein gemeinsames propagierendes Frequenzband mit gleichem
+einlaufendem Flussspektrum benutzen. Bei gleicher spektraler Phase
+an der Bezugsebene erfordert das
+
+$$
+\widehat U_I(\omega)=\sqrt{k_M(|\omega|)/k_I(|\omega|)}
+\,\widehat U_M(\omega).
+$$
+
+Gleichheit der Eingangs-Feldspur wird dadurch bewusst aufgegeben;
+sie wird mitprotokolliert. Das Band soll Abstand von beiden
+Kanten und dem Speicherpol haben. Ein exakt bandbegrenztes
+Signal hat keinen kompakten Zeittraeger und kann deshalb nicht
+zugleich die strikte Front testen. Keine Aenderung der Grundregel
+und kein neuer Paarlauf aus diesem Gate.

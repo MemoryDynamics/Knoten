@@ -134,6 +134,16 @@ kausal und bilanziell definierter Kanal waere ein Ausgangspunkt fuer
 staerkere Tests. Paper I bleibt davon unabhaengig; weder Gravitation
 noch Quantenstruktur wird aus einem klassischen Antworttest gefolgert.
 
+Der [Abgleich des einlaufenden Signals](../../reports/project/meta/preregistration/shared_memory_receiver_calibration_2026-12-14.md#ergebnis-des-freigegebenen-abgleichs)
+trennt eine neue technische Voraussetzung von dieser Autorenentscheidung:
+Die vorhandene profilabgeglichene Sofortkontrolle hat bereits im
+Vakuum eine andere Frontgeschwindigkeit. Gleiche Feldspur bedeutet
+bei einem vorwaerts laufenden Signal im gemeinsamen Band auch nicht
+gleichen Energiefluss. Als Vergleich zuerst in beiden Modellen den
+Sender ohne B kalibrieren, Energiefluss und Feldspur getrennt
+protokollieren und eine B-eigene Nachlaufgroesse festlegen. Diese
+Anforderung waehlt keinen neuen Speicherzustand oder Feldterm.
+
 ### Optionen
 
 | Weg | Was bleibt / kommt hinzu? | Erstes entscheidendes Ergebnis | Gegenbefund und Konsequenz |
