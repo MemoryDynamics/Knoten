@@ -46,7 +46,7 @@ Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Die ersten beiden Zyklen sind mit jeweils **4/4** fachlich
 abgeschlossenen Gates kuratiert. Die Architekturrunde steht bei
-**1/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+**2/4**; derzeit ist kein neuer Modelllauf geoeffnet.
 
 ## Naechster Pruefpunkt
 
@@ -119,14 +119,20 @@ profilabgeglichene Sofortkontrolle hat eine andere Wellenfront;
 gleiche einlaufende Feldspur transportiert auch unterschiedlich
 viel Energie. Das gilt bereits ohne B, nicht erst beim Empfaenger.
 
-**[Gate ARCH-RECEIVER-MOMENT-01](../../reports/project/meta/preregistration/shared_memory_receiver_moment_null_2026-12-14.md):**
-vor einem Feldlauf pruefen, welche Nachlaufprojektion der
-flussnormierte, bandbegrenzte Puls am isolierten B-Kern traegt.
-Nur analytischer Vergleich und Rechenkontrolle, kein Paarlauf. Die
+**[Gate ARCH-RECEIVER-MOMENT-01](../../reports/project/meta/preregistration/shared_memory_receiver_moment_null_2026-12-14.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`phase-moment-null-pass`).** Der abgeglichene
+Puls ist fuer die bleibende lineare neutrale Phase des isolierten
+B-Kerns eine Nullkontrolle. Ein direkt vorbereiteter Impuls
+mit nichtverschwindendem Projektionsmoment ist davon zu trennen.
+
+**Naechster Pruefpunkt, kein Lauf:** den geraden Anteil der lokalen
+internen Ladungsantwort und den Randfluss fuer den flussnormierten
+Sender-ohne-B-Vergleich festlegen. Der Zieltest braucht eine
+vom durchlaufenden Signal unterscheidbare, B-eigene Nachlaufgroesse;
+der reine Plus-Minus-Kontrast genuegt nicht. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
-bleibt davon getrennt. Der native L3-Umlauf ist Einzelkontrolle;
-neue Felder, Schreiber oder Ausleseregeln bleiben deklarierte
-Modellannahmen und sind mit diesem Vergleich nicht gewaehlt.
+bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
+neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

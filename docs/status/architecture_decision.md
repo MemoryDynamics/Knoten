@@ -144,6 +144,15 @@ Sender ohne B kalibrieren, Energiefluss und Feldspur getrennt
 protokollieren und eine B-eigene Nachlaufgroesse festlegen. Diese
 Anforderung waehlt keinen neuen Speicherzustand oder Feldterm.
 
+Der [Nachlauftest der linearen Momente](../../reports/project/meta/preregistration/shared_memory_receiver_moment_null_2026-12-14.md#ergebnis-des-freigegebenen-abgleichs)
+grenzt die Zielgroesse weiter ein: Im isolierten koerziven
+Empfaenger ist eine bleibende lineare neutrale Phase bei einem
+Puls ohne Frequenzanteil am Rotationstraeger eine Nullkontrolle.
+Ein Nachlaufvergleich muss deshalb eine andere B-Groesse mit
+eigener Bilanz pruefen, etwa den geraden quadratischen Anteil
+der lokalen internen Ladung gegen den gemessenen Randfluss.
+Das liefert noch keinen bleibenden Paartransfer.
+
 ### Optionen
 
 | Weg | Was bleibt / kommt hinzu? | Erstes entscheidendes Ergebnis | Gegenbefund und Konsequenz |

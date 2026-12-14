@@ -117,3 +117,34 @@ Ein Aufruf mit maximal 30 Sekunden, kein Fit, keine Wiederholung.
 `phase-moment-null-pass` bei gueltigem Vergleich; andernfalls
 `inconclusive`. Die [Vorabtests](../../../../tests/test_shared_memory_receiver_moment_null.py)
 verifizieren die exakten Pulsmomente und deren Zeitstuetze.
+
+## Ergebnis des freigegebenen Abgleichs
+
+**`phase-moment-null-pass`.** Beide dimensionslosen Kontrollen
+reagieren vor Pulsende. Danach bleibt die Ladungsvariation
+in beiden unter $3.40\times10^{-13}$. Im Doppelnullarm liegt
+$|\Theta|$ an allen spaeten Messpunkten unter $1.02\times10^{-12}$,
+waehrend die Kontrolle mit nichtverschwindendem erstem Moment
+die vorhergesagte Phasenprojektion $1/140$ behaelt. Das ist
+die Projektion $\Theta$, nicht der unnormierte Wert von $b$.
+Der [Maschinenbericht](shared_memory_receiver_moment_null_2026-12-14.json)
+enthaelt alle Messpunkte. Eine getrennte Rechnung mit exakten
+Polynomprimitiven und dem retardierten Sinuskern stimmt an
+allen 14 Kontrollpunkten absolut bis $1.19\times10^{-12}$
+mit der integrierten Rechnung ueberein. Kein weiterer Aufruf.
+
+**Gelernt:** Die lineare Vorhersage des abgeglichenen Pulses
+ist fuer die neutrale Einzelkernphase eine Nullkontrolle, keine
+Zielgroesse fuer einen bleibenden Paarclaim. Die bestehende
+Referenzdynamik bleibt unveraendert. Ein enger naechster
+Kandidat fuer den Nachlauf ist die lokale interne Ladung in
+einem festen B-Volumen, solange B dort separat identifizierbar
+bleibt. Mit $q_Q=u\wedge u_t+m\wedge m_t$ und
+$j_Q=-c^2u\wedge\nabla u$ gilt dort ohne externe Quelle
+$\partial_t q_Q+\nabla\cdot j_Q=0$: Die Speicher- und Feldterme
+heben sich in der gemeinsamen Rotationsbilanz auf. Gegen den
+Sender-ohne-B-Vergleich kann der gerade Anteil der lokalen
+Antwort auf $+\epsilon$ und $-\epsilon$ nach Abzug des Nullarms
+gemessen **und** gegen den Randfluss geprueft werden. Ein
+nichtverschwindender dauerhafter Kernanteil wird hier nicht
+vorhergesagt. Diese Ladung ist keine elektrische Ladung.
