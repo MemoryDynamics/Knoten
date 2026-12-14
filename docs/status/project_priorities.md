@@ -79,8 +79,10 @@ Das stuetzt einen Einzeltraeger, keinen Zwei-Traeger-Claim.
 | Richtung | Dritter Speicherplatz im reinen Repulsionsmodell liefert bedingte Gegenreaktion | Horizontscan fuer rauschfreie geschlossene Bahnen bei strikter Repulsion |
 | Formation | Festes L3-Regime erreicht ohne Anfangsspur einen selbst erneuerten Einzelumlauf | Mehr Einzelumlauf-Seeds, mehr Dimensionen oder andere Kernel nur zur Bestaetigung desselben Claims |
 
-**Naechster Pruefpunkt, noch kein Lauf:** den nativen L3-Umlauf als
-Einzelkontrolle behalten. Fuer die Paarfrage zuerst zwei konkrete
+**[Gate FIFO-PAIR-BUDGET-01](../../reports/project/meta/preregistration/fifo_l3_shared_age_budget_2026-12-14.md):**
+vor einem Paarlauf den einfachen Uebertrag zweier L3-Historien auf
+einen FIFO-Slot pro Alter pruefen. Nur archivierte Leerstarts werden
+ausgewertet. Fuer die Paarfrage danach zwei konkrete
 Praeparationen im selben unveraenderten Zustand angeben, bei denen
 eine A-Variation weder Bs Anfangsspur noch dessen Schreibbesuche
 einfach mitvariiert. Vorab angeben, welche spaetere B-Abweichung
