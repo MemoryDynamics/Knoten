@@ -163,13 +163,19 @@ Am festen offenen Punkt bleibt die Differenz der Konversionen
 $8.25\cdot10^{-8}$ statt mindestens $10^{-3}$. Die separate Auslese
 bestaetigt den Fernfluss. Keine Frequenzsuche als Folgegate.
 
-**Naechster Pruefpunkt, kein Lauf:** Entscheiden, ob ein einzelner
-endlicher Puls eine trennscharfe lokale Bilanz erlaubt. Vor einem
-Gate muessen gleicher Eingang, dasselbe B-Ausgangsprofil,
-reproduzierbare Trennung von Puls und Kern im Auslesefenster,
-Sender-ohne-B-Nullkontrolle und ein Fehlerbudget fuer den geraden
-Volumen-/Randflusskontrast feststehen. Ohne davon getrennte
-Vorhersage keinen Ziellauf oeffnen. Die
+**[Entwurfspruefung Pulsnachlauf](../../reports/reference/shared_memory_receiver_pulse_feasibility_2026-12-15.md):**
+Lokale Ladungs- und Energiebilanzen samt endlichem Randterm sind
+definierbar. Der gemessene Streukontrast liefert aber keine belastbare
+Zielgroesse fuer einen endlichen Empfaengerlauf. Kein Lauf, kein
+weiterer Gate-Zaehler.
+
+**Naechster Pruefpunkt, kein Lauf:** In der vorhandenen Referenz
+pruefen, ob ein entfernter Sender zwei Historien mit nachher
+gleichen sichtbaren Cauchy-Daten in B, aber trennbarer Zukunft
+schreiben kann. Ein direkt vorbereiteter Speicherimpuls in B gilt
+nur als Positivkontrolle. Vor einem Target muessen auch der
+Vergleich des spaeteren einlaufenden Felds und die Fehlertoleranz
+der sichtbaren Praeparation feststehen. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
 neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.
