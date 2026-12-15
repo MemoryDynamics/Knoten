@@ -96,3 +96,43 @@ automatische Wiederholung und keine Frequenzsuche. Die
 pruefen die Algebra ohne den Ziellauf. Ein Pass nominiert
 den numerischen Einzelkern fuer einen Streuvergleich; er ist
 kein rigoroses Intervallzertifikat des unendlichen Raums.
+
+## Technischer Abschluss des ersten Aufrufs
+
+**Technisch unentschieden.** Der einzige Aufruf auf
+`313f9bc3b41133644daf4686bdaabb6c3a735546` endete mit Exit-Code 1
+bei der feineren Memory-Sensitivitaetsgleichung, nachdem der
+adaptive Randwertloeser sein Knotenlimit erreicht hatte:
+`fixed sensitivity solve failed: The maximum number of mesh nodes is exceeded.`
+Es wurde weder `summary.json` noch `radial_profile.npz` ausgegeben.
+Kein Stencil-Vergleich, kein zertifizierter Empfaenger und kein
+Schluss aus moeglichen internen Zwischenwerten. Kein Wiederaufruf;
+der fachliche Zaehler bleibt bei 3/4.
+
+## Einen Alternativloeser ohne Ziellauf absichern
+
+Das Knotenlimit ist ein Befund ueber das Verfahren, nicht ueber
+das Vorzeichen von $Q'$. Fuer einen spaeteren separaten Vergleich
+ist ein [fester banded Solver](../../../../experiments/current/reference/receiver_radial_linear.py)
+fuer $y=s f_z$ vorbereitet. Bei $-y''+V y=j$, $y(0)=0$,
+$y'(L)+\beta y(L)=\gamma$ entsteht nach Eliminieren eines
+symmetrischen Robin-Ghostpunkts die letzte Zeile
+
+$$
+-y_{N-1}+(1+h\beta+h^2V_N/2)y_N=h^2j_N/2+h\gamma .
+$$
+
+Die [Festtests](../../../../tests/test_receiver_radial_linear.py)
+verwenden $y=s e^{-s}$ mit analytischer Quelle, nicht das B-Kernprofil.
+Bei konstantem $V=+1$ bzw. $V=-1$ faellt der maximale Fehler bei
+zwei Gitterhalbierungen jeweils um Faktor 3.998 bis 4.000; auf
+256 Intervallen liegt er bei $6.46\times10^{-6}$ bzw.
+$1.99\times10^{-5}$. Das prueft die Diskretisierung samt
+Randterm, nicht die Kondition am physikalischen Profil.
+
+**Naechste Entscheidung:** nur unter einem neuen festen Protokoll
+die lineare Sensitivitaet mit zwei vorgegebenen Gitterweiten und
+dem unabhaengigen, unveraenderten Ladungsstencil vergleichen.
+Frequenz, Profilgleichung, Sofortabgleich und Vorzeichenkriterium
+bleiben gleich. Den Ausfall nicht durch groessere adaptive
+Knotenbudgets oder eine neue Frequenz aus dem Protokoll entfernen.
