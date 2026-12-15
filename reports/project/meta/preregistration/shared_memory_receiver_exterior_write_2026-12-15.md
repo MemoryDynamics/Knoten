@@ -90,3 +90,53 @@ Die analytische Konstruktion trifft exakte sichtbare Gleichheit;
 der praktische Aussenstart trifft nur die registrierte Toleranz.
 Kein beliebig praeziser Kontinuumsnachweis aus zwei Rastern und
 kein Nachweis von Transfer oder Retention am rotierenden Kern.
+
+## Ergebnis des registrierten Laufs
+
+**`vacuum-exterior-write-pass`.** Der einzige Lauf verwendete den
+vorab gepushten Stand `9dc79575506f85a76d9f87f6caeb1b0417beb91f`.
+Der [Maschinenbericht](shared_memory_receiver_exterior_write_2026-12-15.json)
+enthaelt beide Raster. Alle Schwellen wurden separat aus den
+archivierten Zahlen nachgerechnet, ohne die Entwicklung zu wiederholen.
+
+| Norm relativ zum Eingang | Grobes Raster | Feines Raster |
+| --- | ---: | ---: |
+| Abgeschnittener Anfangsanteil | $1.41010\cdot10^{-9}$ | $1.41010\cdot10^{-9}$ |
+| Sichtbar bei $t=0$, global | $5.73251\cdot10^{-10}$ | $5.73252\cdot10^{-10}$ |
+| Speicher bei $t=0$ in $r\le6$ | $0.8138834$ | $0.8138809$ |
+| Sichtbar bei $t=0.5$ in $r\le5$ | $0.0864590$ | $0.0864582$ |
+
+Der Start in $r\le6$ ist exakt leer, der Energienormdefekt ist in
+beiden Rastern null in Ausgabepraezision. Der groesste Unterschied
+der lokalen Normen ist $2.524\cdot10^{-6}$. Die gegensaetzlichen
+Antworten sind im phasenempfindlichen Feldtest unterscheidbar;
+eine Messung nur von $|u|^2$ unterscheidet die Vorzeichenarme nicht.
+
+Zum Vergleich: Setzt man dieselben sichtbaren Umschaltdaten in die
+lineare [Sofortkontrolle](../../../reference/shared_memory_carrier_identification_2026-12-07.md)
+ein und treibt danach nicht mehr, gilt im Vakuum mit
+$\mu=1+\alpha$ die Erhaltung von
+$\mu\|u_t\|^2+\|\nabla u\|^2+1.5\|u\|^2$. Deren globale
+Amplitudenschranke ist daher
+$\sqrt{\max(\mu,1.5)/1.5}$ mal die sichtbare Cauchy-Norm.
+Fuer das archivierte $\alpha$ ergibt das weniger als
+$8.1\cdot10^{-10}$ in der Normierung des feinen Laufs. Die kleine
+Startabweichung erklaert den beobachteten Wert in genau dieser
+Sofortkontrolle also nicht. Das schliesst keine Modelle mit
+anderen Zustandsvariablen oder einem anderen Eingang aus.
+
+**Lernpunkt:** Ein nur aussen vorbereitetes Signal kann in der
+bestehenden Feld-/Oszillatorregel einen lokal lesbaren Zustand
+schreiben, den $(u,u_t)$ am Umschaltpunkt nicht aufloesen. Das
+ist ein kausaler Vakuumtest, kein spezifischer Empfaengerkern.
+Fuer einen Kernlauf zuerst neutrale Projektionen und Aussenpraeparation
+getrennt qualifizieren. Eine moegliche Terminalvorlage fuer die
+lineare Rueckwaertskonstruktion ist eine radiale, parallele
+Speicherverschiebung $a_m=\eta$ bei sonst null mitrotierenden
+Stoerungsdaten, mit $\langle p,\eta\rangle=0$. Dann sind lineare
+[Ladungs- und Phasenprojektion](../../../reference/shared_memory_receiver_phase_record_2026-12-06.md#was-im-linearen-zeitmittel-bleibt)
+null und Translationen radial ausgeschlossen. Das sagt noch nicht,
+dass Rueckwaertsentwicklung und endlicher Aussenschnitt diese
+Vorlage ohne gebundene Anteile realisieren koennen. Sie darf nur zur
+Konstruktion des Ausseninputs dienen, nicht als Praeparation des
+Empfaengers im Vorwaertslauf.

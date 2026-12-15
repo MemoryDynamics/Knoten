@@ -1,0 +1,27 @@
+{
+  "head": "9dc79575506f85a76d9f87f6caeb1b0417beb91f",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "coarse": {
+    "spacing": 0.25,
+    "initial_receiver_peak": 0.0,
+    "removed_relative_energy_norm": 1.410095932356703e-09,
+    "switch_relative_energy_error": 1.4100956168447943e-09,
+    "relative_energy_norm_defect": 0.0,
+    "global_visible_switch_norm": 5.732514637966332e-10,
+    "local_switch_memory": 0.8138834107134428,
+    "local_probe_visible": 0.08645902391445644
+  },
+  "fine": {
+    "spacing": 0.125,
+    "initial_receiver_peak": 0.0,
+    "removed_relative_energy_norm": 1.4100960576946205e-09,
+    "switch_relative_energy_error": 1.4100957399719203e-09,
+    "relative_energy_norm_defect": 0.0,
+    "global_visible_switch_norm": 5.732515157373152e-10,
+    "local_switch_memory": 0.8138808868531725,
+    "local_probe_visible": 0.0864581702615237
+  },
+  "local_refinement_error": 2.5238602703314683e-06,
+  "outcome": "vacuum-exterior-write-pass"
+}

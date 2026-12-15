@@ -46,7 +46,7 @@ Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Die ersten drei Zyklen sind mit jeweils **4/4** fachlich
 abgeschlossenen Gates kuratiert. Die laufende Runde steht bei
-**1/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+**2/4**; derzeit ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
 erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
@@ -169,13 +169,19 @@ definierbar. Der gemessene Streukontrast liefert aber keine belastbare
 Zielgroesse fuer einen endlichen Empfaengerlauf. Kein Lauf, kein
 weiterer Gate-Zaehler.
 
-**Naechster Pruefpunkt, kein Lauf:** In der vorhandenen Referenz
-pruefen, ob ein entfernter Sender zwei Historien mit nachher
-gleichen sichtbaren Cauchy-Daten in B, aber trennbarer Zukunft
-schreiben kann. Ein direkt vorbereiteter Speicherimpuls in B gilt
-nur als Positivkontrolle. Vor einem Target muessen auch der
-Vergleich des spaeteren einlaufenden Felds und die Fehlertoleranz
-der sichtbaren Praeparation feststehen. Die
+**[Gate ARCH-RECEIVER-WRITE-01](../../reports/project/meta/preregistration/shared_memory_receiver_exterior_write_2026-12-15.md#ergebnis-des-registrierten-laufs)**
+abgeschlossen (`vacuum-exterior-write-pass`). Reine Aussenpraeparation
+erzeugt am Umschaltpunkt eine lokale Speicherspur bei sichtbarer
+Restnorm $5.73\cdot10^{-10}$. Die spaetere sichtbare Antwort liegt
+innerhalb des Kausalgebiets des zuvor beschriebenen Volumens.
+Nur Vakuum, kein rotierender Kern und kein nativer FIFO.
+
+**Naechster Pruefpunkt, kein Lauf:** Am festen rotierenden Kern
+eine radial symmetrische Terminalvorlage ohne lineare Ladungs- und
+Phasenprojektion auf Rueckwaerts-Praeparierbarkeit pruefen. Vor einem
+Vorwaertslauf muessen Rest im Innenraum, moegliche gebundene Anteile,
+sichtbarer Abgleich und Kausalzeit budgetiert sein. Der Vorwaertslauf
+darf Speicher nur von aussen schreiben. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
 neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.
