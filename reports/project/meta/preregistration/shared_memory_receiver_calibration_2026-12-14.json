@@ -1,0 +1,18 @@
+{
+  "head": "121e4272b03a9215d9813fe2c090f8d1a9b9a698",
+  "probe_z": "3/5",
+  "profile_calibration_z": "49/100",
+  "exact": {
+    "profile_matched_inertia": "151/51",
+    "profile_matched_front_ratio_sq": "51/151",
+    "full_gap_z": "1/2",
+    "profile_matched_gap_z": "153/302",
+    "front_matched_inverse_residual_at_z0": "-49/51",
+    "full_k_sq_at_probe": "3/5",
+    "profile_matched_k_sq_at_probe": "47/170",
+    "same_trace_flux_ratio_full_over_profile_matched_sq": "102/47"
+  },
+  "profile_matched_front_ratio": 0.5811612034288429,
+  "same_trace_flux_ratio_full_over_profile_matched": 1.4731642019671285,
+  "outcome": "vacuum-calibration-obstruction-pass"
+}

@@ -1,0 +1,149 @@
+{
+  "head": "bf39c3141a37a3897a768e857c3627ca851d90d0",
+  "fingerprint": {
+    "receiver_balance_pilot.py": "c2bc8bebef4efdcde5c224af67e55cdf63164d21e1e61674e73b6a6b8dbadcd4",
+    "receiver_flux_quadrature.py": "1e09e6ed952d11b267a87b8347e35ec480a5b8cfaf59d587a756288f9e5ed07d"
+  },
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "stage": "holdout",
+  "seed": 7962842407558539818,
+  "development_head": "d792df17d642490530c3c993693c084863208af0",
+  "result": {
+    "method": "cubic",
+    "cases": [
+      {
+        "retained": 0.0,
+        "expected": "none",
+        "volume_label": "none",
+        "flux_label": "none",
+        "raw_error": 8.218763890258845e-05,
+        "even_error": 0.0008958403208468857,
+        "pass": true
+      },
+      {
+        "retained": 0.11832322327470837,
+        "expected": "positive",
+        "volume_label": "positive",
+        "flux_label": "positive",
+        "raw_error": 5.064500637988467e-05,
+        "even_error": 0.0005242805512700732,
+        "pass": true
+      },
+      {
+        "retained": 0.0,
+        "expected": "none",
+        "volume_label": "none",
+        "flux_label": "none",
+        "raw_error": 3.45403500940783e-05,
+        "even_error": 0.0003429752231385308,
+        "pass": true
+      },
+      {
+        "retained": -0.10244204422038874,
+        "expected": "negative",
+        "volume_label": "negative",
+        "flux_label": "negative",
+        "raw_error": 3.357851300336945e-05,
+        "even_error": 0.0006029902390357611,
+        "pass": true
+      },
+      {
+        "retained": 0.0,
+        "expected": "none",
+        "volume_label": "none",
+        "flux_label": "none",
+        "raw_error": 0.000216157713350142,
+        "even_error": 0.0009074494596416077,
+        "pass": true
+      },
+      {
+        "retained": 0.10380306863436901,
+        "expected": "positive",
+        "volume_label": "positive",
+        "flux_label": "positive",
+        "raw_error": 5.9822250800161195e-05,
+        "even_error": 0.00013423505011311843,
+        "pass": true
+      },
+      {
+        "retained": 0.0,
+        "expected": "none",
+        "volume_label": "none",
+        "flux_label": "none",
+        "raw_error": 9.078533746308126e-05,
+        "even_error": 0.0006727307869271858,
+        "pass": true
+      },
+      {
+        "retained": -0.0641711216916348,
+        "expected": "negative",
+        "volume_label": "negative",
+        "flux_label": "negative",
+        "raw_error": 7.29371256537048e-05,
+        "even_error": 0.0006816927225227198,
+        "pass": true
+      },
+      {
+        "retained": 0.0,
+        "expected": "none",
+        "volume_label": "none",
+        "flux_label": "none",
+        "raw_error": 2.9762244743838928e-05,
+        "even_error": 0.00018588948782338743,
+        "pass": true
+      },
+      {
+        "retained": 0.08310087815514519,
+        "expected": "positive",
+        "volume_label": "positive",
+        "flux_label": "positive",
+        "raw_error": 0.00010399517810197317,
+        "even_error": 0.0009110288082661289,
+        "pass": true
+      },
+      {
+        "retained": 0.0,
+        "expected": "none",
+        "volume_label": "none",
+        "flux_label": "none",
+        "raw_error": 1.9324704822341584e-05,
+        "even_error": 0.0002525677176089536,
+        "pass": true
+      },
+      {
+        "retained": -0.07920129235103132,
+        "expected": "negative",
+        "volume_label": "negative",
+        "flux_label": "negative",
+        "raw_error": 0.00011479701626603543,
+        "even_error": 0.0004569717994077349,
+        "pass": true
+      }
+    ],
+    "faults": {
+      "reversed_face_sign": {
+        "retained": 0.0,
+        "expected": "none",
+        "volume_label": "none",
+        "flux_label": "none",
+        "raw_error": 0.22221477015555877,
+        "even_error": 1.9838649213067612,
+        "pass": false
+      },
+      "missing_outflow": {
+        "retained": 0.11832322327470837,
+        "expected": "positive",
+        "volume_label": "positive",
+        "flux_label": "none",
+        "raw_error": 0.10596099018020355,
+        "even_error": 0.9995124888545704,
+        "pass": false
+      }
+    },
+    "max_even_error": 0.0009110288082661289,
+    "max_raw_error": 0.000216157713350142,
+    "eligible": true
+  },
+  "outcome": "pilot-pass"
+}

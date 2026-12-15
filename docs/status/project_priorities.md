@@ -1,99 +1,288 @@
 # Projektprioritaeten
 
-Stand: 2026-09-17.
+Stand: 2026-12-15. Diese Seite enthaelt die einzige aktive
+Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
+[aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
+Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
+eine gemeinsame Grundlage fuer Gravitation und Quantenmechanik.
 
-Dies ist die einzige aktive Arbeitsreihenfolge des Repositorys. Der
-[Stand bis 2026-09-09](https://github.com/MemoryDynamics/Knoten/blob/codex/p5-interaction-design/docs/archive/status/project_priorities_through_2026-09-09.md)
-ist archiviert. Katalog, Status und Reports duerfen Befunde und Blocker
-nennen, aber keine zweite Prioritaetenliste fuehren.
+Die bisherige Arbeitsfolge mit allen Detailbefunden bleibt im
+[unveraenderlichen Archivstand](https://github.com/MemoryDynamics/Knoten/blob/bf7d69f833705a8da5986140f6439983d0d2c858/docs/status/project_priorities.md)
+vollstaendig lesbar. Ihre Vorschlaege sind keine aktuellen
+Auftraege oder Ausfuehrungsfreigaben.
 
-Eingefrorene Voraussetzungen bleiben
-`p4rs-anchor-scale-transfer-pass`,
-`n0-noise-stability-window-bracketed-reviewed-pass` und
-`p5d-mutual-center-design-identifiable`.
-**P5-D Versuch 3 technisch inconclusive: Pipeline geschlossen**; die
-**Attempt-3-Lease ist verbraucht**.
-Diese Befunde ordnen Prioritaet 1 ein, sind aber keine weiteren Arbeitspunkte.
+## Arbeiten in Lernschritten
+
+**Ein aktives Gate, ein Claim, eine Aenderung.** Vor dem Start stehen
+im Gate: Claim und Geltungsbereich, kleinster nativer Vergleich,
+genau eine neue Annahme oder Aenderung (oder keine bei einer
+Validierung), Messgroesse, Gegenprobe, Grenze fuer Pass/Fail/unklar
+und Abbruchbudget. Wenn kein Ausgang die naechste Entscheidung
+aendert, bleibt das Gate zu. Ein Referenzmodell darf eine Kontrolle
+liefern, aber keinen Lauf am Grundmodell ersetzen.
+
+**Evidenz getrennt erfassen.** Ein Beweis gilt unter seinen Annahmen;
+er bestaetigt noch nicht die Implementierung oder die Erreichbarkeit
+seines Regimes. Neue dynamische Claims erst staerker einstufen, wenn
+sie auch am unveraenderten nativen Update im deklarierten Regime
+numerisch abgeglichen sind. Das ist noch keine empirische Bestaetigung
+eines physikalischen Modells. Fixiere dazu Code-Stand, Parameter,
+Rauschgesetz, Seeds, Messfenster, Toleranz und Fehlerauswertung vor
+dem Lauf. Gemeinsame Zufallszahlen dienen dem gepaarten Vergleich;
+unabhaengige Replikate bzw. zurueckgehaltene Seeds pruefen seine
+Robustheit. Keine Auswahl guenstiger Seeds und kein Nachstellen der
+Passgrenze. Zu wenig Praezision ist unklar, nicht negativ.
+
+**Schritt, gelernt, naechster Schritt.** Beim Abschluss am Claim
+genau einen Satz festhalten: Was wurde gelernt, was ist damit
+ausgeschlossen oder offen, welche einzige Konsequenz folgt? Ein
+technischer Abbruch lernt etwas ueber die Pipeline, nicht ueber die
+Physik. Er bleibt sichtbar und reaktiviert keine verbrauchte Freigabe.
+Nach etwa vier fachlich abgeschlossenen Gates (auch negative oder
+fachlich unklare bei gueltigem Test) zuerst die Gates kuratieren:
+Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
+Folgeversuche streichen und erst dann das naechste Gate waehlen.
+Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
+Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
+Die ersten drei Zyklen sind mit jeweils **4/4** fachlich
+abgeschlossenen Gates kuratiert. Die laufende Runde steht bei
+**2/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+
+Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
+erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
+fester Pruefer, alle Ergebnisse sichtbar, ein Holdout nach
+festgeschriebener Wahl. Er aendert keine Modellregel, oeffnet
+keinen Ziellauf und zaehlt nicht als fachliches Gate.
+
+## Naechster Pruefpunkt
+
+**[Gate I-TRANSPORT-01](../../reports/project/meta/preregistration/paper_i_critical_native_gate_2026-12-12.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`pass`).** Freie Kontrolle und kritischer Vergleich
+bestehen bei $d=1,H=2$ an beiden vorab gewaehlten Messzeiten. Der
+fruehere technische Abbruch vor dem ersten Modellschritt zaehlt nicht.
+
+**[Gate I-TRANSPORT-02](../../reports/project/meta/preregistration/paper_i_critical_native_gate_2d_2026-12-12.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`pass`).** Bei sonst gleichen Modellparametern besteht
+auch $d=2,H=2$ die freie Kontrolle und das dimensionsspezifische
+Vorhersageband. Aus diesen Varianzen folgt kein eigenstaendiges Abbiegen.
+
+**[Gate FIFO-DIRECTION-01](../../reports/project/meta/preregistration/fifo_native_transverse_gate_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`pass`).** Die bedingte Gegenreaktion tritt auch auf
+nativ geschriebenen, verrauschten Historien auf; das ist kein Nachweis
+eines eigenstaendigen Umlaufs.
+
+**[Gate FIFO-FORMATION-01](../../reports/project/meta/preregistration/fifo_native_empty_formation_gate_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`pass`).** 8/8 Leerstarts schreiben selbst eine freie
+L3-Umlaufspur und bestehen den Form- und Drehvergleich ueber ein
+Fenster von mehr als einer vollen FIFO-Erneuerung; beide Drehsinne
+sind vertreten. 8/8 gepaarte positive Kontrollen bestehen.
+Das stuetzt einen Einzeltraeger, keinen Zwei-Traeger-Claim.
+
+### Kuration nach vier Gates
+
+| Befund | Behalten | Nicht als Folgegate wiederholen |
+| --- | --- | --- |
+| Transport 1D und 2D | Nativer Abgleich des kritischen Transportregimes als Paper-I-Kontrolle | Weitere Dimensionen ohne neue Transportvorhersage; kein Uebertrag auf L3 |
+| Richtung | Dritter Speicherplatz im reinen Repulsionsmodell liefert bedingte Gegenreaktion | Horizontscan fuer rauschfreie geschlossene Bahnen bei strikter Repulsion |
+| Formation | Festes L3-Regime erreicht ohne Anfangsspur einen selbst erneuerten Einzelumlauf | Mehr Einzelumlauf-Seeds, mehr Dimensionen oder andere Kernel nur zur Bestaetigung desselben Claims |
+
+**[Gate FIFO-PAIR-BUDGET-01](../../reports/project/meta/preregistration/fifo_l3_shared_age_budget_2026-12-14.md#ergebnis-des-freigegebenen-archivabgleichs)
+abgeschlossen (`allocation-obstruction-pass`).** Bei gleicher Uhr
+bleiben auch unter idealer Zuteilung hoechstens 57.69 Prozent des
+gemeinsamen lokalen L3-Antriebs. Kein Nachweis gegen neu entstehende
+Paarformen, Aenderung der Zeitordnung oder starken Fremdantrieb.
+
+**[Gate FIFO-PAIR-ECHO-01](../../reports/project/meta/preregistration/fifo_l3_expired_mark_echo_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`rigid-echo-counterexample-pass`).** Gleiche B-Besuche
+und volle B-Erneuerung koennen trotzdem eine lage-/phasenverschobene
+Rohantwort des Einzelumlaufs liefern, ohne dass A je erneuert wird.
+Nach starrer Ausrichtung bleiben hoechstens 0.149 Prozent der
+Rohantwort. Als explizite Gegenkontrolle behalten.
+
+**[Gate FIFO-PAIR-FLIP-01](../../reports/project/meta/preregistration/fifo_alternating_pair_flip_obstruction_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`flip-obstruction-pass`).** Bei jedem endlichen
+$H\ge4$ hat die lokale Verdopplung des Zweipunktwechsels bereits am
+Resonanzpunkt eine wachsende Quermode; nativer Gaussabgleich 1.3545
+pro Vier-Schreibschritt. Kein Scan dieses Zweigs.
+
+**[Gate FIFO-PAIR-H3-01](../../reports/project/meta/preregistration/fifo_alternating_pair_three_slot_branch_2026-12-14.md#ergebnis-des-freigegebenen-aufrufs)
+abgeschlossen (`one-sided-branch-pass`).** Nahe dem kollinearen
+Drei-Platz-Flip spaltet nur ein Besuchsort auf. Bei festem
+Resonanzwert existiert dieser Ast nicht; der fortgesetzte Ast ist
+quer instabil (nativ 1.03178549 pro Vier-Schreibschritt).
+
+### Kuration der Paar-Gates
+
+| Befund | Weiterverwenden | Zurueckstellen |
+| --- | --- | --- |
+| Altersbudget | Lokalen Eigenantrieb gegen vermoegliche Schreibfolge bilanzieren | Zwei unveraenderte L3-Kopien durch Aufteilen einer Altersliste zusammensetzen |
+| Echo | Gemeinsame Orts-/Phasenantwort als native Nullkontrolle | Rohantwort nach Erneuerung oder gleiche Besuchszeiten als Paarbeleg |
+| Flip $H\ge4$ und Grenzfall $H=3$ | Analytische Stabilitaetstests vor Praeparationslaeufen | Weitere lokale Zwei-zu-Vier-Scans ohne neuen Mechanismus |
+
+**[Gate ARCH-RECEIVER-CAL-01](../../reports/project/meta/preregistration/shared_memory_receiver_calibration_2026-12-14.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`vacuum-calibration-obstruction-pass`).** Die
+profilabgeglichene Sofortkontrolle hat eine andere Wellenfront;
+gleiche einlaufende Feldspur transportiert auch unterschiedlich
+viel Energie. Das gilt bereits ohne B, nicht erst beim Empfaenger.
+
+**[Gate ARCH-RECEIVER-MOMENT-01](../../reports/project/meta/preregistration/shared_memory_receiver_moment_null_2026-12-14.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`phase-moment-null-pass`).** Der abgeglichene
+Puls ist fuer die bleibende lineare neutrale Phase des isolierten
+B-Kerns eine Nullkontrolle. Ein direkt vorbereiteter Impuls
+mit nichtverschwindendem Projektionsmoment ist davon zu trennen.
+
+**[Gate ARCH-RECEIVER-BAND-01](../../reports/project/meta/preregistration/shared_memory_receiver_sidebands_2026-12-15.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`sideband-bounds-pass`).** Das niedrige Band ist
+eine Ein-Kanal-Nullkontrolle der idealen quadratischen Streubilanz;
+das hoehere Band erlaubt in beiden Modellen einen zweiten,
+negativfrequenten Kanal. Keine Konversion ist nachgewiesen.
+
+**[Gate ARCH-RECEIVER-PROFILE-01](../../reports/project/meta/preregistration/shared_memory_receiver_profile_2026-12-15.md#technischer-abschluss-des-ersten-aufrufs):**
+technisch unentschieden: Knotenlimit in der feineren adaptiven
+Sensitivitaet; kein Vorzeichen von $Q'$ festgestellt. Zaehlt
+nicht als fachlicher Abschluss. Kein Streuversuch.
+
+**[Gate ARCH-RECEIVER-PROFILE-02](../../reports/project/meta/preregistration/shared_memory_receiver_profile_fixed_grid_2026-12-15.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`both-negative-slope`).** Der gemeinsame Profilpunkt
+besteht die numerische Festladungspruefung in beiden Modellen.
+Der erste technische Abbruch zaehlt nicht als fachliches Gate.
+
+### Kuration der Architektur-Gates
+
+| Befund | Weiterverwenden | Nicht wiederholen |
+| --- | --- | --- |
+| Kalibrierung | Sender-ohne-B und separater Abgleich des einlaufenden Energieflusses | Aus Ankunftszeit oder gleicher Feldspur eine B-Antwort ableiten |
+| Pulsmomente | Lineare neutrale Phase als Nullkontrolle am isolierten Kern | Ein nichtresonantes lineares Phasenecho als Zielgroesse |
+| Seitenbaender | Niedriges Nullband und hoehere Zwei-Kanal-Testwahl | Weitere homogene Frequenz- oder Parameterscans |
+| Gemeinsames Profil | Isolierter Kern am festen $z_0$ als Formkontrolle beider Modelle | Weiteres Tuning des Referenzkerns ohne neue Frage |
+
+**[Gate ARCH-RECEIVER-SCATTER-01](../../reports/project/meta/preregistration/shared_memory_receiver_scattering_2026-12-15.md#ergebnis-des-registrierten-laufs)**
+abgeschlossen (`no-resolved-model-contrast`). Der radiale Vergleich
+bei gleichem einlaufendem Energiefluss bestaetigt die Ein-Kanal-Kontrolle.
+Am festen offenen Punkt bleibt die Differenz der Konversionen
+$8.25\cdot10^{-8}$ statt mindestens $10^{-3}$. Die separate Auslese
+bestaetigt den Fernfluss. Keine Frequenzsuche als Folgegate.
+
+**[Entwurfspruefung Pulsnachlauf](../../reports/reference/shared_memory_receiver_pulse_feasibility_2026-12-15.md):**
+Lokale Ladungs- und Energiebilanzen samt endlichem Randterm sind
+definierbar. Der gemessene Streukontrast liefert aber keine belastbare
+Zielgroesse fuer einen endlichen Empfaengerlauf. Kein Lauf, kein
+weiterer Gate-Zaehler.
+
+**[Gate ARCH-RECEIVER-WRITE-01](../../reports/project/meta/preregistration/shared_memory_receiver_exterior_write_2026-12-15.md#ergebnis-des-registrierten-laufs)**
+abgeschlossen (`vacuum-exterior-write-pass`). Reine Aussenpraeparation
+erzeugt am Umschaltpunkt eine lokale Speicherspur bei sichtbarer
+Restnorm $5.73\cdot10^{-10}$. Die spaetere sichtbare Antwort liegt
+innerhalb des Kausalgebiets des zuvor beschriebenen Volumens.
+Nur Vakuum, kein rotierender Kern und kein nativer FIFO.
+
+**Naechster Pruefpunkt, kein Lauf:** Am festen rotierenden Kern
+eine radial symmetrische Terminalvorlage ohne lineare Ladungs- und
+Phasenprojektion auf Rueckwaerts-Praeparierbarkeit pruefen. Vor einem
+Vorwaertslauf muessen Rest im Innenraum, moegliche gebundene Anteile,
+sichtbarer Abgleich und Kausalzeit budgetiert sein. Der Vorwaertslauf
+darf Speicher nur von aussen schreiben. Die
+[Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
+bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
+neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.
+
+**Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
+kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die
+lokale Erneuerung. Ein fehlerhafter P5-D-Ergebnisweg entscheidet
+keine Physik. Die nativen 1D- und 2D-Transportabgleiche betreffen
+jeweils ein festes Regime; weitergehende Transportsaetze und Aussagen
+zur Knotenbildung werden durch diese Transportgates nicht gestuetzt.
+Kein Wechsel in Feld- oder Vektormodellvarianten aus diesen Gates.
 
 ## Eine Liste
 
-1. **Fixed-alpha-Horizontgate vervollstaendigen -- in Arbeit.** Der P5-D-Produktionspfad bleibt
-   nach Versuch 3 geschlossen. Root-, Homotopie- und lokaler
-   Ausschlussadapter des vorgeschalteten Fixed-alpha-Horizontgates sind
-   targetfrei reviewed; das tail-augmentierte Krawczyk-Zertifikat ist nun
-   ebenfalls targetfrei reviewed. Der erste isolierte G4-Komponentenlauf
-   brach bei der nachgeschalteten Recordvalidierung an einer unzulaessig
-   exakten Kontrolle der outward-gerundeten Box ab; kein verwertbares
-   Ergebnis entstand und G4 bleibt ungemessen. Die Boxpruefung ist nun
-   targetfrei remediated und mit 1063 lokalen Repositorytests geprueft.
-   Der separat preregistrierte Retry besteht G4 mit zwei strikten,
-   ueberlappenden 120/160-dps-Tailpanels; der unabhaengige Recordaudit stimmt
-   zu. Das ist lokale $F_\infty$-Existenz, noch kein vollstaendiger
-   Horizonttransfer. LCG-Arnoldi- und Trajektorienadapter bestehen nun
-   targetfrei; dabei wurden Instabilitaet auf dasselbe gematchte Ritzpaar
-   verschaerft und Fortsetzungen fail-closed hinter Panelchecks gelegt. Eine
-   erste Aenderung am historisch eingefrorenen Stabilitaetskern wurde durch
-   dessen CI-Blob-Sperren falsifiziert; der korrigierte G5-Kern ist nun
-   getrennt, waehrend der Altblob exakt erhalten bleibt. Der gemeinsame
-   Grundgleichungs-Preflight ist nun targetfrei implementiert und erzeugt
-   einen hashbaren Record fuer Gewichtssumme, native Kreiskovarianz,
-   Fixpunkt, Voll-Jacobian und Symmetrien. Der eingefrorene isolierte
-   G5-Ergebnisvertrag, seine fail-closed Backendkomposition sowie ein
-   standardbibliotheksbasierter Record-/Publikationsauditor bestehen nun
-   targetfrei. Attempt 1 erreichte nach Root und Preflight die Arnoldi-Panels,
-   scheiterte aber vor Publikation an einem ungeclippten binary64-Overlap
-   ausserhalb des exakten Intervalls $[0,1]$. Es existiert kein G5-Ergebnis;
-   der Versuch ist verbraucht und kein Retry autorisiert. Die
-   Overlap-Recordgrenze ist inzwischen mit dimensionsskalierter
-   binary64-Kanonisierung und Falsifikationstests targetfrei remediiert. Als
-   prospektive Attempt-2-Protokoll und das neue Readinessreview bestanden
-   targetfrei. Attempt 2 erreichte die nichtlinearen Fortsetzungen, scheiterte
-   aber vor Publikation: Der Integrator bildet das Maximum ueber jeden Schritt,
-   waehrend der Validator es aus dem Zehnersampling rekonstruiert. Das ist ein
-   zweiter Pipeline-Incident, kein G5-Befund. Die anschliessend
-   preregistrierte dichte Vollschrittspur besteht 1145 Tests, Lint und Docs.
-   Attempt 3 wurde genau einmal ausgefuehrt und unabhaengig auditiert: beide
-   Arnoldi-Panels sowie alle drei nichtlinearen Stoerungsarme bestehen. Der
-   Befund `g5-local-direct-stability-pass` gilt nur lokal bei exakt $H=2400$.
-   Offen bleiben die G1--G3-Branchverbindung, der vollstaendige Horizontlauf
-   und jede P5-D-Folgeausfuehrung.
-2. **Paper I konsolidieren -- nach 1.** Modellkern, skalare Evidenz,
-   Rotating-wave-Ast und Abgrenzungen in der Sprache von $q$, $g$, $H$,
-   $B_H$, $c$ und $\mu$ zusammenfuehren. Zulaessig sind nur lokal oder
-   kontrolliert belegte Existenz-, Stabilitaets-, Skalierungs- und
-   Center-Port-Aussagen; interne Phase, physikalische Masse und Interaktion
-   bleiben getrennte Hypothesen.
-3. **Vorbereiteten Orbit und gebildeten Knoten trennen -- nach 2.** Festlegen,
-   ob Paper I ueberhaupt einen Formationsclaim benoetigt. Erst dann darf ein
-   gepaartes Formation-/KnotScore-Protokoll fuer den Rotating-wave-FIFO
-   entstehen. Ein Score auf einer vorbereiteten exakten Kreisgeschichte ohne
-   `eta_zero`- und Formationskontrolle waere nicht entscheidend und wird nicht
-   nachgetragen.
-4. **Zertifikats- und Release-Hardening -- nach 1, parallel zu 2/3.** Einen
-   zweiten unabhaengigen Intervallbackend, reproduzierbare Dependency-Hashes,
-   `CITATION.cff` und eine zitierbare Release vorbereiten. Diese Punkte
-   erhoehen Pruefbarkeit, ersetzen aber kein wissenschaftliches Gate.
-5. **Interaktionsprogramm neu autorisieren -- erst nach 1.** P5-D bleibt
-   `inconclusive`. Ein weiterer Ziellauf braucht ein separates
-   outcome-blindes Protokoll, eine neue explizite Freigabe und einen sauberen
-   Readiness-Commit. Vorher ist nur targetfreie Methodenarbeit erlaubt.
-6. **Repository fortlaufend kuratieren -- bei jedem abgeschlossenen Block.**
-   Aktive Seiten auf hoechstens sieben gleichrangige Elemente begrenzen,
-   historische Detailregister ins Archiv verschieben, Standardbibliotheken
-   erweitern statt Runnerlogik zu duplizieren und Status/Claims nach jedem
-   Review synchronisieren.
+Die folgenden Befunde und Aufgaben bleiben erhalten. Sie oeffnen
+kein weiteres Gate neben dem oben genannten Pruefpunkt.
 
-## Aktueller Haltepunkt
+1. **Den Paartest als Grenze des bisherigen Ansatzes festhalten.**
+   A und B muessen getrennt praeparierbar und ueber dasselbe Messfenster
+   als Traeger erkennbar sein. Bei gleicher B-Praeparation muss die Regel
+   eine A-auf-B-Antwort vorhersagen, die weder durch blosse Besuche des
+   Schreibers noch durch eine einzige gemeinsame Musterkoordinate
+   erklaert wird. Zwei unabhaengige Kopien und gleicher Transport ohne
+   Memory-Kraft bleiben Kontrollen. Keine Forderung nach unbegrenzter
+   Lebensdauer oder nach gleichzeitigem Schreiben in jedem Schritt.
 
-Der isolierte G4-Komponentenblock ist mit unabhaengig auditiertem lokalem
-Pass abgeschlossen; G5-Adapter und Grundgleichungs-Preflight sind targetfrei
-reviewed. Ergebnisvertrag, Backendkomposition, persistierter Preflight und
-unabhaengiger Auditor sowie der Execution-Context-Guard sind targetfrei
-implementiert und reviewed. G5-Attempts 1 und 2 sind als getrennte
-Pipeline-Incidents ohne Ergebnis verbraucht. Attempt 2 falsifizierte die
-Trajektorien-Vertragsabdeckung; Attempt 3 schliesst sie mit auditierter
-dichter Spur und endet als `g5-local-direct-stability-pass`. Die einmalige
-Autorisierung ist verbraucht. Als naechste Horizontluecke bleibt die
-G1--G3-Verbindung zwischen den isolierten G4- und G5-Befunden. Der aktuelle
-methodische Stand und die Evidenzgrenzen stehen im
-[Experimentkatalog](../reference/experiment_catalog.md).
+   Der [alternierende Ein-Schreiber-FIFO](https://github.com/MemoryDynamics/Knoten/blob/42041d274989cce06af0b957cfa2c35f6d929a42/reports/reference/fifo_finite_alternating_pair_2026-12-03.md)
+   liefert stabile Ortswechsel und eine kraftabhaengige B-Antwort gegen
+   den Transportvergleich. Die bleibende Laengsantwort ist aber die
+   Verschiebung der gemeinsamen Bahn; beide Orte bleiben Besuchsorte
+   desselben Kopfes. Der [Ringkandidat](https://github.com/MemoryDynamics/Knoten/blob/42041d274989cce06af0b957cfa2c35f6d929a42/reports/reference/fifo_two_coordinate_ring_response_2026-12-03.md)
+   hat tatsaechlich zwei lokal praeparierbare Antworten im Messfenster.
+   Seine relative Koordinate relaxiert, was allein kein Ausschlussgrund
+   waere. Aber die [Ankunftsverteilung des Kopfes](https://github.com/MemoryDynamics/Knoten/blob/42041d274989cce06af0b957cfa2c35f6d929a42/reports/reference/fifo_two_peak_detection_2026-12-02.md#ergebnis-fuer-endliches-fifo)
+   bleibt der erklaerende Kanal, und der Traegertransfer aus dem
+   vorgegebenen Ring ist nicht gezeigt. Der [freie 3D-Kreis](https://github.com/MemoryDynamics/Knoten/blob/42041d274989cce06af0b957cfa2c35f6d929a42/reports/reference/fifo_free_circle_continuum_2026-12-03.md)
+   ist im rauschfreien Grenzfall ein strukturierter Einzeltraeger,
+   keine Paarherleitung. Ein [geteiltes Readout](https://github.com/MemoryDynamics/Knoten/blob/42041d274989cce06af0b957cfa2c35f6d929a42/reports/reference/fifo_shared_read_circle_pair_2026-12-06.md)
+   setzt den zweiten Schreiber und die Kreuzkopplung bereits ein.
+
+   **Entscheidung:** Kein bisheriger Kandidat besteht alle Teile des
+   Tests. Orts-, Rohspur- und Ringreadouts nicht weiter auf Paarbildung
+   durchsuchen. Die [ausfuehrliche Befundkette](https://github.com/MemoryDynamics/Knoten/blob/42041d274989cce06af0b957cfa2c35f6d929a42/docs/status/project_priorities.md#eine-liste)
+   bleibt erhalten. Das ist kein allgemeiner Ausschluss fuer nahe oder
+   nichtlokale Traeger oder einen anders kontrollierten Grenzwert.
+   Die [mobile Reichweitengrenze](../../reports/reference/fifo_mobile_pair_separation_2026-12-12.md)
+   schliesst aber bei festen lokalen Readouts den weit getrennten
+   Paargrenzfall auch fuer mitwandernde, nachtraeglich bestimmte Zentren aus.
+   Wiederoeffnung nur mit einer konkret abgeleiteten zusaetzlichen
+   Traegerkoordinate, deren Kopplung nicht durch die bisherigen
+   Kontrollen erklaert wird. Zwei
+   [selektiv auslesbare orientierte Anteile](../../reports/reference/fifo_oriented_local_addresses_2026-12-11.md)
+   sind in einer vorbereiteten Spur moeglich. Ohne lokale Erneuerung
+   belegt das keine eigenstaendigen Traeger, und die direkte
+   Fernkopplung nimmt mit dem Abstand ab. Eine
+   [exakte Vorhersage aller lokalen Writes](../../reports/reference/fifo_local_prediction_identifiability_2026-12-07.md)
+   ist im verrauschten endlichen FIFO keine lokale Verdichtung:
+   Sie benoetigt im Allgemeinen fast die gesamte Historie. Dieser
+   Ausschluss trifft nicht approximative kollektive Variablen.
+   Ein autonomes Feld, gemeinsames Schreiben
+   oder ein postulierter dynamischer Kernel erfordert eine neue
+   [Architekturentscheidung](architecture_decision.md). Der
+   [Test auf raeumliche Vervielfachung](../../reports/reference/fifo_local_response_budget_2026-12-11.md)
+   fordert dabei eine feste lokale Antwort auch bei wachsender
+   Systemgroesse. Ein nur zeitlich wechselnder Kernel mit beschraenktem
+   integriertem Kraftbudget kann das fuer eine feste Dichte lokaler
+   Antworten nicht leisten. Als Referenz
+   fuer echte Paarbindung durch gemeinsames Wellengedachtnis dienen
+   [die Walking-Droplet-Experimente](https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.3.013604):
+   Das physische, angetriebene Medium ist dort bereits vorhanden.
+   Wasserstoff bleibt der spaetere Zielbenchmark; Referenztheorie und
+   Emergenznachweis bleiben getrennt.
+
+2. **Paper I unabhaengig abschliessen.**
+   Die [technisch gepruefte Baseline](https://github.com/MemoryDynamics/Knoten/blob/bf7d69f833705a8da5986140f6439983d0d2c858/paper/paper_i/manuscript/README.md)
+   berichtet beobachtungsgleiche lineare Relaxation. Sie benoetigt
+   weder Paarwechselwirkung noch FIFO-Formation. Fuer eine PRE-Einreichung
+   muss ein eigenstaendiger Beitrag gegen die nahe Literatur begruendet
+   werden; die lineare Euler-Referenz ist nach Parameterzuordnung schon
+   bei Aging enthalten. Zur fachlichen Sichtung steht zuerst der
+   [nichtlineare Diffusionsgrenzwert](https://github.com/MemoryDynamics/Knoten/blob/codex/paper-i-finalization/paper/paper_i/research/transport_scope_2026-12-01.md)
+   vom leeren Start und bei wachsendem Horizont an. Kein
+   Einreichungsentscheid ohne Beweis- und Beitragspruefung. Keine weiteren Radiuslaeufe,
+   solange sie die Neuheitsfrage nicht entscheiden.
+
+3. **Referenzarbeit begrenzen und nur entscheidende offene Gates oeffnen.**
+   FIFO-Existenz, lokale Stabilitaet und endliche Formation bleiben
+   ein eigenstaendiger Paper-Ast. G4 und G5 liefern begrenzte Befunde,
+   keinen vollstaendigen Horizonttransfer. Rotor-, Feld- und
+   Teilchenbenchmarks dokumentieren Vergleichsfaelle und Gegenbeispiele.
+   Vertiefung nur, wenn sie eine konkrete Entscheidung aus 1 oder 2
+   beeinflusst. Kein automatischer Versuch 4 und keine Uebertragung
+   einer alten Lease.
+
+## Freigabestand
+
+Eingefroren bleiben `p4rs-anchor-scale-transfer-pass`,
+`n0-noise-stability-window-bracketed-reviewed-pass` und
+`p5d-mutual-center-design-identifiable`.
+**P5-D Versuch 3 technisch inconclusive: Pipeline geschlossen**;
+die **Attempt-3-Lease ist verbraucht**. Die spaetere
+Infrastrukturkorrektur ist keine Paar-Evidenz. Ein etwaiger neuer Ziellauf
+braucht ein eigenes, outcome-blindes Protokoll und ausdrueckliche Freigabe.
+Die gueltigen negativen und unentschiedenen Ergebnisse bleiben bestehen.

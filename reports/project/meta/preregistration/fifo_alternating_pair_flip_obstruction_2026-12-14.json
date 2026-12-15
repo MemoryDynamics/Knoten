@@ -1,0 +1,15 @@
+{
+  "head": "bb0c45bf593b72b651ce0867e02c48b126aa8c08",
+  "base": "9ce9dbf6f387a34b7251ebe984fcaa89bf33b3ef",
+  "numpy": "2.3.5",
+  "q": 0.4252584985515995,
+  "separation": 1.562542717387364,
+  "eta": 11.745060042948948,
+  "q_equation_residual": 0.0,
+  "alternating_write_error": 4.440892098500626e-16,
+  "max_native_jacobian_error": 1.9525803196529523e-10,
+  "longitudinal_two_write_minus_one_error": 2.069080882532926e-10,
+  "transverse_characteristic_derivative": -0.13524243510384681,
+  "transverse_four_write_spectral_radius": 1.3544976755831835,
+  "outcome": "flip-obstruction-pass"
+}
