@@ -45,8 +45,8 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Die ersten drei Zyklen sind mit jeweils **4/4** fachlich
-abgeschlossenen Gates kuratiert. Die naechste Runde beginnt
-bei **0/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+abgeschlossenen Gates kuratiert. Die laufende Runde steht bei
+**1/4**; derzeit ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
 erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
@@ -156,13 +156,20 @@ Der erste technische Abbruch zaehlt nicht als fachliches Gate.
 | Seitenbaender | Niedriges Nullband und hoehere Zwei-Kanal-Testwahl | Weitere homogene Frequenz- oder Parameterscans |
 | Gemeinsames Profil | Isolierter Kern am festen $z_0$ als Formkontrolle beider Modelle | Weiteres Tuning des Referenzkerns ohne neue Frage |
 
-**[Gate ARCH-RECEIVER-SCATTER-01](../../reports/project/meta/preregistration/shared_memory_receiver_scattering_2026-12-15.md):**
-radialen linearen Streuvergleich am archivierten Kern mit je einem
-festen Punkt aus Null- und Zwei-Kanal-Band pruefen. Einlaufenden
-Fluss normieren; den auslaufenden Partner gegen das Vakuum,
-die Sofortkontrolle und die Bilanz von $E-\omega_B Q$ pruefen.
-Das waere ein Einzelkern-Streuvergleich, kein Nachweis eines
-bleibenden Kernwechsels und kein Paartest. Die
+**[Gate ARCH-RECEIVER-SCATTER-01](../../reports/project/meta/preregistration/shared_memory_receiver_scattering_2026-12-15.md#ergebnis-des-registrierten-laufs)**
+abgeschlossen (`no-resolved-model-contrast`). Der radiale Vergleich
+bei gleichem einlaufendem Energiefluss bestaetigt die Ein-Kanal-Kontrolle.
+Am festen offenen Punkt bleibt die Differenz der Konversionen
+$8.25\cdot10^{-8}$ statt mindestens $10^{-3}$. Die separate Auslese
+bestaetigt den Fernfluss. Keine Frequenzsuche als Folgegate.
+
+**Naechster Pruefpunkt, kein Lauf:** Entscheiden, ob ein einzelner
+endlicher Puls eine trennscharfe lokale Bilanz erlaubt. Vor einem
+Gate muessen gleicher Eingang, dasselbe B-Ausgangsprofil,
+reproduzierbare Trennung von Puls und Kern im Auslesefenster,
+Sender-ohne-B-Nullkontrolle und ein Fehlerbudget fuer den geraden
+Volumen-/Randflusskontrast feststehen. Ohne davon getrennte
+Vorhersage keinen Ziellauf oeffnen. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
 neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.

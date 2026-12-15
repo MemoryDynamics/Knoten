@@ -13,7 +13,8 @@ installation, physics change, destructive reset or scientific experiment.
   A broken balance or failed injected-error control cannot be bought off
   with a smaller score elsewhere. Do not repair and retry inside this pilot.
 - Keep all development outcomes. Select exactly one eligible method by
-  worst balance error, then the registered tie breakers. Publish the choice
+  smallest worst error in the even excess, then smallest worst raw
+  balance error, then the registered order. Publish the choice
   before running the holdout. The held-back instances are generated once
   after selection; their generator is public, their draw is not used for
   selection. Do not try another method on that draw if the winner fails.

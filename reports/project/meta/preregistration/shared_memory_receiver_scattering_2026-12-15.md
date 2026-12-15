@@ -91,3 +91,34 @@ ihres Werts im Memory-Modell.
   oder technischer Stopp. Kein Schluss auf andere Frequenzen,
   lokale Ladungsretention, zwei stabil koexistierende Kerne
   oder die Herkunft eines Feldes aus FIFO.
+
+## Ergebnis des registrierten Laufs
+
+**`no-resolved-model-contrast`.** Der einmalige Lauf vom 2026-12-15
+verwendete den vorab gepushten Stand `050b2954f445ecbb4c56ad9086a8e616a025c672`.
+[Laufprotokoll](../../../dynamics/rotation/shared_memory_receiver_scattering_2026-12-15/summary.json)
+und [radiale Feinloesungen](../../../dynamics/rotation/shared_memory_receiver_scattering_2026-12-15/radial_scattering.npz)
+sind archiviert. Im niedrigen Band ist der Partner in beiden Modellen
+geschlossen. Im hohen Band ist er offen und die feinen Konversionsanteile
+sind $8.25478566\cdot10^{-8}$ (Memory) und $2.40669227\cdot10^{-14}$
+(Sofortkontrolle). Ihre absolute Differenz $8.25478325\cdot10^{-8}$ liegt
+deutlich unter der vorab gesetzten Schwelle $10^{-3}$. Das sind Anteile
+am einlaufenden Ladungsflussbetrag, keine Anteile an der Laborenergie.
+
+Alle zwoelf Rechnungen bestehen die Kontrollen. Maximales relatives
+Residuum $1.51\cdot10^{-14}$, maximaler mitrotierender Flussdefekt
+$7.33\cdot10^{-15}$, maximale Vakuum-Partnerkonversion $5.46\cdot10^{-33}$,
+maximale Konversionsaenderung zwischen den beiden Gebiet/Raster-Paaren
+$3.91\cdot10^{-11}$. Die separate Auslese aus den vier gespeicherten
+Feinloesungen weicht maximal um $2.01\cdot10^{-14}$ in den auslaufenden
+Anteilen ab; der Eingang liegt in allen vier Faellen bis auf
+$2.05\cdot10^{-14}$ bei eins. Sie ist eine Gegenpruefung der Auslese,
+keine unabhaengige Replikation des Differentialgleichungsloesers.
+
+**Lernpunkt:** Ein offener Seitenkanal liefert an diesem Punkt keinen
+Modellkontrast von der registrierten Groesse. Frequenz oder Profil nicht
+nachtraeglich so waehlen, dass der Kontrast groesser wird. Ein endlicher
+Puls mit lokaler Volumen-/Randbilanz wuerde eine andere Frage stellen:
+ob nach dem Durchgang am Kern ein gerader Kontrast verbleibt. Dieser
+Lauf misst weder einen solchen Rest noch Interaktion zwischen zwei
+selbst erneuerten Traegern.
