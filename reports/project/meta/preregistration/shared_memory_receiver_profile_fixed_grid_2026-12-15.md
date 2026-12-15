@@ -46,3 +46,35 @@ nichtlineare Profilrechnungen und vier direkte lineare Loesungen.
 Keine Nachjustierung oder Wiederholung. Die unverdichteten
 radialen Profilwerte der feineren Stufe werden reproduzierbar
 archiviert. Dieser Vergleich ist noch kein Streuversuch.
+
+## Ergebnis des freigegebenen Abgleichs
+
+**`both-negative-slope`.** Am unveraendert definierten Profilpunkt
+$z_0=0.488685181412086$, $\omega_0=0.699060213008927$,
+erfuellen beide Modelle die vorab festgelegten Bilanz-, Rand-
+und Vorzeichenkontrollen. Die profilabgeglichene Sofortkontrolle
+hat dasselbe $u$-Profil, aber wegen ihres anderen kinetischen
+Terms eine andere interne Ladung und Ableitung.
+
+| Modell | $Q$ | $Q'/Q$ | Relativer Unterschied zum Ladungsstencil |
+| --- | ---: | ---: | ---: |
+| Memory | 1532219.892 | -7501.240 | $1.43\times10^{-5}$ |
+| Sofortkontrolle | 887667.610 | -4341.045 | $6.86\times10^{-6}$ |
+
+Beide Gitter-/Gebietsvergleiche liegen unter $5.16\times10^{-6}$.
+Der groesste lineare Residualbetrag der feineren Rechnung liegt
+unter $1.02\times10^{-9}$. Der erste adaptive Versuch bleibt
+als technischer Abbruch getrennt erfasst. Eine getrennte
+Trapezquadratur der archivierten physikalischen Radialdaten
+rekonstruierte $Q$ und $Q'$ in beiden Modellen bis auf
+weniger als $10^{-8}$ relativ. Der Halbamplitudenradius
+ist 64.46 in Modelleinheiten; der feinere Archivrand liegt
+bei 138.58 mit $u$-Amplitude unter $3.80\times10^{-9}$.
+
+[Maschinenbericht](../../../dynamics/rotation/shared_memory_receiver_profile_fixed_grid_2026-12-15/summary.json)
+und [radiale Profilwerte](../../../dynamics/rotation/shared_memory_receiver_profile_fixed_grid_2026-12-15/radial_profile.npz)
+sind archiviert. Die Vorzeichen stuetzen das Festladungs-
+Kriterium numerisch und nominieren **denselben isolierten
+Kern** als Ausgangspunkt fuer den kontrollierten Vergleich.
+Keine Intervalleinschliessung, keine Stoerungsevolution, keine
+Paarstabilitaet und kein Konversionssignal wurden gezeigt.

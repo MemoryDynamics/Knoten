@@ -44,9 +44,9 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Die ersten beiden Zyklen sind mit jeweils **4/4** fachlich
-abgeschlossenen Gates kuratiert. Die Architekturrunde steht bei
-**3/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+Die ersten drei Zyklen sind mit jeweils **4/4** fachlich
+abgeschlossenen Gates kuratiert. Die naechste Runde beginnt
+bei **0/4**; derzeit ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
 erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
@@ -142,12 +142,27 @@ technisch unentschieden: Knotenlimit in der feineren adaptiven
 Sensitivitaet; kein Vorzeichen von $Q'$ festgestellt. Zaehlt
 nicht als fachlicher Abschluss. Kein Streuversuch.
 
-**[Gate ARCH-RECEIVER-PROFILE-02](../../reports/project/meta/preregistration/shared_memory_receiver_profile_fixed_grid_2026-12-15.md):**
-denselben Profilpunkt mit dem an bekannten Testloesungen geprueften
-Festgitterloeser und unveraendertem Ladungsstencil pruefen.
-Kein Tuning an Frequenz oder Stabilitaetsschwelle.
-Die Ladungs- und Energiebilanz muss den auslaufenden Puls von
-einem B-eigenen Nachlauf trennen. Die
+**[Gate ARCH-RECEIVER-PROFILE-02](../../reports/project/meta/preregistration/shared_memory_receiver_profile_fixed_grid_2026-12-15.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`both-negative-slope`).** Der gemeinsame Profilpunkt
+besteht die numerische Festladungspruefung in beiden Modellen.
+Der erste technische Abbruch zaehlt nicht als fachliches Gate.
+
+### Kuration der Architektur-Gates
+
+| Befund | Weiterverwenden | Nicht wiederholen |
+| --- | --- | --- |
+| Kalibrierung | Sender-ohne-B und separater Abgleich des einlaufenden Energieflusses | Aus Ankunftszeit oder gleicher Feldspur eine B-Antwort ableiten |
+| Pulsmomente | Lineare neutrale Phase als Nullkontrolle am isolierten Kern | Ein nichtresonantes lineares Phasenecho als Zielgroesse |
+| Seitenbaender | Niedriges Nullband und hoehere Zwei-Kanal-Testwahl | Weitere homogene Frequenz- oder Parameterscans |
+| Gemeinsames Profil | Isolierter Kern am festen $z_0$ als Formkontrolle beider Modelle | Weiteres Tuning des Referenzkerns ohne neue Frage |
+
+**Naechster Pruefpunkt, kein Lauf:** den radialen linearen
+Streuvergleich am archivierten Kern aufstellen, mit je einem
+festen Punkt aus Null- und Zwei-Kanal-Band. Einlaufenden
+Fluss normieren; den auslaufenden Partner gegen das Vakuum,
+die Sofortkontrolle und die Bilanz von $E-\omega_B Q$ pruefen.
+Das waere ein Einzelkern-Streuvergleich, kein Nachweis eines
+bleibenden Kernwechsels und kein Paartest. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
 neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.
