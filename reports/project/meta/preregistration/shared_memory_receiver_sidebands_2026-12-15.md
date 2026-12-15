@@ -95,3 +95,30 @@ beide Eingangsbaender in beiden offen sind und die exakte
 Kontrollbilanz stimmt. Ein Aufruf, maximal 30 Sekunden, kein PDE-Lauf.
 Sonst `inconclusive`. Ein Pass liefert eine falsifizierbare
 Bandwahl und Bilanz, noch keinen Nachlaufbefund.
+
+## Ergebnis des freigegebenen Abgleichs
+
+**`sideband-bounds-pass`.** Der
+[Maschinenbericht](shared_memory_receiver_sidebands_2026-12-15.json)
+gibt die exakten Intervalle. Die Zeichen der Dispersionsrelation
+wurden separat aus der gekoppelten Fourier-Determinante geprueft.
+
+| Eingangsfrequenz $\nu_+$ | Einschluss fuer $\nu_-$ | Vollmodell und profilabgeglichene Kontrolle |
+| --- | --- | --- |
+| 0.775 bis 0.800 | +0.500 bis +0.645 | Eingang offen, Partner geschlossen |
+| 2.200 bis 2.250 | -0.950 bis -0.780 | Beide offen |
+
+Die vorgegebene algebraische Gegenprobe schliesst mit
+$\Delta Q_B^{(2)}=2/5$ und $\Delta E_B^{(2)}=7/25$. Diese
+Zahlen zeigen das richtige Zusammenspiel der Vorzeichen,
+nicht die Staerke einer realisierten Konversion. Kein weiterer
+Aufruf und kein stabiler Empfaenger in der Rechnung.
+
+**Gelernt:** Ein niedriger, flussabgeglichener Puls ist fuer
+den idealen quadratischen Strahlungs-Ladungstest eine
+Ein-Kanal-Nullkontrolle. Im hoeheren Band ist der gesuchte
+Kanal in **beiden** Modellen offen: Seine blosse Existenz sagt
+nichts ueber einen Memory-Vorteil. Der naechste sinnvolle
+Schritt ist ein kontrolliert koerzives Referenzprofil und
+eine konkrete Vorhersage des auslaufenden Seitenbandflusses,
+nicht weitere Frequenzpunkte im homogenen Medium.

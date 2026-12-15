@@ -46,7 +46,7 @@ Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Die ersten beiden Zyklen sind mit jeweils **4/4** fachlich
 abgeschlossenen Gates kuratiert. Die Architekturrunde steht bei
-**2/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+**3/4**; derzeit ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
 erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
@@ -131,11 +131,17 @@ Puls ist fuer die bleibende lineare neutrale Phase des isolierten
 B-Kerns eine Nullkontrolle. Ein direkt vorbereiteter Impuls
 mit nichtverschwindendem Projektionsmoment ist davon zu trennen.
 
-**[Gate ARCH-RECEIVER-BAND-01](../../reports/project/meta/preregistration/shared_memory_receiver_sidebands_2026-12-15.md):**
-vor einem Lauf die Seitenbaender und den bilanzierten Randfluss
-des flussnormierten Empfaengervergleichs festlegen. Der Zieltest braucht eine
-vom durchlaufenden Signal unterscheidbare, B-eigene Nachlaufgroesse;
-der reine Plus-Minus-Kontrast genuegt nicht. Die
+**[Gate ARCH-RECEIVER-BAND-01](../../reports/project/meta/preregistration/shared_memory_receiver_sidebands_2026-12-15.md#ergebnis-des-freigegebenen-abgleichs)
+abgeschlossen (`sideband-bounds-pass`).** Das niedrige Band ist
+eine Ein-Kanal-Nullkontrolle der idealen quadratischen Streubilanz;
+das hoehere Band erlaubt in beiden Modellen einen zweiten,
+negativfrequenten Kanal. Keine Konversion ist nachgewiesen.
+
+**Naechster Pruefpunkt, kein Lauf:** ein koerzives Referenzprofil
+und danach eine feste Vorhersage des konvertierten Seitenbandflusses
+bei gleichem Eingangsfluss festlegen. Kein weiterer Vakuum-Scan.
+Die Ladungs- und Energiebilanz muss den auslaufenden Puls von
+einem B-eigenen Nachlauf trennen. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
 neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.
