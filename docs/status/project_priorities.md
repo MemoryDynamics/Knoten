@@ -142,11 +142,10 @@ technisch unentschieden: Knotenlimit in der feineren adaptiven
 Sensitivitaet; kein Vorzeichen von $Q'$ festgestellt. Zaehlt
 nicht als fachlicher Abschluss. Kein Streuversuch.
 
-**Naechster Pruefpunkt:** einen getrennt registrierten
-Profilversuch mit dem an bekannten Testloesungen geprueften
-Festgitterloeser und unveraendertem Ladungsstencil vorbereiten.
-Kein Tuning an Frequenz oder Stabilitaetsschwelle, keine Wiederholung
-des abgebrochenen Aufrufs.
+**[Gate ARCH-RECEIVER-PROFILE-02](../../reports/project/meta/preregistration/shared_memory_receiver_profile_fixed_grid_2026-12-15.md):**
+denselben Profilpunkt mit dem an bekannten Testloesungen geprueften
+Festgitterloeser und unveraendertem Ladungsstencil pruefen.
+Kein Tuning an Frequenz oder Stabilitaetsschwelle.
 Die Ladungs- und Energiebilanz muss den auslaufenden Puls von
 einem B-eigenen Nachlauf trennen. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
