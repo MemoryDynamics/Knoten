@@ -65,3 +65,31 @@ kein numerischer Nachweis des physikalischen Flussabgleichs.
 
 [Festgelegter Pruefer](../../../../experiments/current/reference/receiver_balance_pilot.py)
 und [Vorabtests](../../../../tests/test_receiver_balance_pilot.py).
+
+## Ergebnis des Piloten
+
+**`pilot-pass`.** Alle vier Auswertungen stehen im
+[Entwicklungsprotokoll](receiver_balance_autoresearch_development_2026-12-15.json).
+Die Trapezregel verfehlte in einem von acht Faellen die Toleranz
+des geraden Ueberschusses (maximal 0.014464 statt hoechstens 0.012).
+Simpson, PCHIP und kubischer Spline bestanden alle acht. Unter
+den geeigneten Methoden hatte der kubische Spline die kleinste
+maximale Abweichung (0.00079854). Seine Auswahl wurde bei `bf39c31`
+gepusht, bevor der Holdout-Seed gezogen wurde.
+
+Im [Holdout](receiver_balance_autoresearch_holdout_2026-12-15.json)
+bestand dieser eine Kandidat **12/12** Faelle: sechs Durchlaeufe,
+drei positive und drei negative Reste. Die beiden absichtlich
+beschaedigten Randfluss-Protokolle wurden abgewiesen. Maximaler
+roher Bilanzfehler 0.00021616, maximaler Fehler im geraden
+Ueberschuss 0.00091103. Eine getrennte Auswertung der gespeicherten
+Zeilen kontrollierte Schwellen, Ziehungsreihenfolge und
+Fingerabdruecke; kein Kandidat wurde am Holdout nachjustiert.
+
+**Konsequenz:** Das Ablaufmuster ist fuer begrenzte numerische
+Vorarbeit brauchbar. Der kubische Spline ist ein Kandidat fuer
+glatte Signale dieser Familie, kein allgemeiner Integratorentscheid.
+Fuer einen echten B-Vergleich bleiben Raumdiskretisierung, Auftreffen,
+Sender-ohne-B-Kalibrierung, Abtastung und die Identitaet des Kerns
+gesondert zu pruefen. Kein neuer Traegerbefund und kein Fortschreiben
+des fachlichen Gate-Zaehlers durch diesen Pilot.

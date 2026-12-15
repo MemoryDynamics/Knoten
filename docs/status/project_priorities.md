@@ -1,6 +1,6 @@
 # Projektprioritaeten
 
-Stand: 2026-12-14. Diese Seite enthaelt die einzige aktive
+Stand: 2026-12-15. Diese Seite enthaelt die einzige aktive
 Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
 [aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
 Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
@@ -47,6 +47,12 @@ Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Die ersten beiden Zyklen sind mit jeweils **4/4** fachlich
 abgeschlossenen Gates kuratiert. Die Architekturrunde steht bei
 **2/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+
+Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
+erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
+fester Pruefer, alle Ergebnisse sichtbar, ein Holdout nach
+festgeschriebener Wahl. Er aendert keine Modellregel, oeffnet
+keinen Ziellauf und zaehlt nicht als fachliches Gate.
 
 ## Naechster Pruefpunkt
 
