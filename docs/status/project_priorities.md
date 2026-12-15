@@ -137,9 +137,10 @@ eine Ein-Kanal-Nullkontrolle der idealen quadratischen Streubilanz;
 das hoehere Band erlaubt in beiden Modellen einen zweiten,
 negativfrequenten Kanal. Keine Konversion ist nachgewiesen.
 
-**Naechster Pruefpunkt, kein Lauf:** ein koerzives Referenzprofil
-und danach eine feste Vorhersage des konvertierten Seitenbandflusses
-bei gleichem Eingangsfluss festlegen. Kein weiterer Vakuum-Scan.
+**[Gate ARCH-RECEIVER-PROFILE-01](../../reports/project/meta/preregistration/shared_memory_receiver_profile_2026-12-15.md):**
+einen festen gemeinsamen Referenzkern fuer Vollmodell und
+Sofortkontrolle gegen das Festladungs-Kriterium pruefen.
+Noch kein Streuversuch und kein weiterer Vakuum-Scan.
 Die Ladungs- und Energiebilanz muss den auslaufenden Puls von
 einem B-eigenen Nachlauf trennen. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
