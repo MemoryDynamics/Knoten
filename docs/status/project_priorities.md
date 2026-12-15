@@ -156,9 +156,9 @@ Der erste technische Abbruch zaehlt nicht als fachliches Gate.
 | Seitenbaender | Niedriges Nullband und hoehere Zwei-Kanal-Testwahl | Weitere homogene Frequenz- oder Parameterscans |
 | Gemeinsames Profil | Isolierter Kern am festen $z_0$ als Formkontrolle beider Modelle | Weiteres Tuning des Referenzkerns ohne neue Frage |
 
-**Naechster Pruefpunkt, kein Lauf:** den radialen linearen
-Streuvergleich am archivierten Kern aufstellen, mit je einem
-festen Punkt aus Null- und Zwei-Kanal-Band. Einlaufenden
+**[Gate ARCH-RECEIVER-SCATTER-01](../../reports/project/meta/preregistration/shared_memory_receiver_scattering_2026-12-15.md):**
+radialen linearen Streuvergleich am archivierten Kern mit je einem
+festen Punkt aus Null- und Zwei-Kanal-Band pruefen. Einlaufenden
 Fluss normieren; den auslaufenden Partner gegen das Vakuum,
 die Sofortkontrolle und die Bilanz von $E-\omega_B Q$ pruefen.
 Das waere ein Einzelkern-Streuvergleich, kein Nachweis eines
