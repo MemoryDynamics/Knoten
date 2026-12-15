@@ -131,9 +131,9 @@ Puls ist fuer die bleibende lineare neutrale Phase des isolierten
 B-Kerns eine Nullkontrolle. Ein direkt vorbereiteter Impuls
 mit nichtverschwindendem Projektionsmoment ist davon zu trennen.
 
-**Naechster Pruefpunkt, kein Lauf:** den geraden Anteil der lokalen
-internen Ladungsantwort und den Randfluss fuer den flussnormierten
-Sender-ohne-B-Vergleich festlegen. Der Zieltest braucht eine
+**[Gate ARCH-RECEIVER-BAND-01](../../reports/project/meta/preregistration/shared_memory_receiver_sidebands_2026-12-15.md):**
+vor einem Lauf die Seitenbaender und den bilanzierten Randfluss
+des flussnormierten Empfaengervergleichs festlegen. Der Zieltest braucht eine
 vom durchlaufenden Signal unterscheidbare, B-eigene Nachlaufgroesse;
 der reine Plus-Minus-Kontrast genuegt nicht. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
