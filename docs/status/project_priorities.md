@@ -214,17 +214,24 @@ Vorzeichenpaaren bereits die inneren Boegen. Die notwendige
 Innovation bleibt auch bei vier Sehnen Schlauchradius ueber
 160 Standardabweichungen. Kein Paarsimulationslauf.
 
-**Naechster Pruefpunkt, kein Lauf:** In der
+**[Entwurfspruefung zum gemeinsamen Bilanzport](../../reports/reference/fifo_pair_translation_balance_2026-12-23.md):**
+Der direkte Zwei-Schreiber-Read balanciert bei starren Formen
+nur fuer passend gespiegelte Quellen. Der statisch ausgeglichene
+Vergleich hat dieselbe relative Ein-Schritt-Antwort im Archiv,
+aber keine gemeinsame Drift. Kein neuer Lauf und kein Gate-Zaehler;
+der reine Relativreadout ist kein Abschlusskriterium.
+
+**Naechster Pruefpunkt, kein Lauf:** An einem vorhandenen
+bilanzierten Referenzport einen getrennten B-Eigenzustand und
+eine gemeinsame Bilanz fuer Empfaenger, Kanal und Write-Ausgang
+in **demselben** Vergleichsfenster festlegen. Dazu einen
+einzigen diskriminierenden Eingriff bei fester B-Praeparation
+angeben. Ohne abgeleitete Bilanz oder ohne lokale Erneuerung
+keinen Referenz-Ziellauf oeffnen. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
-die offene Rueckkehrfrage von einer blossen zweiten Ablage
-trennen: Welche vorhandene Regel laesst zwei Orte ihren
-lokalen Zustand wirklich aus der Dynamik erneuern, und
-welcher einzige Zusatz waere dafuer gegebenenfalls noetig?
-Vergleich am selben Vertrag fuer B-Eigenzustand, Rueckwirkung
-und Ressourcenbilanz; keine neue Feld- oder Mikrodynamik waehlen.
-Ohne einen konkreten Rueckkehrmechanismus keine weitere
-Geometrie-, Takt- oder Profilvariation. Der native L3-Umlauf
-bleibt Einzelkontrolle.
+bleibt als Wahl vom nativen Pfad getrennt; der native L3-Umlauf
+bleibt Einzelkontrolle. Keine weitere Geometrie-, Takt- oder
+Profilvariation ohne konkreten Rueckkehrmechanismus.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

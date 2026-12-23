@@ -176,6 +176,20 @@ und bilanziertem Austausch pruefen. Zwei unabhaengige Ablagen
 erfuellen die zweite Anforderung noch nicht. Keine Wahl einer
 neuen Kraft, Mikrodynamik oder Quantenannahme durch diesen Befund.
 
+Der [Translations- und Bilanzvergleich](../../reports/reference/fifo_pair_translation_balance_2026-12-23.md)
+praezisiert die kleinste offene Zutat unter B. Ein zweiter
+Schreiber plus gegenseitiger Read gibt noch keinen gemeinsamen
+mechanischen Port: Die zwei eingefrorenen Kopf-Reads sind nur
+bei passenden gespiegelten relativen Quellen Kraefte aus einer
+gemeinsamen Ortsenergie. Eine vorhandene statische Symmetrisierung
+entfernt die gemeinsame Drift, ohne die relative Ein-Schritt-
+Antwort zu aendern. Deswegen identifiziert ein gemessener Abstand
+keinen Bilanzmechanismus. Die dynamische Gegenwirkung und der
+Write-/Austrittsfluss muessen von einem deklarierten Zustand
+getragen werden. Das ist eine Anforderung an eine klassische
+Referenz, keine Wahl einer neuen Grundregel oder einer ganzen
+Feldarchitektur.
+
 ### Optionen
 
 | Weg | Was bleibt / kommt hinzu? | Erstes entscheidendes Ergebnis | Gegenbefund und Konsequenz |
