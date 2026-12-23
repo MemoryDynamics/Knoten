@@ -1,9 +1,10 @@
+from fractions import Fraction as Q
 from math import pi
 
 import numpy as np
 import pytest
 
-from experiments.current.reference.fifo_clocked_carrier_handoff import conserved, contact, transport
+from experiments.current.reference.fifo_clocked_carrier_handoff import conserved, contact, preparation, transport
 
 
 def test_second_interface_keeps_balance_and_routes_the_actual_expired_slot():
@@ -36,3 +37,16 @@ def test_comoving_momentum_pair_refocuses_at_half_period_but_an_unbalanced_kick_
     assert focus_p[6, 0]-base_p[6, 0] == pytest.approx(-kick)
     assert focus_q[3, 0] == pytest.approx(q[3, 0]+pi*p[3, 0])
     np.testing.assert_allclose(conserved(focus_q, focus_p, clocks), conserved(q, balanced, clocks), atol=1e-14)
+
+
+def test_unique_clock_sync_is_reflected_in_the_prepared_input_without_running_it():
+    center, head = Q(1), Q(3, 2)
+    tail = head-center
+    assert tail == Q(1, 2)
+    for incoming in (Q(3, 4), Q(5, 4)):
+        gap = (incoming**2+tail**2)/2+incoming*(tail-head)
+        assert gap == -Q(11, 32)
+    for sign in (-1, 1):
+        q, p, clocks, _ = preparation(sign, float(tail))
+        assert p[5, 0] == float(tail)
+        np.testing.assert_allclose(conserved(q, p, clocks), [165/32, 4.], atol=1e-14)

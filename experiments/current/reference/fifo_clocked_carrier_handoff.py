@@ -19,9 +19,9 @@ CIRCUMFERENCE = np.array([32., pi*sqrt(27)/4])
 D, U = .25, .5
 
 
-def preparation(sign):
+def preparation(sign, b_tail):
     q = np.array([0., 0., -2., 1., 9*pi/4-2, pi, -2.])[:, None]
-    p = np.array([1., -sign*D, 1., 1+U, 0., 0., sign*D])[:, None]
+    p = np.array([1., -sign*D, 1., 1+U, 0., b_tail, sign*D])[:, None]
     return q, p, np.array([2., 1.]), np.array([0., pi])
 
 
@@ -58,8 +58,8 @@ def contact(q, p, clocks, site):
     return next_q, next_p, next_clocks, result.energy_gap
 
 
-def run_arm(sign):
-    q, p, clocks, distance = preparation(sign)
+def run_arm(sign, b_tail):
+    q, p, clocks, distance = preparation(sign, b_tail)
     initial = conserved(q, p, clocks)
     time, worst = 0., np.zeros(2)
     rows = []
@@ -112,8 +112,9 @@ def valid_arm(arm):
             and near(arm["feedback_on_a_relative_to_free_return"], U))
 
 
-def audit(root):
-    plus, minus = run_arm(1), run_arm(-1)
+def audit(root, *, prepared_tail):
+    b_tail = U if prepared_tail else 0.
+    plus, minus = run_arm(1, b_tail), run_arm(-1, b_tail)
     incoming_plus, incoming_minus = plus["events"][1], minus["events"][1]
     b_match = max([abs(x-y) for key in ("b_before_q", "b_before_p")
                    for x, y in zip(incoming_plus[key], incoming_minus[key], strict=True)]
@@ -122,8 +123,11 @@ def audit(root):
     valid = (valid_arm(plus) and valid_arm(minus) and b_match <= 1e-12
              and abs(plus["initial_energy"]-minus["initial_energy"]) <= 1e-12
              and abs(plus["initial_momentum"]-minus["initial_momentum"]) <= 1e-12
+             and abs(plus["initial_energy"]-165/32) <= 1e-12
+             and abs(plus["initial_momentum"]-(7/2+b_tail)) <= 1e-12
              and abs(difference-pi/2) <= 1e-12)
     return {"head": check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip(),
+            "prepared_b_oldest_momentum": b_tail,
             "b_prearrival_match_error": b_match, "b_internal_separation_difference": difference,
             "arms": [plus, minus], "outcome": "balanced-reference-two-b-writes" if valid else "inconclusive"}
 
@@ -131,8 +135,12 @@ def audit(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
-    output = parser.parse_args().output
-    records = audit(Path(__file__).resolve().parents[3])
-    with output.open("x", encoding="utf-8") as handle:
+    parser.add_argument("--prepared-tail", action="store_true", required=True,
+                        help="use the corrected, uniquely synchronized B-tail preparation")
+    args = parser.parse_args()
+    if args.output.exists():
+        raise FileExistsError(args.output)
+    records = audit(Path(__file__).resolve().parents[3], prepared_tail=args.prepared_tail)
+    with args.output.open("x", encoding="utf-8") as handle:
         json.dump(records, handle, indent=2, allow_nan=False)
         handle.write("\n")
