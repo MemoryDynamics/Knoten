@@ -103,3 +103,39 @@ durchlaeuft nur einen lokalen Write. Die Rotor- und Federphasen
 sind vorbereitet; keine robuste oder wiederkehrende Paarbindung,
 kein nativer FIFO-Knoten und kein relativistischer Feldkanal
 werden damit behauptet.
+
+## Technischer Abschluss des ersten Aufrufs
+
+**`inconclusive`.** Der einmalige Aufruf vom 2026-12-23
+verwendete den vorab gepushten Stand
+`7da552dc0b155d9d7b820a53ca6d76ca1feb228d`.
+Der [unveraenderte Maschinenbericht](fifo_clocked_carrier_handoff_2026-12-23.json)
+zeigt identisches B bei der ersten Ankunft, exakte erste Writes
+und geschlossene Gesamtenergie und Gesamtimpuls. Der zweite
+B-Write tritt dagegen nicht bei $2\pi$ ein und verfehlt in
+beiden Armen die Kopierbedingung. Die berechnete Abstands-
+differenz ist deshalb **kein** Nachweis fuer zwei korrekte
+B-Erneuerungen. Kein erneuter Aufruf dieses Vertrags.
+
+Der Grund ist eine Inkonsistenz zwischen dem praeregistrierten
+Startimpuls des aeltesten B-Slots (null, so auch im Code) und der
+Vorhersage seiner Taktkosten. Bei festem B-Kopfimpuls $p_B=3/2$,
+altem Slotimpuls $p_o$ und Traegerimpuls $p$ gilt beim exakten
+ersten B-Write aus den drei Kinetiktermen
+
+$$
+\Delta E_B(p)=\tfrac12 p^2+(p_o-p_B)p+\tfrac12 p_o^2.
+$$
+
+Fuer $p_o=0$ ergeben sich an den beiden eingeplanten
+Eingangsimpulsen $3/4,5/4$ die Kosten $-27/32,-35/32$,
+genau wie im Archiv, statt des gemeinsamen $-11/32$.
+Damit laufen die beiden B-Rotoren nach der ersten Ankunft
+verschieden schnell. Fuer zwei verschiedene Impulse um den
+Mittelwert eins sind die Kosten genau dann gleich, wenn
+$p_o=p_B-1=1/2$. Das ist eine eindeutige Korrektur der
+Praeparation, keine Optimierung eines Ergebniswerts. Bei
+sonst gleichen Daten wuerde sie den **gemeinsamen** Startimpuls
+auf $4$ aendern, nicht die Energien, da die alten Slots in
+dieser Referenz keinen Kinetikterm haben. Dieser Aufruf zaehlt
+nicht als fachlich abgeschlossenes Gate.
