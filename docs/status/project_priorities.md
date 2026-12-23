@@ -198,14 +198,21 @@ aus Core-Write ist damit nicht identifiziert.
 | Aussenstart am Kern | Harte Innenrestschranke vor einem Vorwaertslauf | Laengere Laufzeit oder anderer Aussenschnitt fuer dieselbe Vorlage |
 | Breite Luecke | Expliziter Modenausschluss | Spektralsuche in derselben Luecke oder langsame Strahlung als ungetestete Erklaerung ausgeben |
 
-**Naechster Pruefpunkt, kein Lauf:** Den grundlegenden Paartest
-wieder vor den Empfaenger-Referenzlauf stellen. Konkret im
-unveraenderten FIFO einschaetzen, welche getrennt praeparierbaren
-lokalen Zustandskoordinaten ueber mindestens eine eigene
-Erneuerung uebertragbar waeren, ohne durch Kopfbesuche oder eine
-einzige Bahnverschiebung erklaert zu werden. Nur eine vorher
-abgeleitete weitere Koordinate oeffnet ein neues natives Gate.
-Fehlt sie, die [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
+**[Entwurfspruefung am nativen FIFO](../../reports/reference/fifo_native_write_visibility_2026-12-23.md):**
+Die auslaufende Echo-Marke ist im Einzelversuch mit frischer
+Innovation selbst ideal nur zu 50.002 Prozent zuzuordnen. Der
+aus echt aufeinanderfolgenden lokalen Writes bestimmte Drehsinn
+ist in den archivierten Einzelumlaeufen nach Erneuerung lesbar
+und invariant gegen eine starre Lageaenderung. Kein Paarnachweis,
+kein neuer Lauf und kein weiterer Gate-Zaehler.
+
+**Naechster Pruefpunkt, kein Lauf:** Aus der unveraenderten
+Schreibregel eine Praeparation mit zwei getrennt erneuerbaren
+lokalen Drehsinnen herleiten oder den konkreten Kandidaten
+verwerfen. Gleiche B-Praeparation bei A-Wechsel, getrennte
+lokale Tripel ohne Bruecken ueber Abwesenheiten sowie ein
+Sichtbarkeitsbudget fuer die B-Antwort festlegen. Beim Fehlen
+eines Trennkriteriums die [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 mit dieser Grenze aktualisieren, statt Referenzprofile oder
 die kleine Fernfeldluecke auf Verdacht weiter abzusuchen.
 Der native L3-Umlauf bleibt Einzelkontrolle; keine Modellwahl.
