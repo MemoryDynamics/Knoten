@@ -190,6 +190,16 @@ getragen werden. Das ist eine Anforderung an eine klassische
 Referenz, keine Wahl einer neuen Grundregel oder einer ganzen
 Feldarchitektur.
 
+Die [bilanzierte Traegeruebergabe](../../reports/project/meta/preregistration/fifo_clocked_carrier_handoff_prepared_tail_2026-12-23.md#ergebnis-des-registrierten-aufrufs)
+gibt dazu eine positive klassische Kontrolle: Bei fester
+B-Praeparation erreicht ein A-seitiger Impulskontrast zwei
+vollstaendig ausgewechselte B-Eintraege und wirkt auf A zurueck.
+Der alte Eintrag, der Traeger und beide Taktimpulse sind in
+derselben Bilanz enthalten. Feder, Rotorphasen und passives
+Register sind gesetzt. Damit ist der finite Reaktionsport
+konkret, nicht die gleichzeitige autonome Erneuerung beider
+Traeger und nicht die Herkunft dieser Zutaten aus dem FIFO.
+
 ### Optionen
 
 | Weg | Was bleibt / kommt hinzu? | Erstes entscheidendes Ergebnis | Gegenbefund und Konsequenz |

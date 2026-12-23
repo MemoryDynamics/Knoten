@@ -39,3 +39,44 @@ Ein Pass liefert eine endliche, bilanzierte Positivkontrolle
 fuer vollstaendig erneuertes B. Er ist **kein** Nachweis fuer
 robuste Taktung, dauerhaft erneuertes A, ein selbstgebundenes
 Paar, einen nativen FIFO-Knoten oder eine spaetere Quantisierung.
+
+## Ergebnis des registrierten Aufrufs
+
+**`balanced-reference-two-b-writes`.** Der einmalige Aufruf
+vom 2026-12-23 verwendete den vorab gepushten Stand
+`df58074c669a5c95aad8c02451a555345a031245`. Der
+[Maschinenbericht](fifo_clocked_carrier_handoff_prepared_tail_2026-12-23.json)
+enthaelt die Orts-, Impuls- und Rotorwerte aller Ereignisse.
+Die Entscheidung wurde aus den gespeicherten Werten separat
+rekonstruiert, ohne die Entwicklung zu wiederholen.
+
+| Kontrolle | A-Variante $+$ | A-Variante $-$ |
+| --- | ---: | ---: |
+| Traegerimpuls beim ersten B-Write | $3/4$ | $5/4$ |
+| Kosten des ersten B-Writes | $-11/32$ | $-11/32$ |
+| Kosten des zweiten B-Writes | $-5/32$ | $3/32$ |
+| B-Impuls nach dem zweiten Write | $-1/2$ | $-1/2$ |
+| Abstand der zwei neuen B-Slots | $3\pi/4$ | $\pi/4$ |
+| Mehrimpuls von A bei der Rueckkehr | $1/2$ | $1/2$ |
+
+Die B-Anfangs- und Ankunftsdaten sind in den beiden Armen gleich,
+einschliesslich Rotor. Ereigniszeiten $0,\pi,2\pi$ folgen ohne
+Reset aus der Rotorentwicklung. Die Ortskopierfehler betragen
+hoechstens $1.78\cdot10^{-15}$. Der archivierte maximale
+Defekt der Gesamtenergie und des Gesamtimpulses ist jeweils
+null in Ausgabepraezision. Beide alten B-Slots sind durch neue
+Kopfpositionen ersetzt; der Kontrast $\pi/2$ liegt in ihrer
+inneren Trennung, nicht in einer gemeinsamen Translation oder
+einem verschiedenen abschliessenden B-Kopfimpuls.
+
+**Lernpunkt:** Ein gemeinsamer Traeger kann in der gesetzten
+Referenz einen A-Kontrast durch zwei korrekte B-Writes tragen
+und einen Gegenanteil nach A zurueckfuehren. Ein gemeinsames
+Write-/Impuls-/Energiebudget ist damit fuer einen endlichen
+Fall nicht bloss behauptet, sondern geschlossen. Die
+Vorbereitung der Rotor- und Federphasen sowie der passive
+Impulsspeicher sind wesentliche Annahmen. A hat nur einmal
+geschrieben. Bevor eine Paarbindung behauptet werden koennte,
+muesste die Rueckkehr **beider** lokalen Schreibzustaende ohne
+externe Nachpraeparation in einem offenen Fehlerfenster gezeigt
+werden. Keine Folgerung fuer den nativen FIFO oder Gravitation/QM.

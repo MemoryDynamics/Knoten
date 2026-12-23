@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Vier Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die laufende Runde steht bei **1/4**; derzeit
+Gates kuratiert. Die laufende Runde steht bei **2/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -221,17 +221,24 @@ Vergleich hat dieselbe relative Ein-Schritt-Antwort im Archiv,
 aber keine gemeinsame Drift. Kein neuer Lauf und kein Gate-Zaehler;
 der reine Relativreadout ist kein Abschlusskriterium.
 
-**Naechster Pruefpunkt, kein Lauf:** An einem vorhandenen
-bilanzierten Referenzport einen getrennten B-Eigenzustand und
-eine gemeinsame Bilanz fuer Empfaenger, Kanal und Write-Ausgang
-in **demselben** Vergleichsfenster festlegen. Dazu einen
-einzigen diskriminierenden Eingriff bei fester B-Praeparation
-angeben. Ohne abgeleitete Bilanz oder ohne lokale Erneuerung
-keinen Referenz-Ziellauf oeffnen. Die
+**[Gate REF-CARRIER-HANDOFF-02](../../reports/project/meta/preregistration/fifo_clocked_carrier_handoff_prepared_tail_2026-12-23.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen (`balanced-reference-two-b-writes`). A-seitige
+Impulsvariation bei identischem B liefert zwei genaue B-Writes,
+vollen B-Austausch, inneren Kontrast $\pi/2$ und Rueckimpuls
+$1/2$ bei gemeinsamer Energie-/Impulsbilanz. Der
+[erste inkonsistente Vertrag](../../reports/project/meta/preregistration/fifo_clocked_carrier_handoff_2026-12-23.md#technischer-abschluss-des-ersten-aufrufs)
+zaehlt nicht. Nur eine vorbereitete klassische Positivkontrolle.
+
+**Naechster Pruefpunkt, kein Lauf:** Vor einer Behauptung von
+autonomer Paarerneuerung den Ruecklauf der Referenz auf
+kleine Takt- und Endimpulsabweichungen pruefen und den naechsten
+exakten Write **beider** Orte ohne Registerreset herleiten oder
+gezielt ausschliessen. Nicht aus dem positiven endlichen
+Transfer einen gebundenen Dauerzustand ableiten. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt als Wahl vom nativen Pfad getrennt; der native L3-Umlauf
-bleibt Einzelkontrolle. Keine weitere Geometrie-, Takt- oder
-Profilvariation ohne konkreten Rueckkehrmechanismus.
+bleibt Einzelkontrolle. Keine Takt- oder Profiloptimierung
+anstelle einer Stabilitaetspruefung.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die
