@@ -86,3 +86,65 @@ Die Zahl der Moden und der Anteil entscheiden nicht, ob die
 uebrige Strahlung hinreichend schnell ablaeuft oder ob sich
 ein Kern von aussen erfolgreich beschreiben laesst. Kein
 Puls-, Kernpaar- oder nativer FIFO-Lauf in diesem Gate.
+
+## Ergebnis des registrierten Laufs
+
+**`no-resolved-bound-overlap-in-inset`.** Der einmalige Lauf vom
+2026-12-23 verwendete den vorab gepushten Stand
+`809f06fbbfe107321ef526558b9a0fe458e93e4b`. Beide Gitter und
+beide Vakuumkontrollen liefern Inertie $(0,0)$ an den Enden.
+Der [Maschinenbericht](../../../dynamics/rotation/shared_memory_receiver_bound_modes_2026-12-23/summary.json)
+und die [Gitter und Modenarrays](../../../dynamics/rotation/shared_memory_receiver_bound_modes_2026-12-23/modes.npz)
+wurden separat auf korrekte Zuordnung und leere Modenarrays
+geprueft. Es gibt keine Kandidaten, fuer die Randresiduum,
+Eigenfrequenz oder tatsaechlicher Modenueberlapp zu berichten
+waeren. Kein erneuter Ziellauf.
+
+## Analytische Gegenpruefung der gesamten breiten Luecke
+
+Die leere numerische Liste motiviert einen getrennten Beweis, der
+auch die ausgesparten Randbereiche abdeckt. Er gilt fuer das
+spezifizierte Vollmodell bei $0.69\le\omega_B\le0.70$ und fuer
+$1-\omega_B<\sigma<\sqrt3-\omega_B$. Setze
+$s=f^2$, $x_\pm=(\omega_B\pm\sigma)^2$ und sei $R$ die orthogonale
+Plus/Minus-Transformation. Dann ist $1<x_+<3$ und
+$0\le x_-\le4/25$. Die Speicherelimination liefert
+
+$$
+V=H(s)-R\operatorname{diag}(x_+,x_-)R^\top
+-T R\operatorname{diag}\big((1-x_+)^{-1},(1-x_-)^{-1}\big)R^\top T,
+\qquad T=I+s\operatorname{diag}(3,1),
+$$
+
+wobei $H(s)$ die Feld-Diagonalen **vor** Abzug der Frequenzen
+enthaelt, also $5/2+21s+40s^2-6s(1+s)/(1-z_B)$ und
+$5/2+7s+8s^2-2s(1+s)/(1-z_B)$. Da $x$ und $(1-x)^{-1}$
+auf jedem der beiden hier verwendeten Intervalle wachsen, ist
+der Ersatz $(x_+,x_-)\mapsto(3,4/25)$ eine untere Schranke fuer
+$V$ in quadratischer Form. Auch der Ersatz $(1-z_B)^{-1}\mapsto100/51$
+in $H$ gibt wegen der negativen Vorfaktoren eine untere Schranke.
+Damit gilt $V\succeq C_0+s C_1+s^2 C_2$. $C_0$ hat die Eigenwerte
+$0,1207/1050$. Fuer die beiden anderen symmetrischen Matrizen
+lauten die Sylvester-Daten:
+
+| Matrix | Erster Diagonaleintrag | Determinante |
+| --- | ---: | ---: |
+| $C_1$ | $1705/238$ | $2893679/509796$ |
+| $C_2$ | $11961/476$ | $353533/4046$ |
+
+Beide sind positiv definit; die Bruche stehen im
+[separaten exakten Test](../../../../tests/test_shared_memory_receiver_bound_modes.py).
+Fuer einen quadratintegrablen radialen Nullmodus $Y$ mit $Y(0)=0$
+waere somit $0=\|Y'\|^2+\langle Y,VY\rangle\ge\|Y'\|^2$.
+Eine konstante quadratintegrable Loesung ist null, und die
+invertierbaren Speicherbloecke erzwingen dann auch null im
+Speicher. Also gibt es **keinen gebundenen radialen Modus im
+offenen breiten Frequenzspalt**. Das ist eine analytische
+Erweiterung nach dem registrierten Lauf, kein zusaetzlicher
+numerischer Testpunkt oder weiteres Gate.
+
+**Lernpunkt:** Diese breite Luecke kann den Innenrest nicht als
+gebundene Mode erklaeren. Langsame Strahlung, die kleine Luecke,
+Bandkanten und der Speicherpol bleiben durch diesen Beweis offen.
+Kein Schluss, welcher dieser Beitraege den Rest tatsaechlich
+erzeugt, und kein Nachweis einer von aussen praeparierten Kernspur.

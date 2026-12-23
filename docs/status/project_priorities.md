@@ -44,9 +44,9 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Die ersten drei Zyklen sind mit jeweils **4/4** fachlich
-abgeschlossenen Gates kuratiert. Die laufende Runde steht bei
-**3/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+Vier Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
+Gates kuratiert. Die naechste Runde steht bei **0/4**; derzeit
+ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
 erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
@@ -182,15 +182,33 @@ Vorlage hat rueckwaerts bei $t=-1024$ noch $0.612$ Mindestnorm in
 $r\le120$; der Aussenstart verfehlt damit den Vertrag. Das sperrt den
 Vorwaertslauf, nicht alle denkbaren Aussenpraeparationen.
 
-**Naechster Pruefpunkt, kein Lauf:** Bei unveraendertem Kern an
-der festen gemeinsamen Fernfeldluecke einen gebundenen Anteil
-von langsamer Strahlung unterscheiden: Modus, Randabnahme und
-Ueberlapp mit derselben Vorlage, keine laengere Zeit- oder
-Fenstersuche. Danach vier fachliche Gates kuratieren, sofern
-eine gueltige Entscheidung zustande kommt. Die
-[Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
-bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
-neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.
+**[Gate ARCH-RECEIVER-BOUND-01](../../reports/project/meta/preregistration/shared_memory_receiver_bound_modes_2026-12-23.md#ergebnis-des-registrierten-laufs)**
+abgeschlossen (`no-resolved-bound-overlap-in-inset`). Beide
+Gitter liefern null Moden. Eine getrennte analytische untere
+Schranke schliesst radiale gebundene Moden in der gesamten
+breiten gemeinsamen Luecke aus. Die Ursache des Innenrests
+aus Core-Write ist damit nicht identifiziert.
+
+### Kuration der letzten vier Empfaengergates
+
+| Befund | Weiterverwenden | Zurueckstellen |
+| --- | --- | --- |
+| Fester Streuvergleich | Flussnormierung und Vakuum-/Sofortkontrolle | Frequenzsuche zur Vergroesserung desselben Effekts |
+| Aussenstart im Vakuum | Gleiche sichtbare Cauchy-Daten und spaetere kausale Auslese als Positivkontrolle | Vakuumantwort als Empfaenger- oder FIFO-Nachweis |
+| Aussenstart am Kern | Harte Innenrestschranke vor einem Vorwaertslauf | Laengere Laufzeit oder anderer Aussenschnitt fuer dieselbe Vorlage |
+| Breite Luecke | Expliziter Modenausschluss | Spektralsuche in derselben Luecke oder langsame Strahlung als ungetestete Erklaerung ausgeben |
+
+**Naechster Pruefpunkt, kein Lauf:** Den grundlegenden Paartest
+wieder vor den Empfaenger-Referenzlauf stellen. Konkret im
+unveraenderten FIFO einschaetzen, welche getrennt praeparierbaren
+lokalen Zustandskoordinaten ueber mindestens eine eigene
+Erneuerung uebertragbar waeren, ohne durch Kopfbesuche oder eine
+einzige Bahnverschiebung erklaert zu werden. Nur eine vorher
+abgeleitete weitere Koordinate oeffnet ein neues natives Gate.
+Fehlt sie, die [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
+mit dieser Grenze aktualisieren, statt Referenzprofile oder
+die kleine Fernfeldluecke auf Verdacht weiter abzusuchen.
+Der native L3-Umlauf bleibt Einzelkontrolle; keine Modellwahl.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die
