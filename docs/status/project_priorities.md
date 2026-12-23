@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Vier Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die naechste Runde steht bei **0/4**; derzeit
+Gates kuratiert. Die laufende Runde steht bei **1/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -206,16 +206,25 @@ ist in den archivierten Einzelumlaeufen nach Erneuerung lesbar
 und invariant gegen eine starre Lageaenderung. Kein Paarnachweis,
 kein neuer Lauf und kein weiterer Gate-Zaehler.
 
-**Naechster Pruefpunkt, kein Lauf:** Aus der unveraenderten
-Schreibregel eine Praeparation mit zwei getrennt erneuerbaren
-lokalen Drehsinnen herleiten oder den konkreten Kandidaten
-verwerfen. Gleiche B-Praeparation bei A-Wechsel, getrennte
-lokale Tripel ohne Bruecken ueber Abwesenheiten sowie ein
-Sichtbarkeitsbudget fuer die B-Antwort festlegen. Beim Fehlen
-eines Trennkriteriums die [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
-mit dieser Grenze aktualisieren, statt Referenzprofile oder
-die kleine Fernfeldluecke auf Verdacht weiter abzusuchen.
-Der native L3-Umlauf bleibt Einzelkontrolle; keine Modellwahl.
+**[Gate FIFO-TWO-TURN-CLOCK-01](../../reports/project/meta/preregistration/fifo_native_two_turn_clock_2026-12-23.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen (`fixed-clock-tube-excluded-at-eight-sigma`). Zwei
+volle L3-Umlaufbloecke mit Uebergaengen passen auf eine Uhr,
+aber die integrierte native Drift verfehlt in allen vier
+Vorzeichenpaaren bereits die inneren Boegen. Die notwendige
+Innovation bleibt auch bei vier Sehnen Schlauchradius ueber
+160 Standardabweichungen. Kein Paarsimulationslauf.
+
+**Naechster Pruefpunkt, kein Lauf:** In der
+[Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
+die offene Rueckkehrfrage von einer blossen zweiten Ablage
+trennen: Welche vorhandene Regel laesst zwei Orte ihren
+lokalen Zustand wirklich aus der Dynamik erneuern, und
+welcher einzige Zusatz waere dafuer gegebenenfalls noetig?
+Vergleich am selben Vertrag fuer B-Eigenzustand, Rueckwirkung
+und Ressourcenbilanz; keine neue Feld- oder Mikrodynamik waehlen.
+Ohne einen konkreten Rueckkehrmechanismus keine weitere
+Geometrie-, Takt- oder Profilvariation. Der native L3-Umlauf
+bleibt Einzelkontrolle.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

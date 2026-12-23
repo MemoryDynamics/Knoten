@@ -153,6 +153,29 @@ eigener Bilanz pruefen, etwa den geraden quadratischen Anteil
 der lokalen internen Ladung gegen den gemessenen Randfluss.
 Das liefert noch keinen bleibenden Paartransfer.
 
+**Nachtrag 2026-12-23: Zwei lokale Uhren genuegen nicht allein.**
+Der [native Takt-Test](../../reports/project/meta/preregistration/fifo_native_two_turn_clock_2026-12-23.md#ergebnis-des-registrierten-aufrufs)
+setzt statt zweier hypothetischer Voll-Reads auf derselben Uhr
+eine konkrete Zeitordnung fest:
+Ein Kopf bekommt nacheinander zwei volle lokale Umlaufbloecke und
+zeitlich aufgeloeste Uebergaenge. Diese konkrete 2098-Schritt-Vorlage
+passt ins Fenster, scheitert aber unter der vollen nativen Kraft
+schon innerhalb der lokalen Boegen. Zusammen mit dem
+[Altersbudget](../../reports/project/meta/preregistration/fifo_l3_shared_age_budget_2026-12-14.md)
+und dem [Echo](../../reports/project/meta/preregistration/fifo_l3_expired_mark_echo_2026-12-14.md)
+sind damit drei Abkuerzungen getrennt: alte Slotmasse aufteilen,
+ein gemeinsames Echo als Kopplung lesen und die zwei vorhandenen
+L3-Formen zeitlich hintereinander schalten. Kein allgemeiner
+Unmoeglichkeitssatz fuer Weg A.
+
+Vor einem weiteren Paartest braucht A eine eigene dynamische
+Rueckkehrform. Ein Ansatz unter B muss statt dessen den kleinsten
+gesetzten Zusatz deklarieren, der lokale Erneuerung **und**
+Rueckwirkung ermoeglicht, und ihn mit unveraendertem B-Eigenzustand
+und bilanziertem Austausch pruefen. Zwei unabhaengige Ablagen
+erfuellen die zweite Anforderung noch nicht. Keine Wahl einer
+neuen Kraft, Mikrodynamik oder Quantenannahme durch diesen Befund.
+
 ### Optionen
 
 | Weg | Was bleibt / kommt hinzu? | Erstes entscheidendes Ergebnis | Gegenbefund und Konsequenz |

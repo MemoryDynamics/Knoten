@@ -103,3 +103,51 @@ erneuerbare lokale Formen. Echte
 haben bereits zwei Schreiber und ein gemeinsames, angetriebenes
 Medium. Ihre Bindung ist keine Positivkontrolle fuer diese
 Ein-Schreiber-Konstruktion.
+
+## Ergebnis des registrierten Aufrufs
+
+**`fixed-clock-tube-excluded-at-eight-sigma`.** Einmaliger Aufruf
+am 2026-12-23 vom vorab gepushten Stand
+`8fabb78a085c7cd3cd47d595b6ae8c5f06511f04`.
+Der [Maschinenbericht](fifo_native_two_turn_clock_2026-12-23.json)
+enthaelt alle Bogenvektoren, getrennten Budgets und Kontrollen.
+Die Entscheidung wurde aus den archivierten Zahlen separat
+rekonstruiert, ohne neue native Reads oder Bahnen.
+
+Ein Umlauf hat 795, ein Uebergang 254 Schritte. Damit passen
+2098 Schritte in die 2400 Altersplaetze. Die isolierte
+L3-Kontrolle trifft den Bogen mit einem Residuum von
+$2.05\cdot10^{-15}$. Der groesste Abstand zwischen direkter
+Kraftsumme und nativem Read liegt bei $4.05\cdot10^{-16}$.
+
+| Lokale Drehsinne | Bogenresiduum $\|D\|$ (je links und rechts) | Schlauchbudget $U$ | Mindestens noetige Standardabweichungen |
+| --- | ---: | ---: | ---: |
+| Gleichsinnig $(+,+)$ oder $(-,-)$ | 1.341738 | 0.227881 | 11818.86 |
+| Gegenlaeufig $(+,-)$ oder $(-,+)$ | 1.313468 | 0.227703 | 11520.77 |
+
+Auf dem linken Bogen betraegt die horizontale Sollverschiebung
+$-0.9504$, die integrierte native Drift jedoch $+0.3560$ bis
+$+0.3912$. Auf dem rechten Bogen kehren sich beide Zeichen um.
+Das Vorzeichenproblem liegt also auch **innerhalb** der Umlaeufe,
+nicht nur am Portal. Die Vektorsumme sagt fuer sich noch nicht,
+welche Altersgruppe die Abweichung verursacht.
+
+Als getrennte nachtraegliche Robustheitsrechnung dient die
+globale Hessian-Schranke $L_K=1+3.5/9$ und $\sum_j w_j\le1$.
+Damit gilt fuer jeden breiteren Schlauch
+$U\le2\rho(1+m|\eta|L_K)$ bei $m=199$ Updates. Fuer
+$\rho=4\ell\simeq0.02987$ bleiben mit denselben archivierten
+Vektoren in allen acht Boegen noch mindestens 163.7 notwendige
+Standardabweichungen. Der Ausschluss haengt somit nicht nur am
+genauen Schlauchradius einer Umlaufsehne. Das ist keine Suche
+nach einer anderen Bahn oder ein Beweis gegen alle groesseren
+Schlaeuche.
+
+**Lernpunkt:** Ein gemeinsamer Takt, der beiden Orten je einen
+vollen lokalen Umlauf zuteilt, behebt hier das native Driftproblem
+nicht. Die vier Drehsinnpraeparationen sind kombinierbar, aber
+keine reproduzierbare Zwei-Traeger-Dynamik unter der nativen
+Regel. Kein Paarsimulationslauf zu dieser Vorlage. Ein neuer
+Kandidat braucht eine aus der Dynamik begruendete Rueckkehrform
+statt einer Variation von Portabstand oder Umlaufdauer entlang
+derselben Konstruktion.
