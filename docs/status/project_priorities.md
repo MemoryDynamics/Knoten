@@ -46,7 +46,7 @@ Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Die ersten drei Zyklen sind mit jeweils **4/4** fachlich
 abgeschlossenen Gates kuratiert. Die laufende Runde steht bei
-**2/4**; derzeit ist kein neuer Modelllauf geoeffnet.
+**3/4**; derzeit ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
 erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
@@ -176,12 +176,18 @@ Restnorm $5.73\cdot10^{-10}$. Die spaetere sichtbare Antwort liegt
 innerhalb des Kausalgebiets des zuvor beschriebenen Volumens.
 Nur Vakuum, kein rotierender Kern und kein nativer FIFO.
 
-**Naechster Pruefpunkt, kein Lauf:** Am festen rotierenden Kern
-eine radial symmetrische Terminalvorlage ohne lineare Ladungs- und
-Phasenprojektion auf Rueckwaerts-Praeparierbarkeit pruefen. Vor einem
-Vorwaertslauf muessen Rest im Innenraum, moegliche gebundene Anteile,
-sichtbarer Abgleich und Kausalzeit budgetiert sein. Der Vorwaertslauf
-darf Speicher nur von aussen schreiben. Die
+**[Gate ARCH-RECEIVER-CORE-WRITE-01](../../reports/project/meta/preregistration/shared_memory_receiver_core_write_2026-12-23.md#ergebnis-des-registrierten-laufs)**
+abgeschlossen (`fixed-exterior-cut-rejected`). Die feste neutrale
+Vorlage hat rueckwaerts bei $t=-1024$ noch $0.612$ Mindestnorm in
+$r\le120$; der Aussenstart verfehlt damit den Vertrag. Das sperrt den
+Vorwaertslauf, nicht alle denkbaren Aussenpraeparationen.
+
+**Naechster Pruefpunkt, kein Lauf:** Bei unveraendertem Kern an
+der festen gemeinsamen Fernfeldluecke einen gebundenen Anteil
+von langsamer Strahlung unterscheiden: Modus, Randabnahme und
+Ueberlapp mit derselben Vorlage, keine laengere Zeit- oder
+Fenstersuche. Danach vier fachliche Gates kuratieren, sofern
+eine gueltige Entscheidung zustande kommt. Die
 [Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleibt getrennt. Der native L3-Umlauf ist Einzelkontrolle;
 neue Felder, Schreiber oder Ausleseregeln sind nicht gewaehlt.

@@ -86,3 +86,60 @@ die Abwesenheit anderer innerer Moden (vgl.
   Wert muss zwischen den Rastern bis $0.005$ uebereinstimmen.
   Sonst `inconclusive`. Keine direkte Initialisierung des
   Speichers im Empfaenger im Vorwaertslauf.
+
+## Ergebnis des registrierten Laufs
+
+**`fixed-exterior-cut-rejected`.** Der einmalige Lauf vom 2026-12-23
+verwendete den vorab gepushten Stand `755cb8de06189fcbae796382167c5486e0dc89f9`.
+Der [Maschinenbericht](shared_memory_receiver_core_write_2026-12-23.json)
+enthaelt beide Raster. Alle Entscheidungsschwellen wurden an den
+gespeicherten Kennzahlen separat geprueft, ohne den Lauf zu wiederholen.
+
+| Groesse bei $t=-1024$ | $h=1/2$ | $h=1/4$ |
+| --- | ---: | ---: |
+| Harte $L^2$-Untergrenze im verbotenen Raum $r\le120$ | 0.612518 | 0.612361 |
+| Davon Norm in $r\le64$ | 0.566381 | 0.561335 |
+| Norm des gesamten Schnitts | 0.638358 | 0.638582 |
+| Relative Abweichung der quadratischen Energie | 0.00332243 | 0.000830229 |
+| Normierte neutrale Projektion | $2.95\cdot10^{-6}$ | $1.85\cdot10^{-7}$ |
+
+Die Vorkontrollen sind gueltig: Terminalprojektion unter $10^{-17}$,
+Norm ausserhalb $r=1088$ unter $10^{-98}$, Maske innen exakt null
+und Rasterdifferenz der Schnittnorm $2.23\cdot10^{-4}$. Die harte
+Untergrenze liegt in beiden Rastern weit ueber $0.05$. Der registrierte
+Vorwaertsarm wurde deshalb nicht ausgefuehrt. Bei festem Zeitpunkt
+muss jede ausserhalb $r=120$ getragene Praeparation diese konkrete
+rueckwaerts entwickelte Spur um mindestens ihre gemessene innere
+$L^2$-Norm aendern, unabhaengig von der Wahl des glatten Schnittfensters.
+Das ist eine Schranke am Start, keine Schranke fuer den spaeteren
+Fehler jeder moeglichen Aussenpraeparation.
+
+## Was der Innenrest noch nicht entscheidet
+
+Der Rest kann von diskreten inneren Moden oder von langsam
+entweichender Strahlung kommen; ein endlicher Zeitpunkt trennt das
+nicht. Neben der kleinen Luecke $0<\sigma<\sqrt{1/2}-\omega_B$
+hat das Vollmodell eine breite **gemeinsame Fernfeldluecke**:
+
+$$
+1-\omega_B<\sigma<\sqrt{3}-\omega_B
+\quad\text{(numerisch etwa }0.300940<\sigma<1.032991\text{)}.
+$$
+
+Aus der [Vakuumdispersion](shared_memory_receiver_sidebands_2026-12-15.md#offene-und-geschlossene-kanaele)
+ist $\nu_+=\omega_B+\sigma$ dort oberhalb des Pols und unterhalb des
+zweiten Laufbands; gleichzeitig bleibt $\nu_-=\omega_B-\sigma$
+zwischen $-0.334$ und $0.399$ und damit unter der ersten Laufkante
+im Betrag. Dass beide Kanaele geschlossen sind, erlaubt gebundene
+Oszillationen am Profil, weist aber keine davon nach.
+
+**Lernpunkt:** Nicht denselben Schnitt mit laengerer Laufzeit oder
+einem anderen Fenster wiederholen. Zuerst eine gebundene Mode in einer
+festen Fernfeldluecke anhand ihrer Randabnahme und ihres Ueberlapps
+mit genau dieser Terminalvorlage von einem nur langsam ablaufenden
+Anteil unterscheiden. Ein lokalisierter adjungierter Modus wuerde
+ausserdem eine direkte Aussenbilanz liefern: Der Betrag seiner
+Projektion bleibt bei reeller Eigenfrequenz erhalten und ist fuer
+ausschliesslich aussen getragene Startdaten durch seine Tail-Norm
+mal die Eingangsnorm begrenzt. Ohne solchen Nachweis keine
+Behauptung von Bindung oder genereller Nichtsteuerbarkeit.
