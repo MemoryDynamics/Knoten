@@ -1,6 +1,6 @@
 # Projektprioritaeten
 
-Stand: 2026-12-15. Diese Seite enthaelt die einzige aktive
+Stand: 2026-12-24. Diese Seite enthaelt die einzige aktive
 Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
 [aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
 Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Vier Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die laufende Runde steht bei **2/4**; derzeit
+Gates kuratiert. Die laufende Runde steht bei **3/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -229,16 +229,21 @@ $1/2$ bei gemeinsamer Energie-/Impulsbilanz. Der
 [erste inkonsistente Vertrag](../../reports/project/meta/preregistration/fifo_clocked_carrier_handoff_2026-12-23.md#technischer-abschluss-des-ersten-aufrufs)
 zaehlt nicht. Nur eine vorbereitete klassische Positivkontrolle.
 
-**Naechster Pruefpunkt, kein Lauf:** Vor einer Behauptung von
-autonomer Paarerneuerung den Ruecklauf der Referenz auf
-kleine Takt- und Endimpulsabweichungen pruefen und den naechsten
-exakten Write **beider** Orte ohne Registerreset herleiten oder
-gezielt ausschliessen. Nicht aus dem positiven endlichen
-Transfer einen gebundenen Dauerzustand ableiten. Die
-[Architekturentscheidung](architecture_decision.md#entscheidung-nach-den-paar-gates)
-bleibt als Wahl vom nativen Pfad getrennt; der native L3-Umlauf
-bleibt Einzelkontrolle. Keine Takt- oder Profiloptimierung
-anstelle einer Stabilitaetspruefung.
+**[Gate REF-CARRIER-RETURN-01](../../reports/project/meta/preregistration/fifo_clocked_carrier_return_2026-12-23.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen (festgelegte Rueckkehr verfehlt). Vor dem zweiten
+A-Write verfehlt der Traeger B beim dritten Schnitt um 4.93 bzw.
+5.60. Bereits der zweite B-Kopierfehler haengt in erster Ordnung
+vom alten Impuls ab. Keine Wiederholung mit nachgestellten Uhren.
+
+**Naechster Pruefpunkt, kein Lauf:** Was kann ein lokal
+unbeobachteter Zustand zu einer messbaren Antwort beitragen?
+Die [Projektionspruefung](../../reports/reference/fifo_hidden_projection_2026-12-24.md)
+trennt eigene verborgene Koordinaten von einem eigenstaendigen
+gemeinsamen Medium. Fuer Letzteres muss dieselbe
+Kopplung eine Vorhersage fuer Fluktuationen und eine fuer die
+Antwort auf einen Eingriff liefern. Keine neue Modellregel durch
+diese Frage; [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
+bleiben getrennt. Vor einem Architekturwechsel die Gates kuratieren.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

@@ -200,6 +200,12 @@ Register sind gesetzt. Damit ist der finite Reaktionsport
 konkret, nicht die gleichzeitige autonome Erneuerung beider
 Traeger und nicht die Herkunft dieser Zutaten aus dem FIFO.
 
+Beim [naechsten Schnitt ohne Reset](../../reports/project/meta/preregistration/fifo_clocked_carrier_return_2026-12-23.md#ergebnis-des-registrierten-aufrufs)
+verfehlt der Traeger in beiden Armen den faelligen dritten B-Eintrag,
+bevor A ein zweites Mal schreibt. Bereits der zweite B-Write ist
+linear vom alten Impuls abhaengig. Den Referenzfall deshalb nur
+als endliche Uebergabe verwenden, nicht als autonome Wiederkehr.
+
 ### Optionen
 
 | Weg | Was bleibt / kommt hinzu? | Erstes entscheidendes Ergebnis | Gegenbefund und Konsequenz |

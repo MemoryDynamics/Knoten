@@ -1,0 +1,81 @@
+{
+  "head": "2be386af143586423477fad748b6c8e3d5fe1313",
+  "detuning": 0.0009765625,
+  "arms": [
+    {
+      "sign": 1,
+      "nominal_third": {
+        "b_time": 9.16892242504378,
+        "a_time": 18.670718911730503,
+        "b_copy_error": 4.930813024142402,
+        "carrier_arrival_position": 10.643202004527092,
+        "required_old_slot_position": 5.71238898038469,
+        "max_flight_ledger_error": 1.7763568394002505e-15
+      },
+      "nominal_formula_error": 0.0,
+      "detuned_second": [
+        {
+          "tail_offset": -0.0009765625,
+          "b_time": 6.280916091767825,
+          "a_time": 18.670718911730503,
+          "b_copy_error": -0.0043679253834492116,
+          "carrier_arrival_position": 5.064215545193585,
+          "required_old_slot_position": 5.0685834705770345,
+          "max_flight_ledger_error": 0.0,
+          "max_contact_ledger_error": 0.0
+        },
+        {
+          "tail_offset": 0.0009765625,
+          "b_time": 6.285461229827119,
+          "a_time": 18.670718911730503,
+          "b_copy_error": 0.004381474009091946,
+          "carrier_arrival_position": 5.0729649445861265,
+          "required_old_slot_position": 5.0685834705770345,
+          "max_flight_ledger_error": 0.0,
+          "max_contact_ledger_error": 0.0
+        }
+      ],
+      "analytic_slope": 4.479678413452112,
+      "numerical_slope": 4.4796924889810725,
+      "slope_error": 1.4075528960155737e-05
+    },
+    {
+      "sign": -1,
+      "nominal_third": {
+        "b_time": 9.615347510798362,
+        "a_time": 18.670718911730503,
+        "b_copy_error": 5.5980028384025395,
+        "carrier_arrival_position": 11.31039181878723,
+        "required_old_slot_position": 5.71238898038469,
+        "max_flight_ledger_error": 8.881784197001252e-16
+      },
+      "nominal_formula_error": 4.440892098500626e-16,
+      "detuned_second": [
+        {
+          "tail_offset": -0.0009765625,
+          "b_time": 6.280009427428625,
+          "a_time": 18.670718911730503,
+          "b_copy_error": -0.003910850166024993,
+          "carrier_arrival_position": 5.0646726204110095,
+          "required_old_slot_position": 5.0685834705770345,
+          "max_flight_ledger_error": 0.0,
+          "max_contact_ledger_error": 0.0
+        },
+        {
+          "tail_offset": 0.0009765625,
+          "b_time": 6.286372628703001,
+          "a_time": 18.670718911730503,
+          "b_copy_error": 0.003929554136365532,
+          "carrier_arrival_position": 5.0725130247134,
+          "required_old_slot_position": 5.0685834705770345,
+          "max_flight_ledger_error": 0.0,
+          "max_contact_ledger_error": 0.0
+        }
+      ],
+      "analytic_slope": 4.014257279586959,
+      "numerical_slope": 4.014287002823949,
+      "slope_error": 2.9723236989909196e-05
+    }
+  ],
+  "outcome": "fixed-return-misses-with-linear-detuning"
+}

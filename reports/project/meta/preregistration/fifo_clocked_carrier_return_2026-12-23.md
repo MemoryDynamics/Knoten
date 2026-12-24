@@ -84,3 +84,38 @@ beliebiges endliches Fehlerfenster oder eine andere Architektur.
   Ein Aufruf, maximal 30 Sekunden, ein Thread, keine
   Nachstimmung oder Wiederholung. Dies ist ein Test der
   vorbereiteten Rueckkehr, keine Parametersuche nach Paarbindung.
+
+## Ergebnis des registrierten Aufrufs
+
+[Maschinenbericht](fifo_clocked_carrier_return_2026-12-23.json) zu
+[2be386a](https://github.com/MemoryDynamics/Knoten/commit/2be386af143586423477fad748b6c8e3d5fe1313):
+**fixed-return-misses-with-linear-detuning**. Auswertung vom
+2026-12-24, ohne Wiederholung. Der naechste Schnitt gehoert B,
+lange vor dem naechsten A-Schnitt bei $t=18.670719$.
+
+| A-Arm | Zeit B3 | Traegerort | benoetigter Altort | Differenz |
+| --- | ---: | ---: | ---: | ---: |
+| positiv | 9.168922 | 10.643202 | 5.712389 | 4.930813 |
+| negativ | 9.615348 | 11.310392 | 5.712389 | 5.598003 |
+
+Das Verfehlen folgt schon ohne Rundungswerte: $2.8<\tau_s<3.4$
+in beiden Armen. Also ist $2\pi+\tau_s<128/\sqrt{47}$ und
+$e_{B3}>3\pi/4-2+5(2.8)/4-1-1/2=3\pi/4>1$.
+Die maximale Abweichung von der nominalen Formel war kleiner
+als $5\cdot10^{-16}$, die groesste protokollierte Bilanzabweichung
+kleiner als $2\cdot10^{-15}$. Am verfehlten Ort wurde nicht geschrieben.
+
+| A-Arm | Fehler B2 bei negativem Offset | bei positivem Offset | Ableitung analytisch | zentral numerisch |
+| --- | ---: | ---: | ---: | ---: |
+| positiv | -0.004368 | 0.004381 | 4.479678 | 4.479692 |
+| negativ | -0.003911 | 0.003930 | 4.014257 | 4.014287 |
+
+Beide Ableitungsfehler liegen unter $2.98\cdot10^{-5}$.
+Der Impuls des alten Eintrags ist selbst dann relevant, wenn
+der erste Orts-Write exakt bleibt: Er aendert die Schreibkosten,
+damit die Flugzeit und so den Ort am zweiten Schnitt.
+
+**Lernpunkt:** Die vorbereitete Uebergabe bleibt eine positive
+Kontrolle fuer zwei B-Writes, setzt sich aber ohne Reset nicht
+exakt fort; weder Lyapunov-Instabilitaet noch das Scheitern eines
+toleranzbehafteten Transfers oder anderer Paarmechanismen folgt daraus.
