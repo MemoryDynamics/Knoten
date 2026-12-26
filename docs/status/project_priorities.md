@@ -1,6 +1,6 @@
 # Projektprioritaeten
 
-Stand: 2026-12-24. Diese Seite enthaelt die einzige aktive
+Stand: 2026-12-26. Diese Seite enthaelt die einzige aktive
 Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
 [aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
 Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
@@ -44,8 +44,8 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Vier Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die laufende Runde steht bei **3/4**; derzeit
+Fuenf Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
+Gates kuratiert. Die laufende Runde steht bei **0/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -235,15 +235,32 @@ A-Write verfehlt der Traeger B beim dritten Schnitt um 4.93 bzw.
 5.60. Bereits der zweite B-Kopierfehler haengt in erster Ordnung
 vom alten Impuls ab. Keine Wiederholung mit nachgestellten Uhren.
 
-**Naechster Pruefpunkt, kein Lauf:** Was kann ein lokal
-unbeobachteter Zustand zu einer messbaren Antwort beitragen?
-Die [Projektionspruefung](../../reports/reference/fifo_hidden_projection_2026-12-24.md)
-trennt eigene verborgene Koordinaten von einem eigenstaendigen
-gemeinsamen Medium. Fuer Letzteres muss dieselbe
-Kopplung eine Vorhersage fuer Fluktuationen und eine fuer die
-Antwort auf einen Eingriff liefern. Keine neue Modellregel durch
-diese Frage; [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
-bleiben getrennt. Vor einem Architekturwechsel die Gates kuratieren.
+**[Gate FIFO-HIDDEN-FEEDBACK-01](../../reports/project/meta/preregistration/fifo_hidden_feedback_2026-12-26.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen (verzoegerte Rueckwirkung vorhergesagt). Bei
+bekannter Gaussrepulsion und $H=3$ reichen fuenf sichtbare
+Positionen zur Vorhersage in zwei vorbereiteten Faellen. Ein
+Abspielen nur der verborgenen Bewegung reproduziert den ersten
+sichtbaren Write nach Auslenkung exakt, verfehlt den zweiten
+in beiden Faellen. Kein Nachweis eines weiteren Traegers.
+
+### Kuration von Takt, Uebergabe und Rueckwirkung
+
+| Befund | Behalten | Nicht erneut verfolgen |
+| --- | --- | --- |
+| Zwei L3-Bloecke | Integrierte Drift gegen verlangte Bahn pruefen | Zwei Einzelumlaeufe nach Taktplan zu einem Paar erklaeren |
+| Endliche Referenzuebergabe | Antwort nach Erneuerung mit Kosten des alten Eintrags und Rueckimpuls | Energieerhaltung als Nachweis wiederholter Uebergabe |
+| Fehlende Rueckkehr | Naechstes Ereignis aus der fortgesetzten Bahn bestimmen | Rotoren oder Register zum Schliessen des Zyklus neu setzen |
+| Verdeckte Koordinaten | Passive Gleichheit und sichtbare Direktantwort in der Abspielkontrolle erhalten | Gesamtantwort als isolierten Rueckwirkungseffekt ausgeben oder das Kurzfenster auf L3 uebertragen |
+
+**Naechster Pruefpunkt, kein Lauf:** In der vorhandenen linearen
+[Feldreferenz](../../reports/reference/shared_memory_passive_response_2026-12-26.md)
+pruefen, ob ein endliches, nur sichtbares Messfenster an zwei
+Wellenzahlen die aktive Antwort an einer dritten mit einer
+Fehlerschranke enger als der Abstand zur Abspielkontrolle festlegt.
+Bei unaufgeloesten Linien keine Vorhersage aus dem Modellinneren
+ergaenzen. Kein neuer Traeger-, Frequenzsuch- oder Streulauf.
+[Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
+bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
 **Was wir aus den Umwegen behalten.** Eine Zwei-Peak-Spur ist noch
 kein Paar: Der Ringbefund trennt Auslesekoordinaten, aber nicht die

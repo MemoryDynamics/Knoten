@@ -143,3 +143,38 @@ liefert im Querread mehr als $0.04(0.01)(0.0006)(0.01)=2.4\cdot10^{-9}$.
   behalten. Kein Nachweis einer thermischen Rauschquelle, zweier
   lokaler Traeger, einer Feldkopplung oder von Quantenstatistik.
   Keine Extrapolation auf den gemischten L3-Kernel mit langem Speicher.
+
+## Ergebnis des registrierten Aufrufs
+
+[Maschinenbericht](fifo_hidden_feedback_2026-12-26.json) zu
+[33f194f](https://github.com/MemoryDynamics/Knoten/commit/33f194f5f053749525cabba48d3449f4ed6226f9):
+**predicted-delayed-feedback**. Ein Aufruf, 22 native Updates
+einschliesslich der Kontrollen, keine Wiederholung. Die beiden
+sichtbaren Spuren stimmen bis $p_1$ exakt ueberein. Erst $y_2$
+trennt die Praeparationen um $0.0002711195905$. Groesste
+Konditionszahl 26.168. Der maximale absolute Fehler der 36
+vorausberechneten Ortskomponenten lag bei $2.22\cdot10^{-16}$.
+
+| alte verborgene Koordinate | erster sichtbarer Abstand | Differenz in y beim zweiten Write | beim dritten Write |
+| --- | ---: | ---: | ---: |
+| $+1$ | 0 | 0.000002361206 | 0.000004634810 |
+| $-1$ | 0 | 0.000000866873 | 0.000001692191 |
+
+Differenzen jeweils dynamisch minus abgespielt bei **gleicher**
+Auslenkung. Der dritte Write ersetzt den letzten Eintrag vom
+Zeitpunkt der Auslenkung. Das zeigt keine dauerhafte Speicherung:
+Die Aufzeichnung wird auch dann weiter eingespielt und bereits
+entstandene Lageunterschiede wirken fort.
+
+**Einordnung nach der Auswertung, kein Kriterium:** Im Verhaeltnis
+zu $|y_4^{\rm live}-y_4^{\rm passiv}|$ betragen die Differenzen
+nur 0.0763 bzw. 0.0271 Prozent. Die meiste Querantwort gibt es
+auch ohne dynamische Rueckwirkung des verborgenen Kanals.
+Das Verhaeltnis ist kein Anteil an einer Energiebilanz.
+Die hohe Rechengenauigkeit bei exakten Eingangsdaten sagt nichts
+ueber die Aufloesbarkeit bei Messrauschen oder unbekanntem Kernel.
+
+**Lernpunkt:** Die geordnete Projektion des bekannten Einzel-FIFO
+sagt eine kleine, verzoegerte Rueckwirkung voraus, die eine passiv
+identische Aufzeichnung verfehlt; deshalb im Medienvergleich das
+verdeckte Signal allein abspielen und die direkte Antwort beibehalten.
