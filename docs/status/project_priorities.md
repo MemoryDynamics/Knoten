@@ -1,6 +1,6 @@
 # Projektprioritaeten
 
-Stand: 2026-12-26. Diese Seite enthaelt die einzige aktive
+Stand: 2026-12-27. Diese Seite enthaelt die einzige aktive
 Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
 [aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
 Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
@@ -44,8 +44,8 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Fuenf Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die laufende Runde steht bei **3/4**; derzeit
+Sechs Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
+Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -272,11 +272,29 @@ und bekannten Startslots bleibt die Mehrdeutigkeit bei $2k$ auf
 allen 16 L3-Spuren unter 0.793 Prozent einer frischen Schwankung
 ($|k|=1$). Die Schranke gilt nicht fuer ungenaue Messwerte.
 
-**Naechster Pruefpunkt, kein Lauf:** Kann eine zeitlich verteilte
-Aenderung einer Einzelspur bei endlicher Toleranz wie eine zweite
-Mode aussehen, ohne unter der nativen Regel extrem unplausibel
-zu sein? Keine Achsenwahl, keine Suche nach einer besseren Uhr.
-Keine erneute Suche nach Effekten im linearen Referenzmedium.
+**[Gate FIFO-OVERLAP-01](../../reports/project/meta/preregistration/fifo_two_write_overlap_2026-12-27.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei endlicher Toleranz reichen zwei zeitversetzte
+Aenderungen auf jeder der 8+8 Einzelspuren fuer einen scheinbar
+getrennten Kanal. Die Dichtepruefung schliesst die Rueckwirkung
+bis zum Ausscheiden beider Eintraege ein. Kein unabhaengiges Feld.
+
+### Kuration von Feldantwort und Modenvergleich
+
+| Befund | Behalten | Nicht weiterverfolgen |
+|---|---|---|
+| REF-WINDOW-01 | Eingriff trennt passiv gleiche Signale | Mehr Spektrallinien als Nachweis eines aktiven Speichers |
+| REF-LOCAL-01 | Raeumliche Trennung und gemeinsame Antwortprognose | Aus der gesetzten Feldgleichung eine FIFO-Herleitung machen |
+| FIFO-ALIAS-01 | Exakte komplexe Reads, bekannte Startslots und Aufloesung trennen | Weitere Suche nach Richtung, Wellenzahl oder Lesetakt |
+| FIFO-OVERLAP-01 | Gegenbahnen unter derselben Regel einschliesslich aller Folgekosten pruefen | Aus einer Schwellenueberschreitung einen zweiten Freiheitsgrad ableiten |
+
+**Naechster Pruefpunkt, kein Lauf:** Der
+[Zugriff auf zwei Einstellungen](../../reports/reference/fifo_local_setting_access_2026-12-27.md)
+ist schon mit zwei vorbereiteten alten Positionen moeglich. Auch
+eine paarweise Intensitaet entsteht beim ersten Schritt durch blosses
+Quadrieren. Bleibt diese Beschraenkung beim naechsten nativen
+Schritt erhalten? Nur die vorhergesagte dritte Differenz bei drei
+getrennt praeparierten Eingaben gegen den festgehaltenen Kraftleseort
+pruefen. Kein neuer Traeger und kein Detektormodell als Input.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 

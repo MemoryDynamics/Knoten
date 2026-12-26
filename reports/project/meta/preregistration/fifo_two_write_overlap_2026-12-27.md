@@ -129,3 +129,41 @@ unabhaengigen Wiederholungen.
   Eignung offen. In beiden Faellen Kuration nach vier Gates vor
   jedem weiteren Lauf. Kein Beleg fuer Quanten, eine autonome
   Rauschquelle oder zwei wechselwirkende Knoten.
+
+## Ergebnis des registrierten Aufrufs
+
+**finite-tolerance-mimic.** Ein regulaerer Archivaufruf auf
+[2f151d8](https://github.com/MemoryDynamics/Knoten/commit/2f151d8f7eb601df8aba749a6c83baaa21486668),
+zuerst 8/8 vorbereitete Kontrollen, dann 8/8 Leerstarts. Pro
+Startart zwei Panels mit je vier Treffern. Keine neue Simulation.
+[Maschinenbericht](fifo_two_write_overlap_2026-12-27.json) und
+[Entscheidungspruefung](../../../../tests/test_fifo_two_write_archive.py).
+
+| Groesse | Vorbereitet | Leer |
+|---|---:|---:|
+| Groesstes Maximum bei $k$ | 0.87701 | 0.87946 |
+| Kleinster Kontrast bei $2k$ | 1.13281 | 1.13279 |
+| Kontrolle: kleinstes Maximum bei $k$ | 1.17573 | 1.17390 |
+| Kontrolle: groesster Kontrast bei $2k$ | 0.93179 | 0.93182 |
+| Groesste Norm der Innovationsdifferenz | 1.77179 | 1.77179 |
+| Kleinstes $A(X)$ | 0.21134 | 0.21952 |
+
+Gerundete Extremwerte ueber beide Vorzeichen und alle acht Bahnen
+je Startart, $A(X)$ bereits ueber beide Vorzeichen gemittelt.
+Die ersten vier Zeilen sind in der jeweiligen frischen RMS-Skala
+angegeben. Einzelne Logdichteverhaeltnisse reichen von etwa
+$-5.819$ bis $+2.680$. Die Entscheidung verlangt **nicht**,
+dass jede der beiden Gegenbahnen einzeln ein hohes Gewicht hat.
+
+Zwei Verschiebungen der Groesse $0.75\varepsilon$ und $\varepsilon$
+genuegen hier. Bei der Grundmode schwaechen sich ihre Beitraege
+teilweise ab, bei der zweiten Harmonischen verstaerken sie sich.
+Mit dem anderen relativen Vorzeichen kehrt sich der Effekt um.
+Nach dem zweiten Write fallen beide Kontraste bis zum ersten
+Austritt mit demselben Faktor $r$ je Schritt; nach beiden Austritten
+ist der Unterschied exakt fort. Das ist keine autonome Schwingung.
+
+**Gelernt:** Selbst ein unter dem nativen Bahngesetz plausibler
+Schwellenkontrast kann durch eine einzelne Spur entstehen; um
+einen zweiten Beitrag zu identifizieren, muessen die Orte und
+Zeitpunkte des Informationszugangs kontrolliert werden.
