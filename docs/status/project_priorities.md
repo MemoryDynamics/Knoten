@@ -44,8 +44,8 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Sechs Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
+Sieben Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
+Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -308,10 +308,34 @@ festen verborgenen Laengen gibt es zwei relative Orientierungen.
 Selbst ohne ihre Zuordnung zu kennen, passen die sichtbaren
 Antwortmengen nicht zu einem gemeinsamen additiven Abspielen.
 
-**Naechster Pruefpunkt, kein Lauf:** Reichen bei zwei verborgenen
-Richtungen die sichtbaren Wertebereiche noch fuer diese Trennung?
-Die gesamte Winkelmenge statt ausgewaehlter Beispiele behandeln.
-Wertebereiche nicht mit Haeufigkeiten gleichsetzen.
+**[Gate FIFO-ANGLE-01](../../reports/project/meta/preregistration/fifo_hidden_angle_2026-12-27.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei freien Winkeln passen alle vier Wertebereiche
+gleichzeitig zu einem additiven Hintergrund. Die Winkelkontrollen
+pruefen die Formel, der Intervallschluss deckt alle Winkel ab.
+Verteilungen und gemeinsam vorbereitete Antworten koennen abweichen.
+
+### Kuration von Anregung und verborgener Bewegung
+
+| Befund | Behalten | Nicht weiterverfolgen |
+|---|---|---|
+| FIFO-ORDER-01 | Bewegung des Leseorts kontrollieren | Inkrementquadrat generell als Intensitaet linearer Amplituden deuten |
+| FIFO-BACKGROUND-01 | Gleiche Anfangskraft und getrennte Gegenphasen | Einen periodischen Eingang als selbsterzeugtes Rauschen ausgeben |
+| FIFO-ADDRESS-01 | Vollstaendige Antwortmengen und alle Zuordnungen | Von verborgener Rueckwirkung auf einen zweiten Traeger schliessen |
+| FIFO-ANGLE-01 | Wertebereich, Verteilung und gemeinsame Praeparation trennen | Die zwei binaeren Endlagen fuer beliebige Dimensionen benutzen |
+
+Die [Abklinggrenze](../../reports/reference/fifo_orientation_and_motion_2026-12-27.md)
+schliesst den kleinen rauschfreien $H=4$-Test als dauerhafte
+Fluktuationsquelle aus. Keine weiteren Winkelscans. Die
+Isotropierechnung ist eine analytische Aussage ueber festgelegte
+Praeparationen, kein ermitteltes Gesetz ihrer Entstehung.
+
+**Naechster Pruefpunkt, kein Lauf:** Am bereits entstandenen
+[L3-Umlauf](../../reports/project/meta/preregistration/fifo_native_empty_formation_gate_2026-12-14.md)
+nach der Formation nur die frischen Innovationen abschalten.
+Bei gleicher Vorgeschichte Bewegung und vorab festgelegten
+Rekurrenzfehler gemeinsam pruefen: Stillstand, vorhersagbarer
+Umlauf und uebrige Bewegung unterscheiden. Kein Frequenzfit,
+keine Identifikation eines verbleibenden Fehlers mit Zufall.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 

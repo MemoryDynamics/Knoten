@@ -110,3 +110,31 @@ Adapter, nicht die Vollstaendigkeit des Intervalls.
   blossen Wertebereichen ableiten. Vor weiteren Laeufen die vier
   Gates kuratieren, insbesondere gemeinsame Vorbereitung gegen
   ungekoppelte Stichproben abgrenzen.
+
+## Ergebnis des registrierten Aufrufs
+
+**additive-ranges.** Ein regulaerer Aufruf auf
+[d8d4d8e](https://github.com/MemoryDynamics/Knoten/commit/d8d4d8e9436928b6ef6d5b7b803bd1b63ae9d433).
+48 native Schritte, mpmath.iv 1.3.0 mit 50 Dezimalstellen.
+Alle 16 Endwerte aus der vorherigen Pruefung und alle 24
+inneren Antworten stimmen im vorgegebenen Fehlerband mit der
+Winkelformel ueberein. [Maschinenbericht](fifo_hidden_angle_2026-12-27.json)
+und [Nachpruefung der Intervallprojektionen](../../../../tests/test_fifo_hidden_angle_archive.py).
+
+| Untergrenzen $M_i$ in Einheiten von $10^{-15}$ | 00 | 01 | 10 | 11 |
+|---|---:|---:|---:|---:|
+| $c=0$ | 11906954791 | 73084202 | 133500143 | 12113287677 |
+| $c=1$ | 11931450457 | 49747770 | 90938736 | 12085451735 |
+
+Die kleinste Reserve ist $4.9747770\cdot10^{-8}$ und damit
+groesser als $10^{-8}$. Bei 00 in beiden Kontexten und 11 im
+zweiten ist die einfache Monotoniebedingung nicht nachgewiesen;
+hier ist der volle Kruemmungszuschlag schon abgezogen.
+Die drei Winkelproben allein haetten die Aussage fuer die
+Zwischenwinkel nicht gerechtfertigt.
+
+**Gelernt:** Bei freiem Winkel kann eine gemeinsame additive
+Darstellung alle vier Wertebereiche zugleich treffen. Das ist
+keine Gleichheit der Haeufigkeiten oder der Reaktion auf dieselbe
+Praeparation. Die [getrennte Rechnung zu Streuung und Fortsetzung](../../../reference/fifo_orientation_and_motion_2026-12-27.md)
+benutzt die vorliegenden Daten, ohne einen weiteren Lauf.
