@@ -115,3 +115,33 @@ von der binaeren Orientierung pruefen. Andernfalls keine staerkere
 Aussage aus den separat bekannten verborgenen Vorzeichen ableiten.
 Ein positiver Test wuerde eine reine gemeinsame Wiedergabe ausschliessen,
 keinen zweiten Traeger, spontane Zufallsquelle oder Feldursprung belegen.
+
+## Ergebnis des registrierten Aufrufs
+
+**nonadditive-support.** Ein regulaerer Aufruf auf
+[70aa2df](https://github.com/MemoryDynamics/Knoten/commit/70aa2df7e2d5c0d665eda6749428476f9aa75884).
+16 vorbereitete Zustaende, je ein gemeinsamer erster Schritt und
+zwei zweite Schritte. [Maschinenbericht](fifo_hidden_address_2026-12-27.json)
+und [Nachrechnung aller Zuordnungen](../../../../tests/test_fifo_hidden_address_archive.py).
+
+| Groesse | $c=0$ | $c=1$ |
+|---|---:|---:|
+| Kleinster Abstand der beiden Antworten einer Einstellung | $2.64180\cdot10^{-8}$ | $1.80178\cdot10^{-8}$ |
+| Minimum $\gamma$ unter 16 Zuordnungen | $4.66662\cdot10^{-8}$ | $3.17300\cdot10^{-8}$ |
+| Gemischte Differenz bei $\sigma=-1$ | $-1.07088\cdot10^{-7}$ | $-7.29247\cdot10^{-8}$ |
+| Gemischte Differenz bei $\sigma=+1$ | $1.07082\cdot10^{-7}$ | $7.29209\cdot10^{-8}$ |
+
+Die Spannweite des ersten sichtbaren Orts war je Kontext null.
+Im Kontrollarm blieben die gemischten Differenzen unter
+$4.34\cdot10^{-19}$ im Betrag. Der groesste Abstand zu den
+Dezimalwerten war kleiner als $1.67\cdot10^{-18}$. Beide Minima
+sind mehr als 79-mal so gross wie $4\delta$. Die Abstandspruefung
+nutzt die vollstaendigen zwei Antwortwerte jeder Kombination.
+Das blosse gleichgewichtete Mittel der beiden letzten Tabellenzeilen
+laege dagegen in beiden Faellen unter der Toleranz im Betrag.
+
+**Gelernt:** Bei dieser binaeren Praeparation unterscheidet schon
+der zweite sichtbare Schritt den geometrisch mitbewegten Speicher
+von jedem eingabeunabhaengigen additiven Abspielen. Bei weiteren
+verborgenen Raumrichtungen muss die gesamte Winkelmenge geprueft
+werden: Die beiden Vorzeichen genuegen dann nicht.

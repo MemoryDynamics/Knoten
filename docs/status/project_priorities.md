@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Sechs Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -302,12 +302,16 @@ sechs Phasen die Vorzeichen, aber jedes Gegenphasenpaar
 behaelt den vorhergesagten negativen Rest. Der deterministische
 Verlauf war ein vorgegebener Eingang, keine Rauschquelle aus Memory.
 
-**Naechster Pruefpunkt, kein Lauf:** Kann eine verborgene
-Raumkoordinate, die selbst die alten Positionen liest, eine
-sichtbare Antwort erzeugen, die sich auch bei unbekannter
-Zuordnung der Phasen von einer gemeinsamen Wiedergabe unterscheidet?
-Die zwei alten Adressen und die erste sichtbare Bewegung in der
-Wiedergabekontrolle erhalten. Keine Auswahl nach dem Vorzeichen.
+**[Gate FIFO-ADDRESS-01](../../reports/project/meta/preregistration/fifo_hidden_address_2026-12-27.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei einer einzigen verborgenen Raumrichtung und
+festen verborgenen Laengen gibt es zwei relative Orientierungen.
+Selbst ohne ihre Zuordnung zu kennen, passen die sichtbaren
+Antwortmengen nicht zu einem gemeinsamen additiven Abspielen.
+
+**Naechster Pruefpunkt, kein Lauf:** Reichen bei zwei verborgenen
+Richtungen die sichtbaren Wertebereiche noch fuer diese Trennung?
+Die gesamte Winkelmenge statt ausgewaehlter Beispiele behandeln.
+Wertebereiche nicht mit Haeufigkeiten gleichsetzen.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
