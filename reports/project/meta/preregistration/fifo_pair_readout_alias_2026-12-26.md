@@ -153,3 +153,37 @@ erforderlichen standardisierten ersten Innovationen um mehr als
   verteilte Abweichungen die Folgerung bei endlicher Genauigkeit
   aendern. Das Gate belegt weder einen zweiten Traeger noch die
   Entstehung eines Feldes, von Quantenstatistik oder Gravitation.
+
+## Ergebnis des registrierten Aufrufs
+
+**two-step-alias-below-fresh-scale.** Ein Archivaufruf auf
+[68875f0](https://github.com/MemoryDynamics/Knoten/commit/68875f09ceb0542e6e5b67b96691d0ec5d5e3366),
+keine erneute Simulation. [Maschinenbericht](fifo_pair_readout_alias_2026-12-26.json)
+und [Nachpruefung der Entscheidung](../../../../tests/test_fifo_pair_alias_archive.py).
+Die beiden Startarten verwenden dieselben acht Seeds, nicht 16
+unabhaengige Replikate.
+
+| Start | Unter der Schranke | Huelle der Endintervalle in x | Obergrenze alle Richtungen und Zeiten |
+|---|---:|---:|---:|
+| Vorbereitet | 8/8 | 91267104 bis 143513968 | 527991038 |
+| Leer | 8/8 | 90873721 bis 301897987 | 529643588 |
+
+Die beiden letzten Spalten sind in Einheiten von $10^{-18}$
+angegeben. Die Huelle reicht von der kleinsten Untergrenze bis
+zur groessten Obergrenze; sie ist kein Konfidenzintervall.
+Auch die groesste Obergrenze ist kleiner als **0.793 Prozent**
+der Unterkante $66807859624\cdot10^{-18}$ von $\rho_2$.
+Die Mehrdeutigkeit ist geometrisch nicht null, liegt aber bei
+exakter Uebereinstimmung der Grundmode an allen 1500 geraden
+Zeitpunkten weit unter der festgelegten Vergleichsskala.
+
+Die Bedingungen der analytischen Gegenprobe sind in beiden Armen
+erfuellt. Schon bei endlicher Toleranz kann das letzte Paar einen
+groesseren Kontrast erzeugen. Die Differenz von mehr als 33
+standardisierten Einheiten gilt nur fuer die erste Innovation
+dieser Konstruktion, nicht fuer jede moegliche Gegenbahn.
+
+**Gelernt:** Bei exakten Reads erklaert der groebere Takt hier
+keinen Kontrast der Groesse eines frischen Writes; bei endlicher
+Genauigkeit ist deshalb die Plausibilitaet zeitlich verteilter
+Aenderungen zu pruefen, nicht die beste Messrichtung.

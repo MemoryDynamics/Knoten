@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Fuenf Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die laufende Runde steht bei **2/4**; derzeit
+Gates kuratiert. Die laufende Runde steht bei **3/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -266,13 +266,16 @@ Zwei Zeitgewichtungen desselben Impulses schliessen auch einen
 festen nichtnegativen Rueckstellterm bei gleicher Geschwindigkeit
 und Normierung aus. Weder zwei Traeger noch eine Feldherleitung.
 
-**Naechster Pruefpunkt, kein Lauf:** Zurueck zur
-[nativen Modenerneuerung](../../reports/reference/fifo_harmonic_renewal_2026-12-26.md).
-Am vorhandenen L3-Archiv vorab eine feste Wellenzahl, Richtung,
-Blockphase und Aufloesung fuer den Zweischrittvergleich festlegen.
-Ist die maximal verborgene zweite Harmonische eines Einzelkopfs
-kleiner als die Aufloesung, erklaert diese Zeitvergroeberung keinen
-messbaren neuen Kanal. Eine groessere Obergrenze ist kein Nachweis.
+**[Gate FIFO-ALIAS-01](../../reports/project/meta/preregistration/fifo_pair_readout_alias_2026-12-26.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei exakt gleicher Grundmode an jedem zweiten Schritt
+und bekannten Startslots bleibt die Mehrdeutigkeit bei $2k$ auf
+allen 16 L3-Spuren unter 0.793 Prozent einer frischen Schwankung
+($|k|=1$). Die Schranke gilt nicht fuer ungenaue Messwerte.
+
+**Naechster Pruefpunkt, kein Lauf:** Kann eine zeitlich verteilte
+Aenderung einer Einzelspur bei endlicher Toleranz wie eine zweite
+Mode aussehen, ohne unter der nativen Regel extrem unplausibel
+zu sein? Keine Achsenwahl, keine Suche nach einer besseren Uhr.
 Keine erneute Suche nach Effekten im linearen Referenzmedium.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.

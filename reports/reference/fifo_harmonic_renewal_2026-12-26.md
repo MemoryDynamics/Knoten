@@ -122,21 +122,18 @@ ueber die Wahrscheinlichkeit der alternativen Bahnen. Die
 [konstruierten Tests](../../tests/test_fifo_harmonic_renewal.py)
 verwenden die native Schreibkante, keine Zieltrajektorien.
 
-## Naechste Entscheidung
+## Abgleich am L3-Archiv
 
 Ein einzelner skalarer Rohspeicher ist kein exakter Ersatz fuer
 eine unabhaengige zweite, dauerhaft erneuerte raeumliche Mode
 bei vollstaendig bekannter erster Mode. Das betrifft weder
 Ensemblemittel noch nichtlineare gemeinsame Observablen. Bei
 Glaettung vor dem Read sind die beiden Fourierfaktoren separat
-zu beruecksichtigen. Zeitliche Grobkoernung ist offen.
+zu beruecksichtigen.
 
-Am vorhandenen nativen Kontrollarchiv fuer eine vorab festgelegte
-Laengenskala und Leserichtung die **maximal verborgene** zweite
-Harmonische bei Zweischrittablesung gegen die Aufloesung eines
-frischen Writes pruefen. Keine Auswahl guenstiger Achsen oder
-Paarzeichen nach Sichtung. Ist bereits die geometrische Schranke
-kleiner, kann der Uebergang von einem auf zwei Schritte dort
-keinen aufloesbaren neuen Kanal erklaeren. Ist sie groesser,
-genuegt das nicht: Die erforderlichen alternativen Bahnen muessen
-auch dynamisch plausibel sein.
+Bei [Auslese jedes zweiten Schritts](../project/meta/preregistration/fifo_pair_readout_alias_2026-12-26.md#ergebnis-des-registrierten-aufrufs)
+ist die geometrische Mehrdeutigkeit in x positiv. Bei exakt gleicher
+Grundmode und gleichen Startslots bleibt sie fuer jede Richtung
+mit $|k|=1$ unter 0.793 Prozent der bedingten RMS-Schwankung eines
+frischen Writes bei $2k$. Diese Skala ist keine Nachweisgrenze.
+Die Schranke setzt exakte Reads voraus, nicht nur kleine Fehler.
