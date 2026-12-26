@@ -133,3 +133,41 @@ nicht fuer den Autor des Versuchs unbekannt. Die Einschliessung
 ist bedingt auf die Modellklasse, kein Beweis, dass eine beliebige
 Messreihe aus ihr stammt. Das Gate prueft weder die Entstehung der
 Fluktuationen noch die raeumliche Kopplung zweier lokaler Traeger.
+
+## Ergebnis des registrierten Aufrufs
+
+[Maschinenbericht](shared_memory_response_window_2026-12-26.json) zu
+[a6d59ef](https://github.com/MemoryDynamics/Knoten/commit/a6d59ef0c64917de8033ae1a86a9b007b66006a0):
+**separated-visible-forecast**. Ein Aufruf, keine Wiederholung.
+Die Einlinienkontrolle wurde wegen fehlenden gesicherten Rangs
+verworfen. Alle 19 Rundungszellen der Feldmessungen bestanden
+die separate Pruefung. Der Praediktor erhielt davon nur die
+ersten 16 Ortswerte.
+
+| Groesse | untere Grenze | obere Grenze |
+| --- | ---: | ---: |
+| $\lambda_-(0)$ | 0.499972673 | 0.500026710 |
+| $\lambda_+(0)$ | 2.999956898 | 3.000044016 |
+| $\lambda_-(2)$ | 0.734375683 | 0.734499149 |
+| $\lambda_+(2)$ | 4.765419492 | 4.765709980 |
+| $\Omega^2$ | 0.999613304 | 1.000394556 |
+| $g^2$ | 0.997858558 | 1.002155442 |
+
+| Antwort bei $q=1,t=2$ | Prognose aus gerundeten Passivdaten | Messintervall nach Abzug der passiven Spur |
+| --- | --- | --- |
+| Dynamischer Speicher | $[-0.186414972,-0.182076927]$ | $[-0.184248,-0.184246]$ |
+| Abgespielter Speicher | $[-0.304181147,-0.299503043]$ | $[-0.301844,-0.301842]$ |
+
+Beide Messintervalle liegen vollstaendig in ihrem eigenen
+Prognoseband. Der Abstand der nach aussen gerundeten Baender
+ist $0.113088071$, mehr als das 24-Fache der groesseren Breite
+$0.004678104$. Das ist eine deterministische Fehlereinschliessung,
+kein Konfidenzniveau. Der beobachtete Kontrast ist $0.117596$;
+im direkten Vergleich faellt der gemeinsame Basiswert heraus.
+
+**Lernpunkt:** Die kurzen Spuren reichen in der vorgegebenen
+linearen Klasse fuer zwei unterscheidbare Antwortprognosen,
+identifizieren aber ohne Eingriff keine Rueckwirkung. Als
+naechstes [raeumlich getrennte, endliche Messgebiete](../../../reference/shared_memory_local_window_2026-12-26.md)
+statt einer globalen Mode pruefen. Kein Transfer der Parametergesetze
+oder der Frequenzgrenze auf den nativen FIFO.

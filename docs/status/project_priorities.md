@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Fuenf Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die laufende Runde steht bei **0/4**; derzeit
+Gates kuratiert. Die laufende Runde steht bei **1/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -252,13 +252,19 @@ in beiden Faellen. Kein Nachweis eines weiteren Traegers.
 | Fehlende Rueckkehr | Naechstes Ereignis aus der fortgesetzten Bahn bestimmen | Rotoren oder Register zum Schliessen des Zyklus neu setzen |
 | Verdeckte Koordinaten | Passive Gleichheit und sichtbare Direktantwort in der Abspielkontrolle erhalten | Gesamtantwort als isolierten Rueckwirkungseffekt ausgeben oder das Kurzfenster auf L3 uebertragen |
 
-**Naechster Pruefpunkt, kein Lauf:** In der vorhandenen linearen
-[Feldreferenz](../../reports/reference/shared_memory_passive_response_2026-12-26.md)
-pruefen, ob ein endliches, nur sichtbares Messfenster an zwei
-Wellenzahlen die aktive Antwort an einer dritten mit einer
-Fehlerschranke enger als der Abstand zur Abspielkontrolle festlegt.
-Bei unaufgeloesten Linien keine Vorhersage aus dem Modellinneren
-ergaenzen. Kein neuer Traeger-, Frequenzsuch- oder Streulauf.
+**[Gate REF-WINDOW-01](../../reports/project/meta/preregistration/shared_memory_response_window_2026-12-26.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen (getrennte Antwortprognosen). Zweimal acht gerundete
+sichtbare Ortswerte genuegen in der linearen Referenz fuer die
+Antwortbaender einer dritten Fouriermode. Deren Abstand uebersteigt
+die groessere Breite um den Faktor 24. Eine einzelne Linie wird
+abgelehnt. Keine Identifikation aus passiven Daten allein.
+
+**Naechster Pruefpunkt, kein Lauf:** Die [lokale Folgeprognose](../../reports/reference/shared_memory_local_window_2026-12-26.md)
+fuer getrennte Kugelgebiete durch eine unabhaengige, endliche
+Zeitrechnung ueber das volle raeumliche Spektrum pruefen. Vorab
+Abschneide- und Integrationsfehler getrennt unter die Trennschranke
+bringen. Die Geltung der Referenzgleichung bei allen Wellenzahlen
+bleibt Voraussetzung. Kein neuer Traeger-, Frequenzsuch- oder Streulauf.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
