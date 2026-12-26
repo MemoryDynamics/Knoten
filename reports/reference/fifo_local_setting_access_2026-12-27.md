@@ -125,14 +125,9 @@ Kraefte glatt sind. Mit $f'(x)=(1-x^2)e^{-x^2/2}$ haben
 $\Delta_1G,\Delta_2J$ positives, $\Delta_2G,\Delta_1J,\Delta_3F$
 negatives Vorzeichen. Der kubische Koeffizient ist strikt negativ.
 Die paarweise Form ist damit **nicht strukturell geschuetzt**.
-Das ist eine Klein-$\eta$-Vorhersage, noch kein numerischer Befund
-am Vier-Slot-Modell und kein experimenteller Test der Born-Regel.
-
-**Ein naechster Vergleich:** Fuer eine vorab begrenzte feste
-Schrittstaerke die dritte Differenz beider Inkrementquadrate am
-unveraenderten Update gegen eine Auswertung von $G$ am alten
-Ort null pruefen. Letztere entfernt den Einfluss des Kopfwechsels
-und muss in der dritten Differenz null liefern. Ist die native
-Differenz getrennt, entfaellt die Identifikation dieses Quadrats
-mit der geschlossenen paarweisen Regel. Keine Wahl anderer
-Detektoren oder Positionen nach Ergebnis.
+[FIFO-ORDER-01](../project/meta/preregistration/fifo_three_input_readout_2026-12-27.md#ergebnis-des-registrierten-aufrufs)
+prueft das Vorzeichen am nativen Update fuer $\eta=1/16$.
+Die dritte Differenz tritt erst beim zweiten Schritt hervor.
+Das ist kein experimenteller Test der Born-Regel. Bereits in der
+[nichtlinearen Optik](https://doi.org/10.1103/PhysRevA.107.032211)
+koennen hoehere Differenzen ohne Bruch der Quantenregeln auftreten.

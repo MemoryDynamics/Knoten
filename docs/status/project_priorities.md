@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Sechs Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **1/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -287,14 +287,21 @@ bis zum Ausscheiden beider Eintraege ein. Kein unabhaengiges Feld.
 | FIFO-ALIAS-01 | Exakte komplexe Reads, bekannte Startslots und Aufloesung trennen | Weitere Suche nach Richtung, Wellenzahl oder Lesetakt |
 | FIFO-OVERLAP-01 | Gegenbahnen unter derselben Regel einschliesslich aller Folgekosten pruefen | Aus einer Schwellenueberschreitung einen zweiten Freiheitsgrad ableiten |
 
-**Naechster Pruefpunkt, kein Lauf:** Der
-[Zugriff auf zwei Einstellungen](../../reports/reference/fifo_local_setting_access_2026-12-27.md)
-ist schon mit zwei vorbereiteten alten Positionen moeglich. Auch
-eine paarweise Intensitaet entsteht beim ersten Schritt durch blosses
-Quadrieren. Bleibt diese Beschraenkung beim naechsten nativen
-Schritt erhalten? Nur die vorhergesagte dritte Differenz bei drei
-getrennt praeparierten Eingaben gegen den festgehaltenen Kraftleseort
-pruefen. Kein neuer Traeger und kein Detektormodell als Input.
+**[Gate FIFO-ORDER-01](../../reports/project/meta/preregistration/fifo_three_input_readout_2026-12-27.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bereits zwei direkt gelesene alte Positionen erlauben
+[perfekte Paritaet](../../reports/reference/fifo_local_setting_access_2026-12-27.md).
+Bei drei getrennt praeparierten Eingaben ist das Inkrementquadrat
+im ersten Schritt rein paarweise, beim zweiten nicht mehr. Die
+Kontrolle mit festgehaltenem Lesepunkt bleibt paarweise. Damit
+scheidet die allgemeine Identifikation dieses Quadrats mit dem
+Intensitaetsgesetz getrennter linearer Amplituden aus.
+
+**Naechster Pruefpunkt, kein Lauf:** Die
+[Grenze der Hintergrundmittelung](../../reports/reference/fifo_common_background_2026-12-27.md)
+bei gleichen Anfangskraeften nativ pruefen: ein festgelegter
+verdeckter Phasenverlauf gegen die Kontrolle ohne Hintergrund.
+Der Verlauf waere Testinput, kein hergeleitetes Rauschgesetz.
+Keine Aenderung von Kernel oder Messregel.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 

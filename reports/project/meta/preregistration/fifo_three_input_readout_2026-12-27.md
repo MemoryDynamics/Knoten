@@ -53,3 +53,33 @@ Groesse auf optische Versuche, keine Folgerung fuer alle Memory-
 Observablen. [Programm](../../../../experiments/current/reference/fifo_three_input_readout.py),
 ein Aufruf auf einem Thread, 16 native Updates, maximal 30 Sekunden,
 keine Wiederholung und kein Scan.
+
+## Ergebnis des registrierten Aufrufs
+
+**negative-third-difference** auf
+[2f84c31](https://github.com/MemoryDynamics/Knoten/commit/2f84c317d9f7408655f045308cca207349dc933c).
+Ein Aufruf, 16 native Updates, acht vorgegebene Anfangszustaende,
+keine statistischen Replikate. [Maschinenbericht](fifo_three_input_readout_2026-12-27.json)
+und [Kontrolle aus den acht Ecken](../../../../tests/test_fifo_three_input_archive.py).
+
+| Groesse | Wert |
+|---|---:|
+| Erster Paarterm, $c=0$ | $-2.62268843\cdot10^{-6}$ |
+| Dritte Differenz beim ersten Schritt | $4.19\cdot10^{-20}$ |
+| Beim zweiten Schritt mit festgehaltenem Lesepunkt, Formel | $0$ |
+| Beim zweiten nativen Schritt | $-3.50185281753\cdot10^{-9}$ |
+| Beim zweiten Schritt, direkte Formel | $-3.50185281752\cdot10^{-9}$ |
+
+Der groesste absolute Unterschied zwischen einer nativen Ecke
+und dem jeweiligen Dezimalwert ist kleiner als $2.46\cdot10^{-20}$.
+Die dritte Differenz im zweiten Schritt betraegt im Betrag rund
+0.134 Prozent des **ersten** Paarterms. Das quantifiziert die
+Groessenordnung in diesem Beispiel, nicht die Genauigkeit einer
+optischen Messung oder ein universelles Verhaeltnis.
+
+**Gelernt:** Selbst wenn die aelteste Ablage schon fort ist, hat
+sie den Leseort der verbliebenen Kraefte beeinflusst; daher ist
+das rohe Inkrementquadrat nicht bei jeder Fortschreibung eine
+rein paarweise Auslese. Ob die Mittelung ueber eine unbeobachtete
+Umgebung dies strukturell reparieren kann, ist eine
+[getrennte Frage](../../../reference/fifo_common_background_2026-12-27.md).
