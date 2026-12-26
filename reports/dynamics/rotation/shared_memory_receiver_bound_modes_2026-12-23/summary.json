@@ -1,0 +1,45 @@
+{
+  "head": "809f06fbbfe107321ef526558b9a0fe458e93e4b",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "omega": 0.699060213008927,
+  "band": [
+    0.325,
+    1.0
+  ],
+  "grids": [
+    {
+      "radius": 144.0,
+      "spacing": 0.25,
+      "vacuum_counts": [
+        0,
+        0
+      ],
+      "counts": [
+        0,
+        0
+      ],
+      "modes": [],
+      "energy_gram_defect": 0.0,
+      "total_energy_fraction": 0
+    },
+    {
+      "radius": 168.0,
+      "spacing": 0.125,
+      "vacuum_counts": [
+        0,
+        0
+      ],
+      "counts": [
+        0,
+        0
+      ],
+      "modes": [],
+      "energy_gram_defect": 0.0,
+      "total_energy_fraction": 0
+    }
+  ],
+  "max_mode_shift": 0.0,
+  "overlap_refinement_difference": 0,
+  "outcome": "no-resolved-bound-overlap-in-inset"
+}
