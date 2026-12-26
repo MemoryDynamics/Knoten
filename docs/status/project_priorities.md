@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Fuenf Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die laufende Runde steht bei **1/4**; derzeit
+Gates kuratiert. Die laufende Runde steht bei **2/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -259,12 +259,21 @@ Antwortbaender einer dritten Fouriermode. Deren Abstand uebersteigt
 die groessere Breite um den Faktor 24. Eine einzelne Linie wird
 abgelehnt. Keine Identifikation aus passiven Daten allein.
 
-**Naechster Pruefpunkt, kein Lauf:** Die [lokale Folgeprognose](../../reports/reference/shared_memory_local_window_2026-12-26.md)
-fuer getrennte Kugelgebiete durch eine unabhaengige, endliche
-Zeitrechnung ueber das volle raeumliche Spektrum pruefen. Vorab
-Abschneide- und Integrationsfehler getrennt unter die Trennschranke
-bringen. Die Geltung der Referenzgleichung bei allen Wellenzahlen
-bleibt Voraussetzung. Kein neuer Traeger-, Frequenzsuch- oder Streulauf.
+**[Gate REF-LOCAL-01](../../reports/project/meta/preregistration/shared_memory_local_transfer_2026-12-26.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen (lokale Antwort getrennt). Zwei disjunkte Messvolumen
+liefern im linearen Vakuum den vorhergesagten Abspielkontrast.
+Zwei Zeitgewichtungen desselben Impulses schliessen auch einen
+festen nichtnegativen Rueckstellterm bei gleicher Geschwindigkeit
+und Normierung aus. Weder zwei Traeger noch eine Feldherleitung.
+
+**Naechster Pruefpunkt, kein Lauf:** Zurueck zur
+[nativen Modenerneuerung](../../reports/reference/fifo_harmonic_renewal_2026-12-26.md).
+Am vorhandenen L3-Archiv vorab eine feste Wellenzahl, Richtung,
+Blockphase und Aufloesung fuer den Zweischrittvergleich festlegen.
+Ist die maximal verborgene zweite Harmonische eines Einzelkopfs
+kleiner als die Aufloesung, erklaert diese Zeitvergroeberung keinen
+messbaren neuen Kanal. Eine groessere Obergrenze ist kein Nachweis.
+Keine erneute Suche nach Effekten im linearen Referenzmedium.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 

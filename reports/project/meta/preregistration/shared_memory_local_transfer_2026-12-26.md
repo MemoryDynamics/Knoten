@@ -156,3 +156,43 @@ Felder, Daempfung oder hoehere Ableitungen werden nicht erfasst.
 - Kein Nachweis zweier Knoten oder einer Emergenz aus FIFO. Bei
   Erfolg die trennenden Messungen als Referenz behalten, nicht
   weitere Abstaende oder Frequenzen auf groessere Effekte absuchen.
+
+## Ergebnis des registrierten Aufrufs
+
+[Maschinenbericht](shared_memory_local_transfer_2026-12-26.json) zu
+[862c587](https://github.com/MemoryDynamics/Knoten/commit/862c587bf55f74c71207ec3f8ee164234a9db97c).
+Ein Aufruf, 384 positive Stuetzstellen, keine Wiederholung. Alle
+Angaben sind Einschliessungen einschliesslich Abschneidefehler,
+bedingt auf die dokumentierte Rechenbasis. Vor der ersten Ankunft
+liegt bei allen drei Armen null im Intervall
+$[-1.4889,1.4915]\cdot10^{-8}$; die abgeschnittene Summe allein
+ist nicht null.
+
+| Arm | $Y_1(12)$ | $Y_2(12)$ |
+| --- | --- | --- |
+| dynamisch | [0.000756439945, 0.000756469748] | [0.000187259510, 0.000187289313] |
+| abgespielt | [0.000587275744, 0.000587305547] | [0.000174688324, 0.000174718127] |
+| $b_*=17/8$ | [0.000708603019, 0.000708632823] | [0.000199203358, 0.000199233162] |
+
+**Primaer: spatial-feedback-separated.** Die dynamische Unterkante
+liegt ueber 0.00072, die Abspieloberkante unter 0.00064. Der
+verbleibende Abstand ist mindestens 0.000169134398.
+
+**Zusatz: constant-term-excluded.** Bei Rate eins liegt die
+dynamische Antwort mindestens 0.000047807122 ueber der Kontrolle
+mit $b_*$. Bei Rate zwei liegt dieselbe Kontrolle mindestens
+0.000011914045 ueber der dynamischen Antwort. Das uebersteigt
+die jeweiligen Preise fuer das endliche Fenster. Kein festes
+$b\ge0$ in der oben begrenzten Ein-Feld-Klasse erklaert beide
+Antworten. Das ist keine eindeutige Identifikation des Speichers
+unter allen moeglichen Alternativen.
+
+[Archivpruefung](../../../../tests/test_local_transfer_archive.py):
+Intervallentscheidungen und Hochfrequenzzuschlag aus dem Bericht,
+ohne Neuberechnung der Zielsummen.
+
+**Lernpunkt:** Die lineare Feldreferenz unterscheidet lokal eine
+dynamische Rueckwirkung vom Abspielen und von einem festen
+Rueckstellterm; fuer eine Herleitung aus FIFO zuerst die
+[unabhaengige Erneuerung raeumlicher Moden](../../../reference/fifo_harmonic_renewal_2026-12-26.md)
+pruefen. Kugelgebiete sind hier Messvolumen, keine Teilchen.
