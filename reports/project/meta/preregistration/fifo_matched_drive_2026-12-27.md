@@ -115,3 +115,31 @@ asymmetrische Verteilungen.
   Speichergeometrie liest. Bei Widerspruch zuerst die Herleitung
   und den Bedeutungsumfang der gemeinsamen Reaktion revidieren.
   Keine Amplituden- oder Phasensuche.
+
+## Ergebnis des registrierten Aufrufs
+
+**signed-residual.** Ein regulaerer Aufruf auf
+[d0b06d9](https://github.com/MemoryDynamics/Knoten/commit/d0b06d92725a267a667a04045816bc6295b7121c),
+112 native Updates. [Maschinenbericht](fifo_matched_drive_2026-12-27.json)
+und [Nachrechnung aus den Einzelinkrementen](../../../../tests/test_fifo_matched_drive_archive.py).
+
+| Phase und Gegenphase | $D$ bei erster Phase | $D$ bei Gegenphase | Mittel |
+|---|---:|---:|---:|
+| 0, 3 | 9.349993 | -10.490995 | -0.570501 |
+| 1, 4 | 4.410313 | -5.573475 | -0.581581 |
+| 2, 5 | -5.573475 | 4.410313 | -0.581581 |
+
+Werte in Einheiten von $10^{-9}$. Kontrolle ohne Anregung
+$-5.85293\cdot10^{-10}$, Gesamtmittel der sechs Phasen
+$-5.77887\cdot10^{-10}$. Jeder Einzelwert hat das vorhergesagte
+Vorzeichen. Alle drei Gegenphasenmittel, das Gesamtmittel und die
+Kontrolle liegen im vorab begrenzten Band. Bei exakter Quadrierung
+der archivierten binaeren Inkremente weicht keine der 14 gemischten
+Differenzen um mehr als $8.47\cdot10^{-19}$ von der direkten
+Produktformel ab. Das ist eine Konsistenzkontrolle der Rechnung,
+kein Unsicherheitsband fuer ein physikalisches Experiment.
+
+**Gelernt:** Selbst kraeftige entgegengesetzte Ausschlaege koennen
+einen festen Dreierterm hinterlassen; als naechsten Unterschied
+zur gemeinsamen Anregung deshalb den eigenen Zugriff einer
+verborgenen Koordinate auf die alten Positionen pruefen.

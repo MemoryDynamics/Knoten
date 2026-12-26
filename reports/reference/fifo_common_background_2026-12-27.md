@@ -101,9 +101,11 @@ die **exakte** Deutung dieses Quadrats als paarweise Auslese bei
 beliebigen unabhaengigen Eingaben. Weder die Quantenmechanik
 selbst noch jedes Modell mit Feldern verlangt genau diese Auslese.
 
-**Naechster Pruefpunkt:** Bei gleicher Anfangskraft und festem
-Hintergrund die gemischte Antwort am unveraenderten Update gegen
-die Produktformel pruefen. Dabei einen festgelegten verdeckten
-Phasenverlauf ohne neue Zufallsziehungen und die Kontrolle ohne
-Hintergrund trennen. Der verdeckte Verlauf ist ein Testinput,
-keine aus Memory hergeleitete Feldquelle.
+**Abgleich bei begrenztem Hintergrund:**
+[FIFO-BACKGROUND-01](../project/meta/preregistration/fifo_matched_drive_2026-12-27.md#ergebnis-des-registrierten-aufrufs)
+testet die Produktformel bei gleicher Anfangskraft mit sechs
+vorgegebenen Phasen und der Nullkontrolle. Im deklarierten
+Intervall laesst sich fuer alle symmetrischen Verteilungen des
+ersten Beitrags sogar ein Abstand von null beweisen. Die sechs
+Phasen pruefen eine dieser Verteilungen, nicht den allgemeinen
+Satz. Der Verlauf ist ein Testinput, keine hergeleitete Feldquelle.
