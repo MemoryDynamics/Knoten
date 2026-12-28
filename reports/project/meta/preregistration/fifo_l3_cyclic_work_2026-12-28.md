@@ -173,3 +173,104 @@ veranschaulicht die Bilanz, er ist kein Beweis der Portgrenze.
   Schritt; neuer x-Ort, Kraft, Arbeit). Keine Energiekosten des
   externen Reglers, keine Temperatur und keine physikalischen
   Einheiten abgeleitet.
+
+## Ergebnis des registrierten Aufrufs
+
+**active-port.** Ein regulaerer Aufruf auf
+[f9c2ece](https://github.com/MemoryDynamics/Knoten/commit/f9c2ece19be50b7e54a4a6f11dceca01d1354697).
+Die Rechnung liefert $\mu_1=198.984505$ und $g=9.120123$.
+[Maschinenbericht](fifo_l3_cyclic_work_2026-12-28.json),
+[Rohwerte](fifo_l3_cyclic_work_2026-12-28.npy),
+[unabhaengige Nachrechnung aus Altersgewichten und Ortsarchiv](../../../../tests/test_fifo_l3_cyclic_work_archive.py).
+
+| Groesse | Wert in der festgelegten Normierung |
+|---|---:|
+| Zugefuehrte Arbeit ohne Memory-Kraft | +0.148776337 |
+| Zugefuehrte Arbeit mit Memory-Kraft | -1.066286518 |
+| Verhaeltnis | -7.167043760 |
+| Groesster Endabstand eines Slots vom Startwert | unter $4.34\cdot10^{-19}$ |
+
+Die direkte Alterssumme und die kontrollierten Schritte stimmen
+bei der Arbeit auf $10^{-12}$ ueberein. Beim Halten ist die
+Verschiebung null; der Regler kann trotzdem eine Kraft ausueben.
+Das exakte Schliessen im Beweis folgt aus der vorgegebenen
+Ortsfolge, nicht aus der endlichen Rechengenauigkeit.
+
+Auf allen acht **freien** Spuren sind sowohl der aufsummierte
+Abfall als auch die aufsummierte Erhoehung durch Aktualisierung
+jeweils 1.79025158 (gerundet). Die Nettoveraenderung von $U$
+bleibt betragsmaessig unter $1.41\cdot10^{-9}$, der groesste
+einzelne Fehler der Aktualisierungsformel unter $1.79\cdot10^{-15}$.
+Die Bewegung senkt das Lesepotential, das laufende Ersetzen der
+Spur hebt es wieder an. Die beiden Zahlen gehoeren nicht in die
+Arbeitszeilen der Tabelle: anderer Versuch, andere Normierung,
+kein angeschlossener Verbraucher.
+
+**Gelernt:** Selbst ohne frischen Zufall ist L3 an diesem Anschluss
+aktiv. Die beobachtete Erneuerung des Lesepotentials erklaert
+keine physikalische Energiezufuhr. Das ist eine Grenze der
+Interpretation, kein Nachweis kostenloser Energie.
+
+## Folgerung fuer gekoppelte Koepfe
+
+Nachtraegliche analytische Folgerung, **kein Paarlauf**. Betrachte
+beliebig viele, aber endlich viele Koepfe der obigen Klasse,
+jeweils $g_i\le1$, $\eta_i>0$, $w_{i,1}>0$. Alle nichtinternen
+Einfluesse seien im Kraftanschluss erfasst. Eine Kopplung mit
+eigenem, nach unten beschraenktem Vorrat $E$ erfuelle fuer jeden
+Schritt $\Delta E+\sum_i f_i\cdot v_i\le0$. Ein endliches
+Anfangsbudget und keine weitere Zufuhr sind wesentlich.
+
+Im obigen Vorratsbeweis laesst sich fuer Alter eins der
+verbleibende nichtnegative Rest behalten. Mit unterdruecktem
+Kopfindex ist
+
+$$
+f_n\cdot v_n-\Delta S_n\ge
+\frac{1-g}{\alpha}\|v_n\|^2+
+\frac{\eta w_1}{2\alpha}
+[\kappa-|c(\|v_{n-1}\|)|]\|v_{n-1}\|^2 .
+$$
+
+Das folgt aus $d_{1,n}=v_{n-1}$ und derselben Produktschranke
+mit $|c|$ statt $\kappa$ fuer genau diesen Summanden. Die Summe
+aller rechten Seiten ueber Koepfe und Zeit ist durch den anfangs
+verfuegbaren Gesamtvorrat begrenzt. Fuer jedes $\delta>0$ gilt
+$\sup_{r\ge\delta}|c(r)|<\kappa$ wegen Stetigkeit und Abfall
+gegen null. Jeder Schritt mit Laenge mindestens $\delta$ kostet
+somit einen festen positiven Betrag, auch im kritischen Fall.
+**Alle Schrittweiten gehen gegen null.** Das beweist weder
+Konvergenz der Orte noch den Ausschluss statischer Bindung, einer
+eigenen Feldbewegung oder einer endlich langen Anregung.
+
+Weder die [direkten Kreuzreads](../../../reference/fifo_pair_translation_balance_2026-12-23.md)
+noch ein quantisiertes Feld sind hier als passive Kopplung
+nachgewiesen. L3 selbst hat $g>1$, liegt also **ausserhalb**
+dieser Mehrkopfaussage.
+
+## Gegenprobe ohne Wegvorgabe
+
+Analytische Lastreferenz, **nicht** Teil der registrierten
+Simulation. Setze am selben Anschluss eine lineare Bremse
+$f_n=-\gamma v_n$, $\gamma>0$. Sie nimmt bei jedem Schritt
+$\gamma\|v_n\|^2$ auf und kann nie Arbeit einspeisen. Die Kraft
+bezieht sich auf den **aktuellen** Schritt, nicht den vorherigen.
+Die implizite Gleichung ist eindeutig aufloesbar:
+
+$$
+v_n=\frac{\eta}{1+\alpha\gamma}
+\sum_a w_a c(\|d_{a,n}\|)d_{a,n},
+\qquad g_{\rm Last}=\frac{g}{1+\alpha\gamma}.
+$$
+
+Bei $g>1$ existiert daher fuer jede Bremse mit
+$0<\gamma<(g-1)/\alpha$ eine passend vorbereitete gleichfoermige
+Bewegung, die ohne weitere Eingabe dauerhaft positive Arbeit
+pro Schritt an die Last abgibt. Eine passive **endliche**
+Energiequelle im Anfangs-FIFO kann auch dies nicht bezahlen.
+Fuer $g_{\rm Last}\le1$ und $w_1>0$ klingen die Schritte nach
+dem vorigen Argument fuer die effektive Einzelregel ab. Das ist
+keine Aussage ueber den Gesamtbetrag der Bremsarbeit am Grenzpunkt.
+Die Gleichung beweist keine Attraktion der geraden Bahn, keinen
+belasteten stabilen Kreis und keine physikalische Realisierung
+der Bremse. Eine stationaere volle Historie bleibt exakt in Ruhe.

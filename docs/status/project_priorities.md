@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Acht Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **1/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -370,10 +370,22 @@ Die [gemeinsame Grenze fuer Interferenz und Koinzidenz](../../reports/reference/
 verlangt dieselbe Praeparation und dieselben Armbeitraege fuer beide
 Messungen. Kein Quantengate ohne begruendete Auslese.
 
-**Naechster Pruefpunkt, kein Lauf:** Ist der Abfall des nativen
-Lesepotentials ein verfuegbarer Vorrat? Die [exakte Aktualisierungsbilanz](../reference/memory_pair_energy.md#2-exakte-diskrete-bilanz)
-am entstandenen L3-Einzelumlauf mit der Rueckkehr seiner
-Speicherform vergleichen. Keine zusaetzlichen Empfaenger ansetzen.
+**[Gate FIFO-WORK-01](../../reports/project/meta/preregistration/fifo_l3_cyclic_work_2026-12-28.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei L3 ersetzt das Schreiben nahezu den gesamten
+Abfall des Lesepotentials. Am Kopfanschluss ist die zugefuehrte
+Arbeit im geschlossenen Weg negativ. Fuer die untersuchte
+Kernelklasse ist $g=1$ zugleich Passivitaetsgrenze und Schwelle
+gleichfoermiger Eigenbewegung. Bei passiven Koepfen und rein
+passiver Kopplung endlicher Anfangsenergie klingen die Schritte ab.
+
+**Naechster Pruefpunkt, kein Lauf:** Was bleibt an den gebildeten
+Umlaeufen unter [rein bremsender Last](../../reports/project/meta/preregistration/fifo_l3_cyclic_work_2026-12-28.md#gegenprobe-ohne-wegvorgabe)
+ohne Wegvorgabe? Die Existenz einer vorbereiteten geraden Bahn
+unterhalb der Lastgrenze ersetzt keinen Test ihrer Erreichbarkeit.
+Nur als deklarierte Referenz: Arbeitet die Memory-Regel dauerhaft
+gegen die Last, ist die Herkunft dieser Leistung vor jeder
+Teilcheninterpretation zu klaeren. Keine Suche nach Empfaengern
+oder Detektionsschwellen ohne bilanzierten Uebertrag.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
