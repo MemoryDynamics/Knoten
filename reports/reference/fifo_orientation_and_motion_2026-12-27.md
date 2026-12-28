@@ -120,7 +120,8 @@ $$
 Die Residuen muessen dafuer nicht unabhaengig sein. Die Schranke
 gilt fuer ein vorab festes Fenster ohne Auswahl nach dessen
 Ergebnis. Sie ist kein nachtraeglicher p-Wert fuer die alten
-Archive. Das Gegenexperiment selbst waere eine neue Fortsetzung
-und muss erst registriert werden. Ein verbleibendes Residuum
+Archive. Der [registrierte Abschaltvergleich](../project/meta/preregistration/fifo_l3_switch_off_2026-12-27.md#ergebnis-des-registrierten-aufrufs)
+testet zusaetzlich die offene Vorhersage ueber ein ganzes
+Speicherfenster an acht gebildeten L3-Umlaeufen. Ein verbleibendes Residuum
 koennte auch von einer zweiten Frequenz oder einem Transienten
 stammen; es beweist keinen fundamentalen Zufall.

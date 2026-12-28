@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Sieben Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **1/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -329,13 +329,18 @@ Fluktuationsquelle aus. Keine weiteren Winkelscans. Die
 Isotropierechnung ist eine analytische Aussage ueber festgelegte
 Praeparationen, kein ermitteltes Gesetz ihrer Entstehung.
 
-**Naechster Pruefpunkt, kein Lauf:** Am bereits entstandenen
-[L3-Umlauf](../../reports/project/meta/preregistration/fifo_native_empty_formation_gate_2026-12-14.md)
-nach der Formation nur die frischen Innovationen abschalten.
-Bei gleicher Vorgeschichte Bewegung und vorab festgelegten
-Rekurrenzfehler gemeinsam pruefen: Stillstand, vorhersagbarer
-Umlauf und uebrige Bewegung unterscheiden. Kein Frequenzfit,
-keine Identifikation eines verbleibenden Fehlers mit Zufall.
+**[Gate FIFO-CLOCK-01](../../reports/project/meta/preregistration/fifo_l3_switch_off_2026-12-27.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Nach der Formation und Abschalten der Innovationen
+bleiben 8/8 L3-Umlaeufe in Bewegung. Zwei sichtbare Inkremente
+mit der bekannten Frequenz sagen einen weiteren vollen Austausch
+voraus. Alle acht weiter angeregten Kontrollen verfehlen diese
+Vorhersage auf der Skala eines frischen Impulses.
+
+**Naechster Pruefpunkt, kein Lauf:** Am entstandenen L3-Umlauf
+aktive Rueckwirkung von einer passiv identischen Wiedergabe der
+verdeckten Koordinate trennen. Die direkte Antwort des sichtbaren
+Kopfes in beiden Armen erhalten. Die Bewegung eines einzelnen
+gemeinsamen Umlaufs allein ist kein Nachweis eines zweiten Traegers.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 

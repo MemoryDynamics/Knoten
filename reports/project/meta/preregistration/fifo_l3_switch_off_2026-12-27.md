@@ -111,3 +111,72 @@ Nur dieses Formmass erlaubt Translation und eigentliche Rotation.
   Daten, Wiederanlauf oder nichtendlichen Werten. Vollstaendige
   neue Positionen speichern, Achsen: Arm (zuerst driven), Seed
   in Archivfolge, Schritt 1 bis 4800, Koordinate x und y.
+
+## Ergebnis des registrierten Aufrufs
+
+**clock.** Ein regulaerer Aufruf auf
+[3bde93b](https://github.com/MemoryDynamics/Knoten/commit/3bde93b28e936d6240fea938edc675d2b1cd6862).
+Alle acht letzten Archivwrites reproduziert, alle acht
+weiter angeregten Kontrollen **residual**, alle acht
+Abschaltarme **clock**. Je 4/4 in beiden Panels, darunter
+zusammen drei positive und fuenf negative Drehsinne. 76808
+native Updates einschliesslich Wiederanlaufkontrolle.
+[Maschinenbericht](fifo_l3_switch_off_2026-12-27.json),
+[alle neuen Positionen](fifo_l3_switch_off_2026-12-27.npy) und
+[unabhaengige Nachrechnung](../../../../tests/test_fifo_l3_switch_off_archive.py).
+
+| Groesse, Bereich ueber die acht Starts | Weiter angeregt | Abgeschaltet |
+|---|---:|---:|
+| Rekurrenzfehler im ersten Block | 2.402 bis 2.490 | $3.15\cdot10^{-6}$ bis $1.81\cdot10^{-5}$ |
+| Rekurrenzfehler im zweiten Block | 2.370 bis 2.509 | $3.92\cdot10^{-10}$ bis $1.80\cdot10^{-9}$ |
+| Offene Vorhersage im zweiten Block | 1.030 bis 2.154 | $2.83\cdot10^{-6}$ bis $2.40\cdot10^{-5}$ |
+| Kleinste bis groesste relative Schrittlaenge | 0.99672 bis 1.00348 | 0.999999983 bis 1.000000017 |
+| Groesstes $D_0/r_*$ am Ende | 0.000134 | $2.15\cdot10^{-11}$ oder kleiner |
+
+Die Fehler sind RMS in Einheiten der frueheren Anregungsstaerke,
+nicht relative Positionsfehler. Der zweite Block umfasst gut drei
+Umlaeufe. Die zwei sichtbaren Inkremente 2201 und 2400 nach
+Verzweigung genuegten mit bekanntem $\theta$ zur Vorhersage
+der x-Inkremente 2401 bis 4800. Sehr kleine Rekurrenzfehler
+liegen nahe der Rechengenauigkeit; daraus keine exakte Gleichheit
+oder asymptotische Rate abschaetzen.
+
+Die Bewegung bleibt erhalten, die Abweichung vom Takt nicht auf
+der Skala eines neuen Gaussimpulses. Das unterscheidet Fortbestand
+der Bewegung von Fortbestand des Rauschens. Acht bereits gebildete
+Kreise, eine Frequenz und das feste Zeitfenster erlauben keinen
+Schluss auf jeden Parameterpunkt oder auf Entstehung ohne Anregung.
+
+**Gelernt:** Ein vorhersagbares Signal ist weder Stillstand noch
+Nachweis einer neuen Fluktuationsquelle; als Naechstes bei
+unveraenderter direkter Antwort die Rueckwirkung der verdeckten
+Koordinate gegen eine passiv identische Aufzeichnung pruefen.
+
+## Einordnung nach dem Lauf: Wie viele Umlaeufe?
+
+Fuer die vorgeschriebene Rekurrenz ist eine Kontrolle fuer jede
+endliche Anzahl $N$ moeglich. Bilden wir aus den sichtbaren
+Inkrementen eine feste lineare Summe $V_n=\sum_i a_i v_{i,n}$,
+so gilt bei gemeinsamer Frequenz
+
+$$
+R_n[V]=\sum_i a_i R_n[v_i],\qquad
+\mathrm{RMS}(R[V])\le\sum_i |a_i|\,\mathrm{RMS}(R[v_i]).
+$$
+
+Der zweite Schritt ist die Dreiecksungleichung fuer gleich lange
+Fenster. Bei idealen Kreisen verschwindet das Residuum exakt:
+Selbst beliebige Phasen und Drehsinne ergeben zusammen nur eine
+Schwingung derselben Frequenz oder Ausloeschung. Fuer konvexe
+Mittel der acht Abschaltspuren gilt der groesste beobachtete
+RMS-Fehler als Obergrenze fuer das Rekurrenzresiduum.
+
+Das ist kein numerischer Mehrknotenlauf. Andere Frequenzen,
+dynamische Kopplung oder nichtlineare Messung koennen die
+Voraussetzungen aendern. Eine neue Frequenz oder gemeinsame
+Schwingung waere aber noch kein Nachweis quantisierter Besetzung.
+Die Zahl von Anregungen eines Feldes ist nicht automatisch die
+Zahl mikroskopischer Traeger. Als Vergleich liefern
+[Levin und Wen](https://arxiv.org/abs/cond-mat/0404617) in
+Quantenmodellen kollektive Eichbosonen und Fermionen; die
+Quantenstruktur ist dort bereits vorausgesetzt.
