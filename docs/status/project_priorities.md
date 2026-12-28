@@ -1,6 +1,6 @@
 # Projektprioritaeten
 
-Stand: 2026-12-27. Diese Seite enthaelt die einzige aktive
+Stand: 2026-12-28. Diese Seite enthaelt die einzige aktive
 Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
 [aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
 Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Sieben Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **1/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -336,11 +336,18 @@ mit der bekannten Frequenz sagen einen weiteren vollen Austausch
 voraus. Alle acht weiter angeregten Kontrollen verfehlen diese
 Vorhersage auf der Skala eines frischen Impulses.
 
-**Naechster Pruefpunkt, kein Lauf:** Am entstandenen L3-Umlauf
-aktive Rueckwirkung von einer passiv identischen Wiedergabe der
-verdeckten Koordinate trennen. Die direkte Antwort des sichtbaren
-Kopfes in beiden Armen erhalten. Die Bewegung eines einzelnen
-gemeinsamen Umlaufs allein ist kein Nachweis eines zweiten Traegers.
+**[Gate FIFO-RETURN-01](../../reports/project/meta/preregistration/fifo_l3_projected_return_2026-12-28.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei 8/8 L3-Einzelumlaeufen trennt die zweite
+sichtbare Antwort den aktiven Kopf von der passiv identischen
+Wiedergabe. Die Antwort ist aus zwei sichtbaren Inkrementen und
+der bekannten Kreisgeometrie vorhersagbar.
+
+**Naechster Pruefpunkt, kein Lauf:** In der
+[klassischen Kollektivreferenz](../../reports/reference/collective_memory_stability_2026-11-07.md)
+die relative Bewegung bei deckungsgleichen L3-Umlaeufen und einem
+gemeinsamen normierten Speicher bestimmen. Gibt es fuer diesen
+Mechanismus eine Mindestzahl, die den Gleichlauf stabilisiert?
+Keine Einfuehrung neuer Schreiber als native Freiheitsgrade.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 

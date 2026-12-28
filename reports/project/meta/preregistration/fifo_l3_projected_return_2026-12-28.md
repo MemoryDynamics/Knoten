@@ -103,3 +103,32 @@ einer Einzelspur, nicht ein zusaetzlicher Kopplungsparameter.
   Rohdatenachsen: Seed in Archivfolge, Zeitpunkt, Auslenkung
   $(0,-h,+h)$ und x-Werte (aktiv 1, aktiv 2, Wiedergabe 1, Wiedergabe 2).
   Kein Nachweis einer zweiten Quelle, von Fernwirkung oder Quantisierung.
+
+## Ergebnis des registrierten Aufrufs
+
+**projected-return.** Ein regulaerer Aufruf auf
+[51fce17](https://github.com/MemoryDynamics/Knoten/commit/51fce1752a8f025272e82199c20d60e8ccbf4e27),
+1536 native Updates. Alle passiven x-Werte wurden exakt reproduziert.
+Der erste sichtbare Write stimmte auch mit Auslenkung in beiden
+Armen exakt ueberein. Im zweiten Write trennten sich die Antworten.
+[Maschinenbericht](fifo_l3_projected_return_2026-12-28.json),
+[Rohwerte](fifo_l3_projected_return_2026-12-28.npy) und
+[Nachrechnung mit reeller Kreisrekonstruktion und Hesse-Matrix](../../../../tests/test_fifo_l3_projected_return_archive.py).
+
+| Groesse | Befund |
+|---|---:|
+| Bestandene Umlaeufe | 4/4 und 4/4 |
+| RMS des Antwortquotienten, Bereich ueber die acht Umlaeufe | 0.0000384729 bis 0.0000385263 |
+| Groesster absoluter Fehler der 128 Prognosen | kleiner als $9.32\cdot10^{-12}$ |
+| RMS der rohen Abstaende, beide Auslenkungen je Umlauf | $8.87\cdot10^{-9}$ bis $8.89\cdot10^{-9}$ |
+
+Der Effekt ist klein: Die Ableitung des direkten ersten Writes
+lag zwischen 0.996 und 1.013. Die hohe Vorhersagegenauigkeit
+setzt bekannte Frequenz, Kernel und praezise Eingangsdaten voraus.
+Ein einzelner deterministischer Umlauf kann also zugleich passiv
+wie eine Uhr aussehen und auf Eingriffe anders reagieren als eine
+Aufzeichnung. Die verdeckte Richtung ist hier Teil desselben Ortes.
+
+**Gelernt:** Selbst eine korrekt vorhergesagte Rueckwirkung
+belegt noch keinen zweiten Knoten. Im Mehrschreibervergleich
+zuerst gemeinsame und relative Bewegung getrennt behandeln.
