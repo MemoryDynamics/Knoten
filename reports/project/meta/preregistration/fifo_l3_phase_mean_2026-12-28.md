@@ -128,3 +128,41 @@ der Geometrie ist keine Intervallzertifizierung.
   keine Wiederholung. Rohachsen: Seed, Kopf in obiger Gruppenfolge,
   Spalten (dx, dy, Vortrieb). Kein Zeitlauf fuer die Kollektive,
   kein Test fuer andere Radien, Geschwindigkeiten oder Zentren.
+
+## Ergebnis des registrierten Aufrufs
+
+**loss.** Ein regulaerer Aufruf auf
+[a4206ba](https://github.com/MemoryDynamics/Knoten/commit/a4206ba3c02a161f5ea5e9ebb36d03fa349f1204).
+[Maschinenbericht](fifo_l3_phase_mean_2026-12-28.json),
+[alle 96 Inkremente](fifo_l3_phase_mean_2026-12-28.npy),
+[Nachrechnung aus Archiv und Harmonischen](../../../../tests/test_fifo_l3_phase_mean_archive.py).
+Groesster Geometriefehler unter $6.28\cdot10^{-9}$, groesster
+Kontrollfehler unter $1.67\cdot10^{-16}$. Alle 32 Quotienten
+lagen ueber 0.00378. Gleiche gerundete Werte in allen acht Faellen:
+
+| Kopien und Winkel | mittlerer Vortrieb | Anteil am Einzelwert |
+|---|---:|---:|
+| Einzelspur oder zwei deckungsgleich | 0.00747018 | 100 % |
+| Paar 60 Grad | 0.00330368 | 44.22 % |
+| Paar 120 Grad | 0.00232292 | 31.10 % |
+| Paar 180 Grad | 0.00368855 | 49.38 % |
+| Dreier 0, 120, 240 Grad | 0.00060716 | 8.13 % |
+
+Der Winkel wirkt nicht monoton. Das Gegenpaar und das Dreieck
+haben beide $Z_1=0$, aber beim Paar bleiben gerade Harmonische
+und beim Dreieck Vielfache von drei. Die Streuung begrenzt
+den Verlust, sie bestimmt ihn nicht vollstaendig.
+
+**Nachtraegliche Identitaetskontrolle, kein weiteres Gate.**
+Fasse das Mittel der beiden gerichteten Fremdbeitraege bei
+120 Grad als $C$ zusammen. Dann ist $T_2=(T_0+C)/2$ und
+$T_3=(T_0+2C)/3$, also $3T_3=4T_2-T_0$. Dies folgt aus
+linearer Dichtemittelung und Rotation auch ohne Kreisideal.
+Der Rest dieser Identitaet bleibt auf allen acht Spuren unter
+$10^{-13}$. Das Dreierergebnis ist deshalb kein unabhaengiger
+Hinweis auf eine genuin dreiteilige Kraft.
+
+**Gelernt:** Phasenverteilung allein erhaelt den Einzelvortrieb
+nicht. Weder die gespeicherte Masse noch die Schreiberzahl ist
+eine gemessene Quantenzahl. Die Referenz setzt mehrere Kopien
+ein; sie erklaert weder ihre Entstehung noch ein Feldquant.

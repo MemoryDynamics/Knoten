@@ -44,8 +44,8 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Sieben Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
+Acht Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
+Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -348,10 +348,30 @@ lineare Abstandsdynamik um Gleichlauf unabhaengig von der Zahl
 der Schreiber. Auf beiden Spuren wuchs der Abstand im Paarvergleich
 ueber einen Austausch stark. Das ist eine klassische Referenz.
 
-**Naechster Pruefpunkt, kein Lauf:** Kann eine Phasenverteilung
-auf demselben Kreis im selben mittleren Speicher den tangentialen
-Antrieb eines L3-Einzelumlaufs erhalten? Keine Einfuehrung
-neuer Schreiber als native Freiheitsgrade.
+**[Gate REF-L3-PHASE-01](../../reports/project/meta/preregistration/fifo_l3_phase_mean_2026-12-28.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Fuer gedrehte Kopien derselben kreisnahen Spur
+kostet jede Phasenstreuung mittleren Vortrieb. Bei 32/32 Vergleichen
+liegt der Verlust ueber der Schranke. Weder Bindungs- noch Quantentest.
+
+### Kuration von Einzeluhr und Kollektiv
+
+| Gate | Behalten | Streichen |
+|---|---|---|
+| FIFO-CLOCK-01 | Zufall bei Bildung und Fortsetzung trennen | Eine fortlaufende Uhr als Rauschquelle zaehlen |
+| FIFO-RETURN-01 | Eingriff gegen passive Wiedergabe einer Einzelspur | Aus Rueckwirkung die Zahl der Quellen ablesen |
+| REF-L3-SYNC-01 | Abstand und gemeinsame Bewegung getrennt messen | Gleiche Kopien bei fester Gesamtstaerke hochzaehlen |
+| REF-L3-PHASE-01 | Gleiche erste Winkelmode gegen verschiedene Verteilungen | Weitere Polygonlaeufe fuer unveraenderten Einzelvortrieb |
+
+**Naechster Pruefpunkt, kein Lauf:** Was zaehlt als Anregung,
+ohne sie bereits beim Schreiben oder Auslesen als unteilbar
+vorauszusetzen? Die [Strahlteilerkontrolle](../../reports/reference/fifo_hidden_projection_2026-12-24.md#was-damit-noch-keine-quantentheorie-ist)
+auf die vorhandenen Messgroessen abbilden. Erst den Ausschluss
+gleichzeitiger Eintraege durch einen einzigen Schreibkopf gegen
+zwei getrennte Messungen derselben Spur kontrollieren. Ohne zwei
+definierte Ausgaenge und eine unabhaengige Begruendung der
+Messregel kein Quantengate. Als experimentelle Referenz dient
+[Grangier, Roger und Aspect (1986)](https://doi.org/10.1209/0295-5075/1/4/004),
+nicht als hineinzuprogrammierendes Klickgesetz.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
