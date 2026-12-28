@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Acht Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **1/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -362,16 +362,18 @@ liegt der Verlust ueber der Schranke. Weder Bindungs- noch Quantentest.
 | REF-L3-SYNC-01 | Abstand und gemeinsame Bewegung getrennt messen | Gleiche Kopien bei fester Gesamtstaerke hochzaehlen |
 | REF-L3-PHASE-01 | Gleiche erste Winkelmode gegen verschiedene Verteilungen | Weitere Polygonlaeufe fuer unveraenderten Einzelvortrieb |
 
-**Naechster Pruefpunkt, kein Lauf:** Was zaehlt als Anregung,
-ohne sie bereits beim Schreiben oder Auslesen als unteilbar
-vorauszusetzen? Die [Strahlteilerkontrolle](../../reports/reference/fifo_hidden_projection_2026-12-24.md#was-damit-noch-keine-quantentheorie-ist)
-auf die vorhandenen Messgroessen abbilden. Erst den Ausschluss
-gleichzeitiger Eintraege durch einen einzigen Schreibkopf gegen
-zwei getrennte Messungen derselben Spur kontrollieren. Ohne zwei
-definierte Ausgaenge und eine unabhaengige Begruendung der
-Messregel kein Quantengate. Als experimentelle Referenz dient
-[Grangier, Roger und Aspect (1986)](https://doi.org/10.1209/0295-5075/1/4/004),
-nicht als hineinzuprogrammierendes Klickgesetz.
+**[Gate FIFO-READ-01](../../reports/project/meta/preregistration/fifo_l3_two_reads_2026-12-28.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei 16/16 Verlaeufen sind die beiden Ortswerte
+gleichzeitig negativ und nach einem halben Umlauf positiv
+korreliert. Das ist keine Detektion eines einzelnen Quants.
+Die [gemeinsame Grenze fuer Interferenz und Koinzidenz](../../reports/reference/fifo_coherence_coincidence_2026-12-28.md)
+verlangt dieselbe Praeparation und dieselben Armbeitraege fuer beide
+Messungen. Kein Quantengate ohne begruendete Auslese.
+
+**Naechster Pruefpunkt, kein Lauf:** Ist der Abfall des nativen
+Lesepotentials ein verfuegbarer Vorrat? Die [exakte Aktualisierungsbilanz](../reference/memory_pair_energy.md#2-exakte-diskrete-bilanz)
+am entstandenen L3-Einzelumlauf mit der Rueckkehr seiner
+Speicherform vergleichen. Keine zusaetzlichen Empfaenger ansetzen.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 

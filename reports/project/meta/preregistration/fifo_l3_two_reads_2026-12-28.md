@@ -124,3 +124,30 @@ endliche Zeitfenster oder getriebene Bahnen.
   2400 bis 4385, Ort (links, rechts). Nichtpositive oder nichtendliche
   Werte sind technische Fehler. Keine Behandlung der Writes als
   unabhaengige Versuche und kein Signifikanztest.
+
+## Ergebnis des registrierten Aufrufs
+
+**spatial-contrast.** Ein regulaerer Aufruf auf
+[ffb6a86](https://github.com/MemoryDynamics/Knoten/commit/ffb6a86f61886c0ddabe2ee8b55d6b6ede56f718).
+Alle 16 Schreibortkontrollen bestanden: Linksanteil 0.49968 bis
+0.50032, keine Doppelbelegung. Dagegen waren **alle** 63552
+Potentialabfragen positiv (2.611 bis 2.731). Auch ohne einen
+einzigen Nullwert ist der gleichzeitige Kontrast negativ.
+
+| Paarung | Kreisprognose | Bereich ueber alle Verlaeufe |
+|---|---:|---:|
+| Derselbe Ort und Zeitpunkt | 1.00019649 | 1.00019633 bis 1.00019661 |
+| Gegenort gleichzeitig | 0.99988342 | 0.99988338 bis 0.99988346 |
+| Gegenort 397 Schritte spaeter | 1.00019649 | 1.00019640 bis 1.00019654 |
+
+Der groesste absolute Fehler ist kleiner als $1.56\cdot10^{-7}$
+mit frischer Anregung und $9.04\cdot10^{-8}$ ohne. Alle acht
+Verlaeufe je Arm bestehen. [Maschinenbericht](fifo_l3_two_reads_2026-12-28.json),
+[Rohwerte](fifo_l3_two_reads_2026-12-28.npy),
+[unabhaengige Nachrechnung durch zeitliche Faltung und Fourier-Quadratur](../../../../tests/test_fifo_l3_two_reads_archive.py).
+
+**Gelernt:** Ein Messwert unter eins kann aus der raeumlichen
+Verschiebung zweier kontinuierlicher Signale stammen. Die beiden
+Orte lesen nicht dieselbe Eingabe. Fuer einen weitergehenden Test
+[gemeinsames Produkt und Interferenz an denselben Armen](../../../reference/fifo_coherence_coincidence_2026-12-28.md)
+verlangen. Aus dem Ortsvergleich allein folgt keine Quantisierung.
