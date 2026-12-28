@@ -89,3 +89,34 @@ jeweiligen Bahn. Das gilt nicht fuer zusaetzliche andere Historien.
   pruefen. Bei unklarem Resultat zuerst Fehler oder Richtungsabhaengigkeit
   klaeren. Kein asymptotischer, quantenmechanischer oder kosmologischer
   Schluss aus einem Austausch. Kein Test phasenversetzter Bindung.
+
+## Ergebnis des registrierten Aufrufs
+
+**expansion.** Ein regulaerer Aufruf auf
+[32736b3](https://github.com/MemoryDynamics/Knoten/commit/32736b3b79ad698fd09f393ca0d23c08bcffa17c).
+Beide getrennten Kontrollen folgen der verschobenen Einzelbahn,
+maximaler Komponentenfehler unter $0.000048h$.
+[Maschinenbericht](fifo_l3_shared_mean_2026-12-28.json),
+[alle Positionen](fifo_l3_shared_mean_2026-12-28.npy),
+[unabhaengige Nachrechnung aus den Koordinaten](../../../../tests/test_fifo_l3_shared_mean_archive.py).
+
+| Ausgangsspur | linear: kleinster / groesster Faktor | direkt: Faktor x- / y-Start | relativer Matrixfehler |
+|---|---:|---:|---:|
+| 403000 | 4074.96 / 3441654.52 | 1653256 / 3018571 | 0.00000733 |
+| 607000 | 4074.96 / 3441654.46 | 918850 / 3316729 | 0.00001339 |
+
+Alle 4800 Schrittdeterminanten liegen zwischen 1.0097825721
+und 1.0097825730. Das lineare Produkt vergroessert also die
+Flaeche im Relativraum um rund $1.40\cdot10^{10}$. Die beiden
+Singulaerwerte zeigen zusaetzlich Verstaerkung in jeder Richtung
+am Ende des Fensters. Die direkten Faktoren sind die Laengen
+der beiden Spalten von $D$, nicht diese Extremwerte. Aus
+$2h\approx1.89\cdot10^{-10}$ Anfangsabstand wurden $0.000174$
+bis $0.000627$ (gerundet). Beide Kopien sind immer noch nahe
+beieinander, verglichen mit dem Radius 0.945.
+
+**Gelernt:** Blosse Vervielfachung aendert die lineare
+Relativgleichung nicht und liefert hier keine Daempfung nach einem
+Austausch; offen bleiben spaetere Entwicklung und andere Phasen.
+Vor einem weiteren Kollektivlauf pruefen, ob Phasenverteilung
+auf demselben Kreis dessen tangentialen Antrieb erhaelt.

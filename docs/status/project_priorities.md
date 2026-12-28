@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Sieben Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -342,12 +342,16 @@ sichtbare Antwort den aktiven Kopf von der passiv identischen
 Wiedergabe. Die Antwort ist aus zwei sichtbaren Inkrementen und
 der bekannten Kreisgeometrie vorhersagbar.
 
-**Naechster Pruefpunkt, kein Lauf:** In der
-[klassischen Kollektivreferenz](../../reports/reference/collective_memory_stability_2026-11-07.md)
-die relative Bewegung bei deckungsgleichen L3-Umlaeufen und einem
-gemeinsamen normierten Speicher bestimmen. Gibt es fuer diesen
-Mechanismus eine Mindestzahl, die den Gleichlauf stabilisiert?
-Keine Einfuehrung neuer Schreiber als native Freiheitsgrade.
+**[Gate REF-L3-SYNC-01](../../reports/project/meta/preregistration/fifo_l3_shared_mean_2026-12-28.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei gemeinsamer mittlerer Speicherdichte ist die
+lineare Abstandsdynamik um Gleichlauf unabhaengig von der Zahl
+der Schreiber. Auf beiden Spuren wuchs der Abstand im Paarvergleich
+ueber einen Austausch stark. Das ist eine klassische Referenz.
+
+**Naechster Pruefpunkt, kein Lauf:** Kann eine Phasenverteilung
+auf demselben Kreis im selben mittleren Speicher den tangentialen
+Antrieb eines L3-Einzelumlaufs erhalten? Keine Einfuehrung
+neuer Schreiber als native Freiheitsgrade.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
