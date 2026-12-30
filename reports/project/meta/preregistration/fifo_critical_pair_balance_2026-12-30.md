@@ -95,3 +95,36 @@ $3(256+1024)=3840$ Paarupdates, keine Wiederholung.
 JSON mit Kennzahlen, NPY mit Bloecken 256 und 1024:
 Zeit inklusive Anfang, Arm (aus, einseitig, gegenseitig),
 Kopf (A, B), Koordinate (x, y).
+
+## Ergebnis des registrierten Aufrufs
+
+**separated**, ein regulaerer Aufruf auf
+[4c9ea07](https://github.com/MemoryDynamics/Knoten/commit/4c9ea0759e8ff739482b0406884e5a7ccaf29c8b).
+Alle drei Kontrollen haben in beiden Aufloesungen Fehler null.
+Die kleinste der sechs positiven Endantworten ist 0.10285.
+
+| Updates | $-V_{Bx}/V_{Ax}$ | $D_*$ | $D_E$ | $D_W$ | $D_\alpha$ | $D_1$ |
+|---:|---:|---:|---:|---:|---:|---:|
+| 256 | 1.455084 | 0.02023 % | 0.28655 % | 1.96834 % | 50.33000 % | 100.00000 % |
+| 1024 | 1.455247 | 0.00505 % | 0.07202 % | 1.96266 % | 50.33417 % | 100.00000 % |
+
+Der horizontale Quotient liegt fein um 0.00375 Prozent unter
+$700/481=1.455301\ldots$. Der maximale Impulsfehler mit $B_iW_i$
+und der Energiefehler sinken auf etwa ein Viertel. Das gilt nicht
+fuer die beiden alternativen Impulsgewichtungen. $D_E$ bezieht
+sich auf den maximalen Potentialumsatz, nicht die Gesamtenergie.
+Die gemessenen Restfehler sind nicht null.
+
+[Kennzahlen](fifo_critical_pair_balance_2026-12-30.json),
+[alle Positionen](fifo_critical_pair_balance_2026-12-30.npy),
+[unabhaengige Archivkontrolle](../../../../tests/test_fifo_critical_pair_balance_archive.py).
+Beim direkten Einsetzen der alten Orte einschliesslich der beiden
+Vorstartpunkte in beide Gaussgradienten betraegt die maximale
+Schrittresiduale ueber alle Arme und Aufloesungen weniger als
+$1.1\cdot10^{-16}$ pro Komponente. Kein zweiter Bahnaufruf.
+
+**Gelernt:** Die bereits gesetzte Paarregel trennt im langsamen
+Vergleich die reziproke Gewichtung von beiden Alternativen,
+ohne eine absolute Kraft oder einen zweiten Schreiber herzuleiten;
+als Naechstes die Zahl unabhaengiger Quellen bei gleicher gesamter
+Kopplung von der blossen Zahl der Kopien trennen.

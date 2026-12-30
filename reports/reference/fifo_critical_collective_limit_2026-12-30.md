@@ -271,9 +271,11 @@ keine allgemeine Neuheitsbehauptung zum mittleren Feld.
 
 [Algebraische Kontrollen](../../tests/test_fifo_critical_collective_limit.py)
 pruefen die Summen, die Normalisierung und die Stichprobenvarianz
-an synthetischen Eingaben. Keine native Dynamik damit bestaetigt.
-Der naechste diskriminierende Test ist ein **ungleiches Paar**:
-Bei verschiedenen $W_i$ und $B_i$ muss $B_i W_i$ die Gegenimpulse
-im langsamen Grenzfall ausgleichen, $B_i/\alpha_i$ bei verschiedenen
-$\alpha_iW_i$ dagegen nicht. Erst die Auslese am vorhandenen
-Paar, keine Suche nach einer guenstigen Knotenzahl.
+an synthetischen Eingaben. Der spaetere
+[Abgleich am ungleichen Paar](../project/meta/preregistration/fifo_critical_pair_balance_2026-12-30.md#ergebnis-des-registrierten-aufrufs)
+stuetzt die Gewichtung $B_i W_i$ gegen $W_i$ und $B_i/\alpha_i$
+im untersuchten langsamen Bereich. Kein Widerspruch zum
+[frequenzabhaengigen Paartransfer](memory_pair_dynamic_reciprocity_2026-11-21.md):
+bei ungleichen Filtern erzeugt eine konstante Normierung keine
+exakte Symmetrie der Kopfantwort bei beliebiger Frequenz.
+Die Mehrquellenschranken sind noch nicht dynamisch abgeglichen.

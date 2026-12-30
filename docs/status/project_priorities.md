@@ -45,8 +45,8 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Neun Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **1/4**; offen
-ist der registrierte Paarvergleich REF-PAIR-INERTIA-01.
+Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
+ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
 erprobt die begrenzte Auswahl einer reinen Auswertungsmethode:
@@ -408,12 +408,20 @@ Arbeitsschaetzer auf der feineren Rampe bis auf 0.038 Prozent
 mit der spaeten Impulsmessung ueberein. Ohne Probe ist die Bewegung
 dieselbe, mit Probe unterscheiden sich die Koeffizienten um Faktor 9.12.
 
-**[Naechster Pruefpunkt REF-PAIR-INERTIA-01](../../reports/project/meta/preregistration/fifo_critical_pair_balance_2026-12-30.md):**
-Am ungleichen Paar die langsame Impuls- und Energiebilanz gegen
-zwei andere Gewichtungen und einseitiges Lesen testen. Die
-[Vielquellenrechnung](../../reports/reference/fifo_critical_collective_limit_2026-12-30.md) trennt den Einfluss
-eines Eingriffs von den Schwankungen um ein mittleres Feld.
-Die dichte Mittelung ist eine Annahme, keine Herleitung aus einer Spur.
+**[Gate REF-PAIR-INERTIA-01](../../reports/project/meta/preregistration/fifo_critical_pair_balance_2026-12-30.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Beim ungleichen Paar traegt $B_i W_i$ die langsame
+Bilanz. Der feinere Impulsfehler betraegt 0.0051 Prozent, mit
+der Quellstaerke allein 1.96 Prozent und mit der Einzelprobe
+50.33 Prozent. Keine absolute Masse, kein universeller freier Fall.
+
+**Naechster Pruefpunkt, kein Lauf:** Fuer die
+[Vielquellenrechnung](../../reports/reference/fifo_critical_collective_limit_2026-12-30.md) die Zahl unabhaengiger
+Anfangsgeschichten von der blossen Zahl der Schreiber trennen.
+Gleiche Gesamtlesestaerke und gleiche Einzelfallverteilung, aber
+unabhaengige gegen gemeinsam vorbereitete Quellen. Vorab die
+Zweiknotenreduktion gegen die vorhandene Paarregel absichern.
+Die dichte Mittelung ist eine Referenzannahme und keine Herleitung
+aus einer einzigen Spur.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
