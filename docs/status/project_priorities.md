@@ -397,12 +397,19 @@ Leistung wie $1/n$ ab, die gesamte Lastarbeit waechst logarithmisch.
 | FIFO-BRAKE-01 | Gerichtete Bewegung von Bindung trennen | Positive Lastarbeit als Evidenz fuer einen stabilen Knoten |
 | FIFO-BRAKE-02 | Leistung, Gesamtarbeit und Richtungsinformation getrennt auswerten | Weitere Bremsstaerken scannen oder aus dem Entfernungsexponenten auf Zufall schliessen |
 
-**Naechster Pruefpunkt, kein Lauf:** Pruefen, ob die kritische
-Altersprojektion einen gemeinsamen Traegheitsfaktor in der
-schwachen Kraftantwort und im quadratischen Vorrat liefert.
-Als Gegenprobe identische freie Bewegung mit unterschiedlicher
-Kraftnormierung. Keine Massen- oder Gravitationszuordnung aus
-der passiven Bahn allein.
+Die [kritische Kopfantwort](../../reports/reference/fifo_critical_head_inertia_2026-12-30.md)
+liefert analytisch denselben Faktor $B/a$ in der projizierten
+Impulsantwort, im Arbeitsbedarf einer langsamen Rampe und in der
+schwachen Kraftgleichung. Die freie Bahn bestimmt $a$ nicht.
+
+**Naechster Pruefpunkt, kein Lauf:** Beim kritischen FIFO
+den Traegheitsfaktor unabhaengig aus Impuls und den zwei
+gerichteten Arbeitsmessungen bestimmen, ohne den theoretischen
+Vorrat als Messwert einzusetzen. Gleiche freie Regel mit und ohne
+Bremse als Kontrolle fuer die Normierung der aeusseren Kraft.
+Bei Widerspruch zuerst die Bilanz klaeren. Bei Uebereinstimmung
+muss eine konkrete Wechselwirkung die Kraftnormierung selbst
+liefern, bevor die Traegheit als Eigenschaft einer Struktur gilt.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
