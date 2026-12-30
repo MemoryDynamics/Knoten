@@ -142,3 +142,43 @@ bei anderer, einzelner Verzoegerung siehe
   Die Endhistorien werden numerisch erreicht. Ein exakter
   Nachweis der Bereichszugehoerigkeit gespeicherter Zahlen waere
   kein Intervallbeweis der gesamten vorangehenden Integration.
+
+## Ergebnis des registrierten Aufrufs
+
+**directed.** Ein regulaerer Aufruf auf
+[b933755](https://github.com/MemoryDynamics/Knoten/commit/b933755b9af473e10683e47ba1f65fb47cfd577a).
+[Maschinenbericht](fifo_l3_brake_2026-12-28.json),
+[alle Positionen](fifo_l3_brake_2026-12-28.npy),
+[unabhaengige Kontrolle von Kraft, Arbeit und Endzustand](../../../../tests/test_fifo_l3_brake_archive.py).
+
+| Groesse | Staerkere Last | Nahe der Schwelle |
+|---|---:|---:|
+| Wirksamer Gain $G$ | 0.5 | 1.01 |
+| Bremse $\gamma$ | 3448.0493 | 1605.9650 |
+| Beobachtete Fenster | 2 | 10 |
+| Groesster Schritt im jeweils letzten Fenster | unter $6.32\cdot10^{-7}$ | unter $2.39\cdot10^{-4}$ |
+| Aufgenommene Arbeit im jeweils letzten Fenster, gerundet | $2.743\cdot10^{-7}$ | 0.217138 |
+
+Die letzten Fenster liegen zu verschiedenen Zeiten. Alle acht
+Kontrollen erfuellen die Blockgrenzen. Bei $G=1.01$ liegen
+die mit $H$ multiplizierten Schrittlaengen im letzten Fenster
+zwischen 0.5679 und 0.5715. Der gerichtete Bereich wird in
+beiden Gruppen je 4/4 erreicht. Die acht Verlaeufe haben eine
+gemeinsame Kreisgeometrie; sie sind keine acht unabhaengigen
+Tests verschiedener Attraktoren.
+
+Fuer jedes der acht gespeicherten Endfenster wurden die 2399
+Schritte als exakte dyadische Differenzen pruefbar gemacht.
+Mit Sehne $z$ und Schritt $v$ prueft man ohne Winkelbestimmung
+$v\cdot z>10|\det(v,z)|$,
+$(10H v\cdot z)^2>9\|z\|^2$ und
+$(25H)^2\|v\|^2<17^2$. Alle bestehen. Fuer die mathematisch
+exakte Fortsetzung **ab diesen Zustaenden** garantiert der Satz
+mindestens $H\gamma l^2>0.0602$ Modellarbeit in jedem weiteren
+Fenster und den Verlust raeumlicher Bindung. Der Weg vom
+Leerstart bis zu den Endfenstern ist numerisch, nicht zertifiziert.
+
+**Gelernt:** Lastabgabe setzt hier keinen erhaltenen Kreis voraus.
+Ein gerichteter Lauf ersetzt keine gebundene Struktur. Offen ist
+der Grenzfall $G=1$: Folgt aus verschwindender Leistung auch
+endliche gesamte Bremsarbeit?
