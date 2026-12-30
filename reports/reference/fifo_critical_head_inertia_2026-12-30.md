@@ -185,7 +185,8 @@ Energiespeicher des ungebremsten L3-Modells identifiziert.
 
 [Kurze algebraische Tests](../../tests/test_fifo_critical_head_inertia.py)
 pruefen Rampe, exakte Energiedifferenz und Impulsantwort an
-synthetischen Zustaenden. Ein unabhaengiger nativer Abgleich
-der beiden Arbeitsgrenzen ohne Einsatz von $S$ als Messwert
-steht aus. Es ist keine Wechselwirkungsquelle, kein universeller
+synthetischen Zustaenden. Der spaetere
+[native Abgleich](../project/meta/preregistration/fifo_critical_impulse_work_2026-12-30.md#ergebnis-des-registrierten-aufrufs)
+ohne $S$ als Messwert trifft die endlichen Prognosen fuer beide
+Anschluesse. Es ist keine Wechselwirkungsquelle, kein universeller
 freier Fall und keine Quantenphase hergeleitet.

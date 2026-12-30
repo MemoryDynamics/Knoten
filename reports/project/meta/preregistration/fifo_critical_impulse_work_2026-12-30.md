@@ -131,3 +131,38 @@ Technische Fehler einschliesslich ungueltiger Kontrollen sind
 kein wissenschaftliches Ergebnis. JSON mit Entscheidung, NPY
 mit Bloecken free, impulse, 19200, 38400, jeweils A dann B,
 je Schritt $(x,y,f_x)$ nach dem Update.
+
+## Ergebnis des registrierten Aufrufs
+
+**matched** fuer A und B, ein Durchlauf auf
+[d08523c](https://github.com/MemoryDynamics/Knoten/commit/d08523c2dc2433a275d28b0ad308a1cb340efec0).
+Der groesste Komponentenabstand der beiden freien Bahnen war
+$4.09\cdot10^{-14}$. Aus den Ortsdifferenzen nach dem Stoss:
+$M_I=39982.78207$ (A) und $364647.59835$ (B). Relative Abweichung
+vom jeweiligen $B/a$: $8.29\cdot10^{-7}$ bzw. $1.36\cdot10^{-8}$.
+
+| Anschluss | $N$ | $L$ | $U$ | $M_W$ | $M_W/M_I-1$ |
+|---|---:|---:|---:|---:|---:|
+| A | 19200 | 34608.54 | 45236.41 | 39922.47 | -0.15083 % |
+| A | 38400 | 37772.51 | 42162.83 | 39967.67 | -0.03780 % |
+| B | 19200 | 315634.15 | 412561.62 | 364097.89 | -0.15075 % |
+| B | 38400 | 344489.94 | 384530.20 | 364510.07 | -0.03771 % |
+
+Alle vier Intervalle enthalten den jeweiligen Impulswert. Beim
+Verdoppeln von $N$ faellt der absolute relative Mittelpunktsfehler
+auf den Faktor 0.25058 bzw. 0.25018. Die feinen Einzelgrenzen
+liegen noch bis zu 5.53 Prozent vom Impulswert entfernt: Die
+Genauigkeit des symmetrischen Schaetzers ist **nicht** die Breite
+der Einschliessung. Zwei Skalen pruefen die endliche Prognose,
+beweisen keine asymptotische Ordnung.
+
+[Messwerte](fifo_critical_impulse_work_2026-12-30.json),
+[alle Orts- und Kraftwerte](fifo_critical_impulse_work_2026-12-30.npy),
+[Archivpruefung](../../../../tests/test_fifo_critical_impulse_work_archive.py)
+mit unabhaengiger Summation und direkter Kontrolle der beiden
+Gaussterme an ausgewaehlten Schritten, ohne neue Trajektorien.
+
+**Gelernt:** Am vorgegebenen Anschluss stimmen Impuls und Arbeit
+im geprueften Bereich zusammen, aber die freie Bahn waehlt keinen
+Anschluss aus; als Naechstes ist die Normierung am gegenseitigen
+Lesen zweier Speicher zu pruefen.
