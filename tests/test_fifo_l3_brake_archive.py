@@ -77,3 +77,44 @@ def test_brake_archive():
             else:
                 assert row["cone"]["entered"] and exact_cone(path[-2400:])
                 assert work[-1] > 0.
+
+
+def test_critical_brake_archive():
+    directory = Path(__file__).resolve().parents[1] / "reports/project/meta/preregistration"
+    source = directory / "fifo_l3_switch_off_2026-12-27.npy"
+    record = directory / "fifo_l3_critical_brake_2026-12-30.json"
+    data = json.loads(record.read_text(encoding="utf-8"))
+    assert data["head"] == "615e294dd39c0c4ae48adf143ff7c74644f0182c"
+    assert data["outcome"] == "critical-tail"
+    for path, digest in [(source, data["source"]), (record.with_suffix(".npy"), data["raw_sha256"])]:
+        with path.open("rb") as stream:
+            assert file_digest(stream, "sha256").hexdigest() == digest
+    past = np.load(source, allow_pickle=False)[1, :, -2400:]
+    raw = np.load(record.with_suffix(".npy"), allow_pickle=False)
+    assert raw.shape == (8, 24000, 2) and np.isfinite(raw).all()
+    age = np.arange(2400)
+    weights = 0.005*0.995**age
+    moment = weights @ age
+    gamma = (0.075*moment*(11/18)-1)/0.005
+    # Compute mean delay directly from the increment coefficients.
+    p = np.cumsum(weights[:0:-1])[::-1]/moment
+    delay = p @ age[1:]
+    rate = (1-3.5/81)*np.sum(weights*age**3)/(2*(11/18)*moment*delay)
+    np.testing.assert_allclose([gamma, rate], [data["gamma"], data["rate"]], rtol=1e-13)
+    info = json.loads(source.with_suffix(".json").read_bytes())["silent"]
+    for old, path, row, origin in zip(past, raw, data["rows"], info, strict=True):
+        assert row["seed"] == origin["seed"] and row["critical_cone"] and row["forecast_ok"]
+        assert exact_cone(path[-2400:], lower=False)
+        _, work = check_brake(old, path, 1., gamma)
+        np.testing.assert_allclose(work, row["work"], rtol=1e-12)
+        peaks = path[[11999, 23999]]-path[[11998, 23998]]
+        a, b = np.hypot(*peaks.T)**2
+        slope = (a-b)/(24000*rate*a*b)
+        predicted = gamma*np.log(1+24000*rate*a)/(2*rate)
+        error = work[5:].sum()/predicted-1
+        x, y = path[[11999, 23999]]-path[[9599, 21599]]
+        cosine = x@y/(np.linalg.norm(x)*np.linalg.norm(y))
+        assert 0.9 <= slope <= 1.1 and abs(error) <= 0.05 and cosine >= 0.995
+        np.testing.assert_allclose([slope, predicted, error, cosine],
+                                   [row["slope"], row["predicted"], row["relative"], row["cosine"]],
+                                   rtol=0., atol=1e-12)

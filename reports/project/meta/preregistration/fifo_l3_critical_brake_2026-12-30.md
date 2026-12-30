@@ -180,3 +180,46 @@ $$
   verlangt exakte kritische Normierung; ein noch so kleiner
   konstanter Gainfehler darf fuer die unendliche Fortsetzung
   nicht stillschweigend ignoriert werden.
+
+## Ergebnis des registrierten Aufrufs
+
+**critical-tail.** Ein regulaerer Aufruf auf
+[615e294](https://github.com/MemoryDynamics/Knoten/commit/615e294dd39c0c4ae48adf143ff7c74644f0182c).
+Alle acht Verlaeufe bestehen Eintritt und Prognose (4/4 je
+Startgruppe). [Maschinenbericht](fifo_l3_critical_brake_2026-12-30.json),
+[alle Positionen](fifo_l3_critical_brake_2026-12-30.npy),
+[unabhaengige Nachrechnung und exakte Kegelpruefung](../../../../tests/test_fifo_l3_brake_archive.py).
+
+| Groesse | Vorgabe | Beobachtung auf allen acht Spuren |
+|---|---:|---:|
+| Inverse Geschwindigkeitsquadrate, normierte Steigung $Q$ | 0.90 bis 1.10 | 1.008485 gerundet |
+| Lastarbeit der Schritte 12001 bis 24000 | Prognose 0.458558 | 0.457590 gerundet |
+| Relativer Betrag des Prognosefehlers | bis 5 Prozent | unter 0.212 Prozent |
+| Richtungskosinus der Fenster 5 und 10 | mindestens 0.995 | ueber 0.999999 |
+
+![Drei Laststaerken ab derselben archivierten L3-Kreisbahn, Strecke und Bremsarbeit je Fenster](fifo_l3_brakes_2026-12-30.png)
+
+Erste Archivspur (403000), nachtraegliche Darstellung beider
+Lasttests aus den [gespeicherten Ortsreihen](../../../../experiments/current/reference/fifo_l3_brake_figure.py).
+Der letzte Ort vor Lastbeginn ist der Ursprung, die letzte
+eingehende Schrittsehne die horizontale Achse. Die vertikale
+Achse ist zum Kreismittelpunkt orientiert. Die beiden langen
+Bahnen liegen anfangs fast aufeinander. Bei $G=0.5$ enden die
+Daten nach zwei Fenstern, es wurde nichts fortgeschrieben.
+
+Die archivierten Endfenster bestehen dieselben ganzzahligen
+Richtungs- und Obergrenzentests wie bei
+[FIFO-BRAKE-01](fifo_l3_brake_2026-12-28.md#ergebnis-des-registrierten-aufrufs),
+ohne dessen positive Mindestgeschwindigkeit. Bei Fortsetzung
+mit der **exakt kritischen** Gleichung gilt ab diesen Zustaenden
+$W_{2N}-W_N\to0.603212$ (gerundet). Dieser asymptotische Wert
+ist nicht die Prognose fuer $N=12000$; dort wurde die endliche
+Schrittweite beruecksichtigt. Die endlichen Daten beweisen keine
+unendliche Arbeitsabgabe des Gleitkommaprogramms.
+
+**Gelernt:** Selbst bei abklingender Bewegung ist eine endliche
+Arbeitsquelle im ungebremsten FIFO nicht gesichert. Lineares
+Wachstum des Entfernungsquadrats waere hier mit gerichteter,
+deterministischer Bewegung vereinbar. Weder Brownscher Transport
+noch eine Quantenregel noch eine physikalische Energiereserve
+folgen daraus.

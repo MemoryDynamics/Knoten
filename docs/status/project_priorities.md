@@ -44,8 +44,8 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Acht Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
+Neun Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
+Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -383,10 +383,26 @@ abgeschlossen. Bei $G=1.01$ liegen alle acht Endhistorien
 nachweislich im gerichteten Bereich: Die Bewegung haelt an,
 die raeumliche Schleife nicht. Bei $G=0.5$ klingt die Bewegung ab.
 
-**Naechster Pruefpunkt, kein Lauf:** Am kritischen Wert $G=1$
-das Abklingen der Schritte von der Summierbarkeit der Lastarbeit
-trennen. Nur die Last am vorhandenen Anschluss variieren. Keine
-Suche nach Empfaengern ohne bilanzierten Uebertrag.
+**[Gate FIFO-BRAKE-02](../../reports/project/meta/preregistration/fifo_l3_critical_brake_2026-12-30.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei $G=1$ bestehen 8/8 Endhistorien den exakten
+Bereichstest. Bei mathematisch kritischer Fortsetzung nimmt die
+Leistung wie $1/n$ ab, die gesamte Lastarbeit waechst logarithmisch.
+
+### Kuration von Auslese und Arbeit
+
+| Gate | Behalten | Streichen |
+|---|---|---|
+| FIFO-READ-01 | Gleiche Praeparation und identische Auslese als Voraussetzung | Negative Ortskorrelation als Quantennachweis |
+| FIFO-WORK-01 | Hin- und Rueckweg samt vollstaendigem Speicher schliessen | Abfall des Lesepotentials als verfuegbare Energie zaehlen |
+| FIFO-BRAKE-01 | Gerichtete Bewegung von Bindung trennen | Positive Lastarbeit als Evidenz fuer einen stabilen Knoten |
+| FIFO-BRAKE-02 | Leistung, Gesamtarbeit und Richtungsinformation getrennt auswerten | Weitere Bremsstaerken scannen oder aus dem Entfernungsexponenten auf Zufall schliessen |
+
+**Naechster Pruefpunkt, kein Lauf:** Pruefen, ob die kritische
+Altersprojektion einen gemeinsamen Traegheitsfaktor in der
+schwachen Kraftantwort und im quadratischen Vorrat liefert.
+Als Gegenprobe identische freie Bewegung mit unterschiedlicher
+Kraftnormierung. Keine Massen- oder Gravitationszuordnung aus
+der passiven Bahn allein.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
 bleiben getrennt; die Herkunft der Fluktuationen ist offen.
 
