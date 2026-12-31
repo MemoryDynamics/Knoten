@@ -278,4 +278,7 @@ im untersuchten langsamen Bereich. Kein Widerspruch zum
 [frequenzabhaengigen Paartransfer](memory_pair_dynamic_reciprocity_2026-11-21.md):
 bei ungleichen Filtern erzeugt eine konstante Normierung keine
 exakte Symmetrie der Kopfantwort bei beliebiger Frequenz.
-Die Mehrquellenschranken sind noch nicht dynamisch abgeglichen.
+Der [Blockvergleich](../project/meta/preregistration/fifo_source_blocks_2026-12-31.md#ergebnis-des-registrierten-aufrufs)
+prueft eine diskrete Startfamilie mit festem Leser und zufaelligen
+B-Quellen. Er stuetzt dort die Abnahme mit der Zahl unabhaengiger
+Startbloecke, nicht die Allgemeinheit der beiden Schranken.

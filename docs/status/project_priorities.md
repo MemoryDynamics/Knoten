@@ -1,6 +1,6 @@
 # Projektprioritaeten
 
-Stand: 2026-12-30. Diese Seite enthaelt die einzige aktive
+Stand: 2026-12-31. Diese Seite enthaelt die einzige aktive
 Arbeitsreihenfolge. Befunde und ihre Grenzen stehen im
 [aktuellen Status](current_status.md) und im [Claim-Register](paper_claims.md).
 Die [Forschungsroadmap](research_roadmap.md) haelt das langfristige Ziel fest:
@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Neun Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -414,12 +414,14 @@ Bilanz. Der feinere Impulsfehler betraegt 0.0051 Prozent, mit
 der Quellstaerke allein 1.96 Prozent und mit der Einzelprobe
 50.33 Prozent. Keine absolute Masse, kein universeller freier Fall.
 
-**Naechster Pruefpunkt, kein Lauf:** Fuer die
-[Vielquellenrechnung](../../reports/reference/fifo_critical_collective_limit_2026-12-30.md) die Zahl unabhaengiger
-Anfangsgeschichten von der blossen Zahl der Schreiber trennen.
-Gleiche Gesamtlesestaerke und gleiche Einzelfallverteilung, aber
-unabhaengige gegen gemeinsam vorbereitete Quellen. Vorab die
-Zweiknotenreduktion gegen die vorhandene Paarregel absichern.
+**[Gate REF-BLOCK-01](../../reports/project/meta/preregistration/fifo_source_blocks_2026-12-31.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei 64 B-Quellen sinkt die Streuung der Endantwort
+um den Faktor 7.97, wenn die Startzeichen unabhaengig statt gemeinsam
+sind. Die Belegung ist aus dem ersten Schritt exakt erschliessbar.
+
+**Naechster Pruefpunkt, kein Lauf:** Bei identischen sichtbaren
+Altersverteilungen nur die Zuordnung der Marken zu den einzelnen
+Schreibern aendern. Reicht das gemeinsame Feld fuer die Vorhersage?
 Die dichte Mittelung ist eine Referenzannahme und keine Herleitung
 aus einer einzigen Spur.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)

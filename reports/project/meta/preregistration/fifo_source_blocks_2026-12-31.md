@@ -129,3 +129,46 @@ Ein Aufruf, ein CPU-Thread, hoechstens 120 Sekunden, 89 Belegungen,
 66304 aktive Kopfupdates, drei Tangentenauswertungen, keine
 Wiederholung. JSON und NPY, Felder 1, 4, 16, 64 mit Achsen $k$,
 Zeit inklusive Start, A/links/rechts, x/y.
+
+## Ergebnis des registrierten Aufrufs
+
+**block-scaling**, ein Aufruf auf
+[66462db](https://github.com/MemoryDynamics/Knoten/commit/66462dbef9f79d25a8088374b8f49e7cd599f210).
+Groesste Abweichung vom archivierten Paar unter $5.66\cdot10^{-14}$,
+Spiegelabweichung beim markierten Leser unter $2.13\cdot10^{-13}$.
+Aus dem ersten horizontalen Schritt war die Zahl rechter Schreiber
+in allen 87 Mehrquellenbelegungen bis auf weniger als $10^{-9}$
+eines Schreibers rekonstruierbar. Bei $N=64$ liegen benachbarte
+erste Schritte nur etwa $6.58\cdot10^{-8}$ auseinander; keine
+Aussage ueber Detektoren mit unbekannter Aufloesung.
+
+| Quellen $N$ | Bloecke $b$ | $\sigma_{N,b}$ | $\sqrt b\,\sigma_{N,b}$ | $R_{N,b}/\sigma_{N,b}$ |
+|---:|---:|---:|---:|---:|
+| 4 | 1 | 0.106421 | 0.106421 | 0.4081 % |
+| 4 | 4 | 0.053292 | 0.106584 | 0.2970 % |
+| 16 | 1 | 0.107259 | 0.107259 | 0.4119 % |
+| 16 | 16 | 0.026905 | 0.107621 | 0.0933 % |
+| 64 | 1 | 0.107466 | 0.107466 | 0.4128 % |
+| 64 | 4 | 0.053816 | 0.107632 | 0.3004 % |
+| 64 | 16 | 0.026957 | 0.107830 | 0.0935 % |
+| 64 | 64 | 0.013486 | 0.107889 | 0.0245 % |
+
+Die drei linearen Antworten sind $-0.106855$, $-0.107701$ und
+$-0.107910$. Bei gleichbleibenden 64 Quellen ergibt ein einziges
+gemeinsames Vorzeichen die 7.9686-fache Streuung gegenueber 64
+unabhaengigen Vorzeichen. Dies sind gewichtete diskrete Gesetze,
+keine Konfidenzintervalle. Die endlichen Abweichungen zwischen
+verschiedenen $N$ zeigen auch: Die Zahl der Bloecke allein bestimmt
+nicht die ganze Dynamik.
+
+[Kennzahlen](fifo_source_blocks_2026-12-31.json),
+[Ortsdaten](fifo_source_blocks_2026-12-31.npy),
+[Archivkontrolle](../../../../tests/test_fifo_source_blocks_archive.py).
+Alle 66304 aktiven Updates sind aus den alten Orten nachgeprueft.
+Eine unabhaengige Differentiation mit imaginaerem Inkrement an
+den archivierten Zustaenden bestaetigt die Steigungen.
+
+**Gelernt:** Bei bekannter Vorbereitung verraet bereits der erste
+Read die dynamisch relevante Belegung, daher als Naechstes die
+Zuordnung alter Marken zu einzelnen Schreibern bei identischen
+sichtbaren Altersverteilungen variieren.
