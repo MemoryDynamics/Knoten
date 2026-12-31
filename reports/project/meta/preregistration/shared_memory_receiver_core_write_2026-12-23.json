@@ -1,0 +1,31 @@
+{
+  "head": "755cb8de06189fcbae796382167c5486e0dc89f9",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "rows": [
+    {
+      "terminal_neutral_projection": 0.0,
+      "backward_neutral_projection": 2.9506961055890082e-06,
+      "backward_energy_relative_defect": 0.0033224333718295807,
+      "inner_l2_floor": 0.6125184428226149,
+      "core_l2_at_64": 0.5663805476618956,
+      "outside_1088_l2": 1.1806922262492982e-126,
+      "removed_norm": 0.6383582336556396,
+      "cut_neutral_projection": 1.6401480559668257e-09,
+      "finite_clean_start": true
+    },
+    {
+      "terminal_neutral_projection": 9.897652252279118e-18,
+      "backward_neutral_projection": 1.851934139112774e-07,
+      "backward_energy_relative_defect": 0.0008302285164401013,
+      "inner_l2_floor": 0.6123612515618957,
+      "core_l2_at_64": 0.5613345709654046,
+      "outside_1088_l2": 5.343878112710377e-99,
+      "removed_norm": 0.6385817061865893,
+      "cut_neutral_projection": 1.632555302081417e-09,
+      "finite_clean_start": true
+    }
+  ],
+  "removed_norm_refinement_difference": 0.00022347253094967545,
+  "outcome": "fixed-exterior-cut-rejected"
+}

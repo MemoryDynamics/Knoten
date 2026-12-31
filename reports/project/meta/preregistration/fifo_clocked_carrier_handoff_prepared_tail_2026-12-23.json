@@ -1,0 +1,217 @@
+{
+  "head": "df58074c669a5c95aad8c02451a555345a031245",
+  "prepared_b_oldest_momentum": 0.5,
+  "b_prearrival_match_error": 0.0,
+  "b_internal_separation_difference": 1.570796326794894,
+  "arms": [
+    {
+      "sign": 1,
+      "initial_energy": 5.15625,
+      "initial_momentum": 4.0,
+      "max_energy_error": 0.0,
+      "max_momentum_error": 0.0,
+      "events": [
+        {
+          "time": 0.0,
+          "site": "A",
+          "head_before": 0.0,
+          "carrier_in_position": -2.0,
+          "carrier_in_momentum": 0.25,
+          "old_slot_position": -2.0,
+          "old_slot_momentum": 1.0,
+          "b_before_q": [
+            1.0,
+            5.0685834705770345,
+            3.141592653589793
+          ],
+          "b_before_p": [
+            1.5,
+            0.0,
+            0.5
+          ],
+          "a_head_momentum_before": 1.0,
+          "clock_energy_before": 2.0,
+          "write_gap": 0.53125,
+          "head_after_momentum": 0.75,
+          "clock_energy_after": 1.46875,
+          "copy_error": 0.0,
+          "carrier_out_position": -2.0,
+          "carrier_out_momentum": 1.25,
+          "b_after_positions": [
+            5.0685834705770345,
+            3.141592653589793
+          ]
+        },
+        {
+          "time": 3.141592653589793,
+          "site": "B",
+          "head_before": 5.71238898038469,
+          "carrier_in_position": 3.141592653589793,
+          "carrier_in_momentum": 0.7500000000000001,
+          "old_slot_position": 3.141592653589793,
+          "old_slot_momentum": 0.5,
+          "b_before_q": [
+            5.71238898038469,
+            5.0685834705770345,
+            3.141592653589793
+          ],
+          "b_before_p": [
+            1.5,
+            0.0,
+            0.5
+          ],
+          "a_head_momentum_before": 1.25,
+          "clock_energy_before": 0.5,
+          "write_gap": -0.34375,
+          "head_after_momentum": 0.7499999999999999,
+          "clock_energy_after": 0.84375,
+          "copy_error": 0.0,
+          "carrier_out_position": 3.141592653589793,
+          "carrier_out_momentum": 1.25,
+          "b_after_positions": [
+            5.71238898038469,
+            5.0685834705770345
+          ]
+        },
+        {
+          "time": 6.283185307179586,
+          "site": "B",
+          "head_before": 8.068583470577034,
+          "carrier_in_position": 5.0685834705770345,
+          "carrier_in_momentum": 1.2499999999999998,
+          "old_slot_position": 5.0685834705770345,
+          "old_slot_momentum": 0.0,
+          "b_before_q": [
+            8.068583470577034,
+            5.71238898038469,
+            5.0685834705770345
+          ],
+          "b_before_p": [
+            0.7499999999999999,
+            0.7500000000000001,
+            0.0
+          ],
+          "a_head_momentum_before": 1.2500000000000002,
+          "clock_energy_before": 0.84375,
+          "write_gap": -0.15625,
+          "head_after_momentum": -0.4999999999999999,
+          "clock_energy_after": 1.0000000000000002,
+          "copy_error": -1.7763568394002505e-15,
+          "carrier_out_position": 5.0685834705770345,
+          "carrier_out_momentum": 1.2499999999999998,
+          "b_after_positions": [
+            8.068583470577032,
+            5.71238898038469
+          ]
+        }
+      ],
+      "b_internal_separation": 2.356194490192342,
+      "feedback_on_a_relative_to_free_return": 0.5000000000000002
+    },
+    {
+      "sign": -1,
+      "initial_energy": 5.15625,
+      "initial_momentum": 4.0,
+      "max_energy_error": 0.0,
+      "max_momentum_error": 0.0,
+      "events": [
+        {
+          "time": 0.0,
+          "site": "A",
+          "head_before": 0.0,
+          "carrier_in_position": -2.0,
+          "carrier_in_momentum": -0.25,
+          "old_slot_position": -2.0,
+          "old_slot_momentum": 1.0,
+          "b_before_q": [
+            1.0,
+            5.0685834705770345,
+            3.141592653589793
+          ],
+          "b_before_p": [
+            1.5,
+            0.0,
+            0.5
+          ],
+          "a_head_momentum_before": 1.0,
+          "clock_energy_before": 2.0,
+          "write_gap": 0.53125,
+          "head_after_momentum": 1.25,
+          "clock_energy_after": 1.46875,
+          "copy_error": 0.0,
+          "carrier_out_position": -2.0,
+          "carrier_out_momentum": 0.75,
+          "b_after_positions": [
+            5.0685834705770345,
+            3.141592653589793
+          ]
+        },
+        {
+          "time": 3.141592653589793,
+          "site": "B",
+          "head_before": 5.71238898038469,
+          "carrier_in_position": 3.141592653589793,
+          "carrier_in_momentum": 1.25,
+          "old_slot_position": 3.141592653589793,
+          "old_slot_momentum": 0.5,
+          "b_before_q": [
+            5.71238898038469,
+            5.0685834705770345,
+            3.141592653589793
+          ],
+          "b_before_p": [
+            1.5,
+            0.0,
+            0.5
+          ],
+          "a_head_momentum_before": 0.7499999999999999,
+          "clock_energy_before": 0.5,
+          "write_gap": -0.34375,
+          "head_after_momentum": 0.25,
+          "clock_energy_after": 0.84375,
+          "copy_error": 0.0,
+          "carrier_out_position": 3.141592653589793,
+          "carrier_out_momentum": 1.75,
+          "b_after_positions": [
+            5.71238898038469,
+            5.0685834705770345
+          ]
+        },
+        {
+          "time": 6.283185307179586,
+          "site": "B",
+          "head_before": 6.497787143782138,
+          "carrier_in_position": 5.0685834705770345,
+          "carrier_in_momentum": 0.7499999999999999,
+          "old_slot_position": 5.0685834705770345,
+          "old_slot_momentum": 0.0,
+          "b_before_q": [
+            6.497787143782138,
+            5.71238898038469,
+            5.0685834705770345
+          ],
+          "b_before_p": [
+            0.25,
+            1.25,
+            0.0
+          ],
+          "a_head_momentum_before": 1.75,
+          "clock_energy_before": 0.84375,
+          "write_gap": 0.09375,
+          "head_after_momentum": -0.4999999999999999,
+          "clock_energy_after": 0.7499999999999999,
+          "copy_error": 0.0,
+          "carrier_out_position": 5.0685834705770345,
+          "carrier_out_momentum": 0.7499999999999999,
+          "b_after_positions": [
+            6.497787143782138,
+            5.71238898038469
+          ]
+        }
+      ],
+      "b_internal_separation": 0.7853981633974483,
+      "feedback_on_a_relative_to_free_return": 0.5
+    }
+  ],
+  "outcome": "balanced-reference-two-b-writes"
+}

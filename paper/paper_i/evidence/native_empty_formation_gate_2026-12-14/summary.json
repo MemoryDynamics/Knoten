@@ -1,0 +1,187 @@
+{
+  "base": "9ce9dbf6f387a34b7251ebe984fcaa89bf33b3ef",
+  "head": "4823ba6615061ff24114f26501d961d00ba49cec",
+  "numpy": "2.3.5",
+  "seeds": [
+    [
+      403000,
+      403001,
+      403002,
+      403003
+    ],
+    [
+      607000,
+      607001,
+      607002,
+      607003
+    ]
+  ],
+  "epsilon": 6.680785963615917e-06,
+  "steps": 12000,
+  "dwell_start": 9000,
+  "stride": 10,
+  "horizon": 2400,
+  "radius": 0.9448058117057436,
+  "theta": 0.007906661462435524,
+  "prepared": [
+    [
+      {
+        "maximum_d0_over_r": [
+          0.0002056730035769796,
+          1.1134747136665941
+        ],
+        "signed_rate": 0.007906807899124913,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.00017166073913878535,
+          1.1134549858241585
+        ],
+        "signed_rate": 0.00790598447561822,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.00017821682577780397,
+          1.1134629200083388
+        ],
+        "signed_rate": 0.00790798985563354,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.0002444364797687815,
+          1.1134696531773387
+        ],
+        "signed_rate": 0.007905852395342684,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      }
+    ],
+    [
+      {
+        "maximum_d0_over_r": [
+          0.0001825275335472229,
+          1.1134734941139814
+        ],
+        "signed_rate": 0.007906758025499661,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.00016464392145693784,
+          1.1134631640099066
+        ],
+        "signed_rate": 0.00790675266436079,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.00019802226203583835,
+          1.1134701182269209
+        ],
+        "signed_rate": 0.00790636329975481,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.00018512368680523758,
+          1.1134673349410793
+        ],
+        "signed_rate": 0.007907048834688457,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      }
+    ]
+  ],
+  "empty": [
+    [
+      {
+        "maximum_d0_over_r": [
+          1.1134840750937254,
+          0.0001966059030597827
+        ],
+        "signed_rate": -0.007906696940062715,
+        "nonzero_edges": true,
+        "accepted_sign": -1
+      },
+      {
+        "maximum_d0_over_r": [
+          1.1134750753294604,
+          0.0001808091741536364
+        ],
+        "signed_rate": -0.007906530512988407,
+        "nonzero_edges": true,
+        "accepted_sign": -1
+      },
+      {
+        "maximum_d0_over_r": [
+          1.1134690850357476,
+          0.00021379795021549857
+        ],
+        "signed_rate": -0.00790621962893099,
+        "nonzero_edges": true,
+        "accepted_sign": -1
+      },
+      {
+        "maximum_d0_over_r": [
+          1.113479914538507,
+          0.00021892785929654855
+        ],
+        "signed_rate": -0.007907028261155975,
+        "nonzero_edges": true,
+        "accepted_sign": -1
+      }
+    ],
+    [
+      {
+        "maximum_d0_over_r": [
+          0.00018867120792277723,
+          1.1134590411196985
+        ],
+        "signed_rate": 0.007906646087030178,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          1.1135007976567828,
+          0.00019924787325038048
+        ],
+        "signed_rate": -0.007906565186592432,
+        "nonzero_edges": true,
+        "accepted_sign": -1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.00018080450867914477,
+          1.1134603482395378
+        ],
+        "signed_rate": 0.007906628016861405,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      },
+      {
+        "maximum_d0_over_r": [
+          0.0002279298981235639,
+          1.1134647215480444
+        ],
+        "signed_rate": 0.00790728125161901,
+        "nonzero_edges": true,
+        "accepted_sign": 1
+      }
+    ]
+  ],
+  "outcome": "pass",
+  "empty_hits": [
+    4,
+    4
+  ]
+}

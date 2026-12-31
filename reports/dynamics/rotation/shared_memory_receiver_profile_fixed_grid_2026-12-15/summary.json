@@ -1,0 +1,124 @@
+{
+  "head": "346dc93f807ae649d2e83d7f7ef048a2cb6795a9",
+  "base": "4cd79a39821a08fcd0ff750e1bf129162ae99100",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "nu": 0.17500000000000507,
+  "z": 0.4886851814120863,
+  "instant_alpha": 1.9557422621970488,
+  "profiles": {
+    "memory": {
+      "coarse": {
+        "nodes": 4776,
+        "extent": 64.09048743003828,
+        "normalized_center": 0.8796938551292189,
+        "normalized_tail": 2.6018293708589865e-06,
+        "virial_error": 4.970775490765503e-11,
+        "ode_residual": 9.91203341627056e-09,
+        "norm_u_sq": 305078.04774045554,
+        "norm_F_sq": 493277.3292236738,
+        "charge": 1532219.899203315,
+        "slope": -11493489601.60706,
+        "tangent_intervals": 32000,
+        "tangent_residual": 3.4924596548080444e-10
+      },
+      "fine": {
+        "nodes": 9655,
+        "extent": 78.09048743003828,
+        "normalized_center": 0.8796938551292189,
+        "normalized_tail": 6.109088459194947e-09,
+        "virial_error": 1.2110957304146078e-13,
+        "ode_residual": 2.8606028656952276e-10,
+        "norm_u_sq": 305078.046339375,
+        "norm_F_sq": 493277.326901304,
+        "charge": 1532219.8920141957,
+        "slope": -11493548809.237791,
+        "tangent_intervals": 64000,
+        "tangent_residual": 1.0186340659856796e-09
+      },
+      "stencil_minus": {
+        "nodes": 10243,
+        "extent": 78.15330633044127,
+        "normalized_center": 0.8796703560334381,
+        "normalized_tail": 6.1084912403127425e-09,
+        "virial_error": 9.461581616450934e-15,
+        "ode_residual": 2.6653468321313767e-10,
+        "norm_u_sq": 306711.36176123295,
+        "norm_F_sq": 495938.53517136665,
+        "charge": 1540470.599435507
+      },
+      "stencil_plus": {
+        "nodes": 8486,
+        "extent": 78.02790040906854,
+        "normalized_center": 0.8797173483384648,
+        "normalized_tail": 6.109692500064268e-09,
+        "virial_error": 5.012798649563424e-13,
+        "ode_residual": 2.2541737365600056e-09,
+        "norm_u_sq": 303456.52744952106,
+        "norm_F_sq": 490635.40833608765,
+        "charge": 1524028.9366888006
+      },
+      "stencil_slope": -11493712262.131927,
+      "domain_refinement_error": 5.151379414162776e-06,
+      "stencil_error": 1.4221070652251612e-05,
+      "slope_over_charge": -7501.2397823192505
+    },
+    "instant": {
+      "coarse": {
+        "nodes": 4776,
+        "extent": 64.09048743003828,
+        "normalized_center": 0.8796938551292189,
+        "normalized_tail": 2.6018293708589865e-06,
+        "virial_error": 4.970775490765503e-11,
+        "ode_residual": 9.91203341627056e-09,
+        "norm_u_sq": 305078.04774045554,
+        "norm_F_sq": 493277.3292236738,
+        "charge": 887667.6144344063,
+        "slope": -3853385140.6704006,
+        "tangent_intervals": 32000,
+        "tangent_residual": 2.0372681319713593e-10
+      },
+      "fine": {
+        "nodes": 9655,
+        "extent": 78.09048743003828,
+        "normalized_center": 0.8796938551292189,
+        "normalized_tail": 6.109088459194947e-09,
+        "virial_error": 1.2110957304146078e-13,
+        "ode_residual": 2.8606028656952276e-10,
+        "norm_u_sq": 305078.046339375,
+        "norm_F_sq": 493277.326901304,
+        "charge": 887667.6102798653,
+        "slope": -3853404953.7573853,
+        "tangent_intervals": 64000,
+        "tangent_residual": 1.1641532182693481e-10
+      },
+      "stencil_minus": {
+        "nodes": 10054,
+        "extent": 78.12684878894765,
+        "normalized_center": 0.8796802433035996,
+        "normalized_tail": 6.1087416698037526e-09,
+        "virial_error": 1.328787813997537e-13,
+        "ode_residual": 2.6629687344126296e-10,
+        "norm_u_sq": 306021.9186862267,
+        "norm_F_sq": 494815.55312541284,
+        "charge": 890429.557430042
+      },
+      "stencil_plus": {
+        "nodes": 9111,
+        "extent": 78.05420378370415,
+        "normalized_center": 0.8797074650162443,
+        "normalized_tail": 6.109437536286915e-09,
+        "virial_error": 9.439773624668217e-15,
+        "ode_residual": 7.453209160956931e-10,
+        "norm_u_sq": 304138.12482833525,
+        "norm_F_sq": 491745.563297147,
+        "charge": 884917.2549341944
+      },
+      "stencil_slope": -3853431356.983338,
+      "domain_refinement_error": 5.1417090138203665e-06,
+      "stencil_error": 6.8518739550858545e-06,
+      "slope_over_charge": -4341.044901415832
+    }
+  },
+  "outcome": "both-negative-slope"
+}

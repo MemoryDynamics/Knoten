@@ -1,0 +1,20 @@
+{
+  "head": "275e64118a2ee544e3eb094f554124bca7e50df6",
+  "base": "9ce9dbf6f387a34b7251ebe984fcaa89bf33b3ef",
+  "numpy": "2.3.5",
+  "split_fraction": 0.0625,
+  "sites": [
+    0.0,
+    1.503582145945719,
+    0.0,
+    1.3266901287756345
+  ],
+  "q": 0.3717360948255757,
+  "eta": 11.699926508349497,
+  "max_native_write_error": 2.220446049250313e-16,
+  "max_off_block_error": 0.0,
+  "max_transverse_neutral_error": 2.56660470654424e-10,
+  "formula_transverse_return": 1.0317854887740736,
+  "native_transverse_return": 1.0317854885071935,
+  "outcome": "one-sided-branch-pass"
+}

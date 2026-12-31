@@ -1,0 +1,109 @@
+{
+  "head": "862c587bf55f74c71207ec3f8ee164234a9db97c",
+  "nodes": 384,
+  "step": "1/3",
+  "tail": "1/67108864",
+  "interval_backend": "mpmath.iv 1.3.0",
+  "dps": 50,
+  "scale": 1000000000000,
+  "windows": {
+    "prefront": {
+      "live": {
+        "partial": [
+          13,
+          14
+        ],
+        "enclosed": [
+          -14889,
+          14915
+        ]
+      },
+      "replay": {
+        "partial": [
+          13,
+          14
+        ],
+        "enclosed": [
+          -14889,
+          14915
+        ]
+      },
+      "pivot": {
+        "partial": [
+          13,
+          14
+        ],
+        "enclosed": [
+          -14889,
+          14915
+        ]
+      }
+    },
+    "rate_1": {
+      "live": {
+        "partial": [
+          756454846,
+          756454847
+        ],
+        "enclosed": [
+          756439945,
+          756469748
+        ]
+      },
+      "replay": {
+        "partial": [
+          587290645,
+          587290646
+        ],
+        "enclosed": [
+          587275744,
+          587305547
+        ]
+      },
+      "pivot": {
+        "partial": [
+          708617920,
+          708617921
+        ],
+        "enclosed": [
+          708603019,
+          708632823
+        ]
+      }
+    },
+    "rate_2": {
+      "live": {
+        "partial": [
+          187274411,
+          187274412
+        ],
+        "enclosed": [
+          187259510,
+          187289313
+        ]
+      },
+      "replay": {
+        "partial": [
+          174703225,
+          174703226
+        ],
+        "enclosed": [
+          174688324,
+          174718127
+        ]
+      },
+      "pivot": {
+        "partial": [
+          199218259,
+          199218260
+        ],
+        "enclosed": [
+          199203358,
+          199233162
+        ]
+      }
+    }
+  },
+  "outcome": "spatial-feedback-separated",
+  "secondary": "constant-term-excluded"
+}

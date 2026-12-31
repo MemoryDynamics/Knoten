@@ -1,0 +1,282 @@
+{
+  "head": "050b2954f445ecbb4c56ad9086a8e616a025c672",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "archive_hashes": {
+    "summary.json": "bbdb1f59a880187ef8d3cb28478ffa5803e68caddbef050ff10337b969590db9",
+    "radial_profile.npz": "aa429982d743734281d04dbe94f346da638a384a2e7366813ab75125b0b49ed2"
+  },
+  "z": 0.4886851814120863,
+  "cases": {
+    "low_memory": {
+      "lab_frequencies": [
+        0.7875,
+        0.6106204260178539
+      ],
+      "refinement_error": 0.0,
+      "coarse": {
+        "radius": 120.0,
+        "steps": 6000,
+        "open": [
+          true,
+          false
+        ],
+        "k_or_decay": [
+          0.8676506821246665,
+          0.7298008319407202
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          1.0000000000000004,
+          0.0
+        ],
+        "flux_defect": 4.440892098500626e-16,
+        "linear_residual": 1.956477801784459e-15,
+        "boundary_mixing": 1.3948023129684777e-13
+      },
+      "fine": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          false
+        ],
+        "k_or_decay": [
+          0.8676506821243597,
+          0.7298008319407374
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          1.0000000000000073,
+          0.0
+        ],
+        "flux_defect": 7.327471962526033e-15,
+        "linear_residual": 8.15503540423801e-15,
+        "boundary_mixing": 7.084250751585668e-16
+      },
+      "vacuum": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          false
+        ],
+        "k_or_decay": [
+          0.8676506821243597,
+          0.7298008319407372
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          0.9999999999999976,
+          0.0
+        ],
+        "flux_defect": 2.4424906541753444e-15,
+        "linear_residual": 1.4718712988968655e-14,
+        "boundary_mixing": 8.094997578660266e-18
+      }
+    },
+    "low_instant": {
+      "lab_frequencies": [
+        0.7875,
+        0.6106204260178539
+      ],
+      "refinement_error": 0.0,
+      "coarse": {
+        "radius": 120.0,
+        "steps": 6000,
+        "open": [
+          true,
+          false
+        ],
+        "k_or_decay": [
+          0.577080615937639,
+          0.630816856795412
+        ],
+        "incident_energy_per_solid_angle": 0.9999999999999998,
+        "outgoing_flux_fractions": [
+          0.9999999999999942,
+          0.0
+        ],
+        "flux_defect": 5.773159728050814e-15,
+        "linear_residual": 5.4094777465286445e-15,
+        "boundary_mixing": 1.0412643442366162e-13
+      },
+      "fine": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          false
+        ],
+        "k_or_decay": [
+          0.5770806159373563,
+          0.6308168567954835
+        ],
+        "incident_energy_per_solid_angle": 1.0000000000000002,
+        "outgoing_flux_fractions": [
+          1.0000000000000042,
+          0.0
+        ],
+        "flux_defect": 4.218847493575595e-15,
+        "linear_residual": 1.0476481796318696e-14,
+        "boundary_mixing": 4.69913014588397e-16
+      },
+      "vacuum": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          false
+        ],
+        "k_or_decay": [
+          0.5770806159373563,
+          0.6308168567954834
+        ],
+        "incident_energy_per_solid_angle": 1.0000000000000002,
+        "outgoing_flux_fractions": [
+          1.0000000000000004,
+          0.0
+        ],
+        "flux_defect": 4.440892098500626e-16,
+        "linear_residual": 1.5039720609810348e-14,
+        "boundary_mixing": 2.890132078523744e-18
+      }
+    },
+    "high_memory": {
+      "lab_frequencies": [
+        2.225,
+        -0.8268795739821462
+      ],
+      "refinement_error": 3.908234862371059e-11,
+      "coarse": {
+        "radius": 120.0,
+        "steps": 6000,
+        "open": [
+          true,
+          true
+        ],
+        "k_or_decay": [
+          1.4823968747885707,
+          1.1599928903872523
+        ],
+        "incident_energy_per_solid_angle": 0.9999999999999999,
+        "outgoing_flux_fractions": [
+          0.9999999174130617,
+          8.25869389120005e-08
+        ],
+        "flux_defect": 6.661338147750939e-16,
+        "linear_residual": 5.37344516133094e-16,
+        "boundary_mixing": 2.194778567352573e-14
+      },
+      "fine": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          true
+        ],
+        "k_or_decay": [
+          1.482396874788867,
+          1.1599928903869117
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          0.9999999174521432,
+          8.254785656337679e-08
+        ],
+        "flux_defect": 2.220446049250313e-16,
+        "linear_residual": 4.594575700879764e-15,
+        "boundary_mixing": 5.880430209186063e-16
+      },
+      "vacuum": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          true
+        ],
+        "k_or_decay": [
+          1.4823968747888672,
+          1.159992890386912
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          1.0000000000000024,
+          9.511780938866077e-34
+        ],
+        "flux_defect": 2.4424906541753444e-15,
+        "linear_residual": 3.286191316410886e-15,
+        "boundary_mixing": 7.445699909717194e-17
+      }
+    },
+    "high_instant": {
+      "lab_frequencies": [
+        2.225,
+        -0.8268795739821462
+      ],
+      "refinement_error": 2.1392025132223115e-18,
+      "coarse": {
+        "radius": 120.0,
+        "steps": 6000,
+        "open": [
+          true,
+          true
+        ],
+        "k_or_decay": [
+          3.6239166017989057,
+          0.721754219986749
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          0.9999999999999777,
+          2.4064783449195143e-14
+        ],
+        "flux_defect": 1.7763568394002505e-15,
+        "linear_residual": 6.451007226652238e-15,
+        "boundary_mixing": 1.2150132837950746e-12
+      },
+      "fine": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          true
+        ],
+        "k_or_decay": [
+          3.6239166017982902,
+          0.7217542199864814
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          0.9999999999999766,
+          2.4066922651708366e-14
+        ],
+        "flux_defect": 6.661338147750939e-16,
+        "linear_residual": 4.4661472488073795e-15,
+        "boundary_mixing": 2.642946082618256e-15
+      },
+      "vacuum": {
+        "radius": 136.0,
+        "steps": 12000,
+        "open": [
+          true,
+          true
+        ],
+        "k_or_decay": [
+          3.62391660179829,
+          0.7217542199864804
+        ],
+        "incident_energy_per_solid_angle": 1.0,
+        "outgoing_flux_fractions": [
+          1.0000000000000007,
+          5.454876501893821e-33
+        ],
+        "flux_defect": 6.661338147750939e-16,
+        "linear_residual": 1.5107296320972362e-14,
+        "boundary_mixing": 2.9944329572414353e-16
+      }
+    }
+  },
+  "high_conversion_difference": 8.254783249645414e-08,
+  "outcome": "no-resolved-model-contrast"
+}

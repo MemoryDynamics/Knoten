@@ -1,0 +1,72 @@
+{
+  "head": "0a2d5c7f340b0f65605a129e1e1a192bff78926f",
+  "low_band": {
+    "incident": {
+      "signed_frequency_bounds": [
+        "31/40",
+        "4/5"
+      ],
+      "squared_bounds": [
+        "961/1600",
+        "16/25"
+      ],
+      "memory": "open",
+      "instant": "open"
+    },
+    "partner": {
+      "signed_frequency_bounds": [
+        "1/2",
+        "129/200"
+      ],
+      "squared_bounds": [
+        "1/4",
+        "16641/40000"
+      ],
+      "memory": "closed",
+      "instant": "closed"
+    }
+  },
+  "high_band": {
+    "incident": {
+      "signed_frequency_bounds": [
+        "11/5",
+        "9/4"
+      ],
+      "squared_bounds": [
+        "121/25",
+        "81/16"
+      ],
+      "memory": "open",
+      "instant": "open"
+    },
+    "partner": {
+      "signed_frequency_bounds": [
+        "-19/20",
+        "-39/50"
+      ],
+      "squared_bounds": [
+        "1521/2500",
+        "361/400"
+      ],
+      "memory": "open",
+      "instant": "open"
+    }
+  },
+  "instant_gap_sq_bounds": [
+    "1/2",
+    "6/11"
+  ],
+  "algebraic_balance_control": {
+    "frequencies": [
+      "11/5",
+      "-4/5"
+    ],
+    "outward_charge_by_channel": [
+      "-1/5",
+      "-1/5"
+    ],
+    "deposit_q": "2/5",
+    "deposit_e": "7/25"
+  },
+  "outcome": "sideband-bounds-pass"
+}

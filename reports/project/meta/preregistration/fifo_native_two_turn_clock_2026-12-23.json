@@ -1,0 +1,189 @@
+{
+  "head": "8fabb78a085c7cd3cd47d595b6ae8c5f06511f04",
+  "loop_writes": 795,
+  "transfer_writes": 254,
+  "period": 2098,
+  "horizon": 2400,
+  "noise_std": 6.680785963615917e-06,
+  "tube_radius": 0.0074671377911553795,
+  "single_circle": {
+    "start": 198,
+    "end": 397,
+    "displacement": [
+      -0.9497885537710211,
+      -0.9422907621365739
+    ],
+    "native_drift": [
+      -0.9497885537710224,
+      -0.9422907621365724
+    ],
+    "frozen_residual": 2.0471501066083613e-15,
+    "tube_allowance": 0.24658392976181007,
+    "necessary_noise_sd": 0.0,
+    "log10_tube_probability_upper": 0.0,
+    "max_native_read_disagreement": 2.4098300013559333e-16
+  },
+  "cases": [
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "inner_arc_a": {
+        "start": 198,
+        "end": 397,
+        "displacement": [
+          -0.9503987698685439,
+          -0.9410556446750739
+        ],
+        "native_drift": [
+          0.3912150515656525,
+          -0.9593172209763254
+        ],
+        "frozen_residual": 1.3417381007604554,
+        "tube_allowance": 0.22788069790571625,
+        "necessary_noise_sd": 11818.85757519109,
+        "log10_tube_probability_upper": -30332302.46309802,
+        "max_native_read_disagreement": 4.047116863551018e-16
+      },
+      "inner_arc_b": {
+        "start": 1247,
+        "end": 1446,
+        "displacement": [
+          0.9503987698685439,
+          0.9410556446750739
+        ],
+        "native_drift": [
+          -0.3912150515656525,
+          0.9593172209763254
+        ],
+        "frozen_residual": 1.3417381007604554,
+        "tube_allowance": 0.22788069790571625,
+        "necessary_noise_sd": 11818.85757519109,
+        "log10_tube_probability_upper": -30332302.46309802,
+        "max_native_read_disagreement": 4.047116863551018e-16
+      }
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "inner_arc_a": {
+        "start": 198,
+        "end": 397,
+        "displacement": [
+          -0.9503987698685439,
+          -0.9410556446750739
+        ],
+        "native_drift": [
+          0.3560075984318196,
+          -1.0770707007407467
+        ],
+        "frozen_residual": 1.3134678125528212,
+        "tube_allowance": 0.2277032382183784,
+        "necessary_noise_sd": 11520.771717598645,
+        "log10_tube_probability_upper": -28821562.754522484,
+        "max_native_read_disagreement": 3.3626890001440513e-16
+      },
+      "inner_arc_b": {
+        "start": 1247,
+        "end": 1446,
+        "displacement": [
+          0.9503987698685439,
+          -0.9410556446750739
+        ],
+        "native_drift": [
+          -0.3560075984318196,
+          -1.0770707007407467
+        ],
+        "frozen_residual": 1.3134678125528212,
+        "tube_allowance": 0.2277032382183784,
+        "necessary_noise_sd": 11520.771717598645,
+        "log10_tube_probability_upper": -28821562.754522484,
+        "max_native_read_disagreement": 3.3626890001440513e-16
+      }
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "inner_arc_a": {
+        "start": 198,
+        "end": 397,
+        "displacement": [
+          -0.9503987698685439,
+          0.9410556446750739
+        ],
+        "native_drift": [
+          0.3560075984318196,
+          1.0770707007407467
+        ],
+        "frozen_residual": 1.3134678125528212,
+        "tube_allowance": 0.2277032382183784,
+        "necessary_noise_sd": 11520.771717598645,
+        "log10_tube_probability_upper": -28821562.754522484,
+        "max_native_read_disagreement": 3.3626890001440513e-16
+      },
+      "inner_arc_b": {
+        "start": 1247,
+        "end": 1446,
+        "displacement": [
+          0.9503987698685439,
+          0.9410556446750739
+        ],
+        "native_drift": [
+          -0.3560075984318196,
+          1.0770707007407467
+        ],
+        "frozen_residual": 1.3134678125528212,
+        "tube_allowance": 0.2277032382183784,
+        "necessary_noise_sd": 11520.771717598645,
+        "log10_tube_probability_upper": -28821562.754522484,
+        "max_native_read_disagreement": 3.3626890001440513e-16
+      }
+    },
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "inner_arc_a": {
+        "start": 198,
+        "end": 397,
+        "displacement": [
+          -0.9503987698685439,
+          0.9410556446750739
+        ],
+        "native_drift": [
+          0.3912150515656525,
+          0.9593172209763254
+        ],
+        "frozen_residual": 1.3417381007604554,
+        "tube_allowance": 0.22788069790571625,
+        "necessary_noise_sd": 11818.85757519109,
+        "log10_tube_probability_upper": -30332302.46309802,
+        "max_native_read_disagreement": 4.047116863551018e-16
+      },
+      "inner_arc_b": {
+        "start": 1247,
+        "end": 1446,
+        "displacement": [
+          0.9503987698685439,
+          -0.9410556446750739
+        ],
+        "native_drift": [
+          -0.3912150515656525,
+          -0.9593172209763254
+        ],
+        "frozen_residual": 1.3417381007604554,
+        "tube_allowance": 0.22788069790571625,
+        "necessary_noise_sd": 11818.85757519109,
+        "log10_tube_probability_upper": -30332302.46309802,
+        "max_native_read_disagreement": 4.047116863551018e-16
+      }
+    }
+  ],
+  "outcome": "fixed-clock-tube-excluded-at-eight-sigma"
+}
