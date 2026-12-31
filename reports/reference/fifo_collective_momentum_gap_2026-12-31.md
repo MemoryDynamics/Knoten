@@ -234,6 +234,8 @@ nicht derselbe Stromverlauf entstehen.
 
 [Algebraische Tests](../../tests/test_fifo_collective_momentum_gap.py)
 kontrollieren den Impulsfluss, das Profil und die Konstanten.
-Die Schranke ist analytisch. Eine unabhaengige native Kontrolle
-mit endlich vielen 3D-Schreibern und vorab festgelegtem Abstand
-zur Schranke steht aus.
+Der nachfolgende [3D-Abgleich](../project/meta/preregistration/fifo_transverse_momentum_2026-12-31.md#ergebnis-des-registrierten-aufrufs)
+prueft den endlichen Ausdruck an 1850 Koepfen mit und ohne
+Gegenstroeme. Er bestaetigt die Richtung des Transportbeitrags
+am festgelegten Raster. Die Aussage fuer beliebige beschraenkte
+Geschwindigkeiten und die Grenzaussage bleiben analytisch.

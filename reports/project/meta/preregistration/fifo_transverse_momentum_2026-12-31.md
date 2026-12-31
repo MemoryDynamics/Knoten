@@ -96,3 +96,41 @@ ein CPU-Thread, hoechstens 120 Sekunden, genau ein synchrones
 Update je Arm (3700 Kopfupdates), keine Parametersuche oder
 Wiederholung. JSON und NPY mit Achsen Ruhe/bewegt, Kopf,
 Alter 0/1/2/neuer Ort, drei Koordinaten.
+
+## Ergebnis des registrierten Aufrufs
+
+**separated**, ein regulaerer Aufruf auf
+[d9b19ae](https://github.com/MemoryDynamics/Knoten/commit/d9b19ae76642de9e824ff63e24723e08879e5d24).
+Beide Arme beginnen auf denselben 925 effektiven Orten mit je
+zwei Koepfen und lokalem mittlerem Strom null.
+
+| Arm | Rate $D$ | Transport $T$ | Kraft $F$ |
+|---|---:|---:|---:|
+| Ruhe | -0.003715730 | 0 | -0.003715730 |
+| Gegenstroeme | -0.002132120 | +0.001583610 | -0.003715730 |
+
+Der kalt aus eindimensionalen Produktsummen vorhergesagte
+Kraftwert ist $-0.0037157297461$, die Abweichung im Ruhearm
+kleiner als $3\cdot10^{-13}$. Bei Gegenstroemen ist $T$ relativ
+um $3.35\cdot10^{-6}$ kleiner als die Vorhersage $0.001583615$.
+Die Kraft aendert sich dagegen absolut um weniger als $8\cdot10^{-11}$.
+Die Bewegung macht den Zug **schwaecher**, nicht staerker.
+
+Der endliche Rasterwert $D_3=0.04131022$ liefert $A=0.01023670$.
+Auch mit dem groesseren Altersrest $0.00047418$ bleibt die
+Schranke unter $Q/2=0.01448167$. Die gemessenen Raten respektieren
+also die Schranke mit Abstand. Der Wert $Q$ kommt aus der glatten
+Wellenreferenz, **nicht** aus den Rasterdaten. Das Raster hat
+einen groesseren Ueberlapp als der stetige Grenzwert $9/521$.
+Der Lauf ist keine Messung der Konvergenz in der Kopfzahl.
+
+[Kennzahlen](fifo_transverse_momentum_2026-12-31.json),
+[alle Speicher und neuen Orte](fifo_transverse_momentum_2026-12-31.npy)
+und [Archivpruefung](../../../../tests/test_fifo_transverse_momentum_archive.py)
+mit unabhaengigen Summen fuer die 3700 Updates, die Quantile,
+die Transportrate und die endliche Anziehungsgrenze.
+
+**Gelernt:** Die zusaetzliche Geschwindigkeitsstreuung liefert
+das falsche Vorzeichen, deshalb muss eine alternative Auslese
+eine vom Kopftransport verschiedene, endliche Impulswirkung
+aus den vorhandenen Speicherzustaenden begruenden.

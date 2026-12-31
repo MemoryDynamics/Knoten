@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Zehn Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **1/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -438,9 +438,21 @@ abgeschlossen. Bei gleicher projizierter Geschwindigkeitsverteilung
 erklaert der korrigierte Startort den fuehrenden Kontrast. Der
 normierte maximale Fehler schrumpft von 4.61 auf 1.16 Prozent.
 
-**Naechster Pruefpunkt, kein Lauf:** Kann eine beliebige klassische
-Geschwindigkeitsstreuung mit dem vorliegenden Kern den Impulstransfer
-des gemeinsamen Schroedinger-Poisson-Vergleichs wiedergeben?
+**[Gate REF-FLUX-01](../../reports/project/meta/preregistration/fifo_transverse_momentum_2026-12-31.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Bei 1850 Koepfen machen Gegenstroeme den Zug
+schwaecher. Die [analytische Grenze](../../reports/reference/fifo_collective_momentum_gap_2026-12-31.md)
+schliesst fuer die gepruefte langsame Auslese einen universellen
+Schroedinger-Poisson-Abschluss aus. Kein allgemeiner Ausschluss
+anderer Gedaechtnis- oder Feldzustaende.
+
+**Naechster Pruefpunkt, kein Lauf:** Kann ein Strom aus den
+vorhandenen Altersmarken auf einem festen langsamen Zeitintervall
+eine vom korrigierten Kopfstrom verschiedene, endliche Wirkung
+tragen? Zuerst beschraenkte, auf gleichfoermigen Geschichten
+korrekt normierte Auslesen gegen blosses Umgewichten der
+Speicherplaetze abgrenzen. Nur einen Kandidaten weiterverfolgen,
+wenn seine eigene Bilanz das fehlende Vorzeichen und die Groesse
+der Luecke erklaeren kann.
 Die dichte Mittelung ist eine Referenzannahme und keine Herleitung
 aus einer einzigen Spur.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
