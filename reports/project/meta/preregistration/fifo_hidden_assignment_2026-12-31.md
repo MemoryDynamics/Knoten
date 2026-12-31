@@ -120,3 +120,115 @@ Ein CPU-Thread, ein Aufruf, maximal 45 Sekunden, 5120 aktive
 Kopfupdates, keine Suche oder Wiederholung. NPY mit Achsen
 CC/FF/FC/CF, Zeit einschliesslich Anfang, A/links minus/links
 plus/rechts minus/rechts plus, x/y. JSON mit Prognose und Messungen.
+
+## Ergebnis des registrierten Aufrufs
+
+**retained**, ein Aufruf auf
+[716e0d8](https://github.com/MemoryDynamics/Knoten/commit/716e0d8f1315b25e8be316638a2eebb557d08679).
+Streuung der ersten A-Position unter $4.77\cdot10^{-22}$ je
+Komponente, maximale horizontale Nullabweichung unter
+$6.80\cdot10^{-19}$ und Spiegelfehler unter $2.44\cdot10^{-18}$.
+
+| Groesse | FC | CF |
+|---|---:|---:|
+| x-Ort nach zwei Schritten | $+9.56036\cdot10^{-13}$ | $-9.56036\cdot10^{-13}$ |
+| x-Ort nach 256 Schritten | $+0.000641902$ | $-0.000641902$ |
+| horizontale Endgeschwindigkeit in langsamer Zeit | $+0.00254345$ | $-0.00254345$ |
+
+Der skalierte zweite Kontrast ist 0.0041061441 statt der
+fuehrenden 0.0041061697, relativ $-6.22\cdot10^{-6}$ gerundet.
+Eine Schrittweite prueft keine Potenz. Die Endgeschwindigkeiten
+belegen einen Unterschied nach Austausch der Startmarken, keine
+dauerhafte Stabilitaet. [Kennzahlen](fifo_hidden_assignment_2026-12-31.json),
+[alle Positionen](fifo_hidden_assignment_2026-12-31.npy) und
+[unabhaengige Kontrolle](../../../../tests/test_fifo_hidden_assignment_archive.py)
+der Startzuordnung, aller 5120 Updates und der zweiten Antwort
+allein aus den vier neu geschriebenen B-Punkten.
+
+**Gelernt:** Die sichtbare Wolke je Alter ist kein geschlossener
+Zustand dieser Regel, aber eine klassische lokale
+Geschwindigkeitsstreuung unterscheidet die Praeparationen;
+als Naechstes auch diese Information konstant halten.
+
+## Einordnung nach dem Lauf: Was ist verborgen?
+
+Das folgende Argument ist eine **nachtraegliche** Einordnung,
+kein zweites vorregistriertes Messergebnis. Fuer Typ B ist
+$q_2=w_2/\mu_1=3/10$ in der
+[kritischen Altersprojektion](../../../reference/fifo_critical_head_inertia_2026-12-30.md#1-antwort-auf-einen-einzelnen-kraftimpuls).
+Mit $v_{-1}=x_0-x_{-1}$, $v_{-2}=x_{-1}-x_{-2}$ ist daher
+
+$$
+U_{0x}=\frac{v_{-1,x}+0.3v_{-2,x}}{1.3\delta}
+=\begin{cases}
+-p/4 & \text{C},\\
+-p/52 & \text{F}.
+\end{cases}
+$$
+
+Obwohl sogar die letzten Rohschritte uebereinstimmen, ist die
+projizierte Geschwindigkeit verschieden. Auf beiden Seiten
+verschwindet ihr lokaler x-Mittelwert. Die **zweiten Momente**
+sind $1/16$ und $1/2704$, also im Verhaeltnis 169. FC und CF
+haben denselben Gesamtimpuls und dieselbe Gesamtenergie des
+langsamen Vergleichs, aber die beiden Streuungen sitzen an
+verschiedenen Orten. Das entspricht keinem neuen Zufallszug.
+
+**Warum die Projektion auch bei gefalteten Geschichten gilt.**
+Der [langsame Grenzfall](../../../reference/fifo_critical_collective_limit_2026-12-30.md#3-langsame-bewegung-und-reziproke-bilanz)
+war fuer gleichfoermige Starts formuliert. Fuer beliebige
+Anfangsschritte von Norm hoechstens $\delta R_0$ gilt dieselbe
+Abschaetzung fuer die Orte und $U=Z/\delta$, wenn der
+Vergleich bei $V_i(0)=U_{i,0}$ startet. Die Schranke auf die
+Schrittweiten braucht nur die groesste Anfangsschrittweite,
+die Projektion bleibt exakt, der Eigenrest $O(\delta^3)$.
+Auch die beiden Randstuecke der summierten Ortsgleichung sind
+weiterhin zusammen hoechstens $2m\delta R$. Damit liefert
+derselbe Gronwall-Vergleich $O_T(\delta)$ Fehler. Die
+Rohgeschwindigkeit braucht am Anfang nicht nahe $U$ zu sein.
+Fuer $H=3$ ist
+$v_j-v_{j-1}=-q_2(v_{j-1}-v_{j-2})+O(\delta^2)$
+aus der kritischen Schrittrekursion, mit $0\le q_2<1$.
+Die Differenz der Rohschritte ist also
+$O(\delta q_2^{j+1}+\delta^2)$; auf jedem festen Intervall
+positiver langsamer Zeiten klingt die Anfangsabweichung ab.
+
+**Eigenstaendige Prognose der langsamen Gleichung.** Im
+Grenzsystem beginnen alle auf einer Geraden mit gleicher
+y-Geschwindigkeit. Nach Abzug der Translation bleibt die
+Bewegung horizontal. Am Anfang sind die Beschleunigungen
+der beiden B auf jeder Seite gleich und die der Seiten
+entgegengesetzt. A hat Beschleunigung und deren erste
+Zeitableitung null. In der zweiten Ableitung der A-Beschleunigung
+heben sich die Terme proportional zur B-Beschleunigung auf.
+Fuer FC bleibt aus dem Kruemmungsterm
+
+$$
+V_{Ax}(t)=\frac{W_B}{12 B_A} f_0''(1)
+\left(\frac{1}{52^2}-\frac{1}{4^2}\right)t^3+O(t^4),
+\qquad W_B=37/64,\quad B_A=5/4 .
+$$
+
+Der Koeffizient ist positiv (etwa 0.002622). Das zeigt schon
+im klassischen Grenzsystem eine Trennung bei kleinen positiven
+Zeiten. **Keine** Fehlergarantie aus diesem Taylorpolynom bei
+$t=1$. Den Grenzwert bei festem $t$ nicht mit der diskreten
+Prognose fuer den zweiten Schritt verwechseln.
+
+## Gegenprobe fuer die naechste Runde
+
+Sogar die Verteilung von $(X_0,U_0,\mathrm{Typ})$ laesst
+sich bei verschiedener Pfadzuordnung konstant halten.
+Drei B am gleichen Ort: horizontale Abweichungen der alten
+Punkte fuer Alter eins $a=(-3,0,3)d$, fuer Alter zwei
+wahlweise $b=(0,7,-7)d$ oder $b'=(7,-7,0)d$, mit $d$
+proportional zu $\delta$. Beide haben dieselben Altersmengen,
+und $7a+3b$ sowie $7a+3b'$ sind Permutationen von
+$(-21,0,21)d$. Damit stimmen die projizierten Startwolken
+$U_{0x}=-(7a+3b)/(13\delta)$ als Mengen mit Vielfachheiten
+ueberein. Bei identischen uebrigen Koepfen und y-Daten liefert
+das langsame System nach Umnummerierung dieselben Bahnen.
+Die Differenz der Leserorte muss auf festen Zeitintervallen
+hoechstens $O_T(\delta)$ sein. Was ein endliches Gedaechtnis
+zusaetzlich verraet, ist damit noch nicht numerisch bestimmt.
+Kein weiterer Lauf in diesem Gate.

@@ -44,8 +44,8 @@ Claim-Bezug und Aussagekraft pruefen, redundante oder ergebnisblinde
 Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
-Neun Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
+Zehn Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
+Gates kuratiert. Die neue Runde steht bei **0/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -419,9 +419,27 @@ abgeschlossen. Bei 64 B-Quellen sinkt die Streuung der Endantwort
 um den Faktor 7.97, wenn die Startzeichen unabhaengig statt gemeinsam
 sind. Die Belegung ist aus dem ersten Schritt exakt erschliessbar.
 
-**Naechster Pruefpunkt, kein Lauf:** Bei identischen sichtbaren
-Altersverteilungen nur die Zuordnung der Marken zu den einzelnen
-Schreibern aendern. Reicht das gemeinsame Feld fuer die Vorhersage?
+**[Gate REF-ASSIGN-01](../../reports/project/meta/preregistration/fifo_hidden_assignment_2026-12-31.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Gleiche Alterswolken, gleicher erster Leserschritt,
+entgegengesetzte zweite und spaete Antwort. Die Zuordnung alter
+Marken aendert hier die lokale Streuung projizierter Geschwindigkeiten.
+
+### Kuration von Kraft und Mehrquellenfeld
+
+| Gate | Behalten | Streichen |
+|---|---|---|
+| FIFO-INERTIA-01 | Impuls und Arbeit am selben Anschluss vergleichen | Aus freier Bewegung eine absolute Masse ablesen |
+| REF-PAIR-INERTIA-01 | Gegenimpuls und Energie getrennt pruefen | Langsame Bilanz als exakte Erhaltung oder universellen freien Fall deuten |
+| REF-BLOCK-01 | Zahl unabhaengiger Quellen und zeitliche Vorhersagbarkeit trennen | Mehr Kopien ohne neue Korrelationshypothese |
+| REF-ASSIGN-01 | Bei gleichen Ortsfeldern die lokale Geschwindigkeitsverteilung kontrollieren | Verborgene Zuordnung als neue Innovation oder Quantenphase deuten |
+
+**Naechster Pruefpunkt, kein Lauf:** Die
+[Gegenprobe mit drei B-Schreibern](../../reports/project/meta/preregistration/fifo_hidden_assignment_2026-12-31.md#gegenprobe-fuer-die-naechste-runde)
+haelt auch die projizierte Phasenraumverteilung fest. Vor einer
+Ausfuehrung die vorhergesagte Groesse der endlichen Restantwort
+und eine Aufloesungskontrolle festlegen. Erst eine Abweichung
+vom erklaerten klassischen Vergleich koennte dessen Erweiterung
+motivieren. Kein Schluss auf einen Quantenzustand daraus.
 Die dichte Mittelung ist eine Referenzannahme und keine Herleitung
 aus einer einzigen Spur.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)
