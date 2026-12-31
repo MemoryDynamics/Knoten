@@ -186,3 +186,42 @@ ein CPU-Thread, ein Aufruf einschliesslich Referenz, 60 Sekunden,
 JSON mit Referenz und Kennzahlen, NPY mit Bloecken 128, 256, 512:
 Arme I, II und nur bei 512 Kontrolle, Zeit einschliesslich Start,
 Kopf A/B1/B2/B3, Koordinaten x/y.
+
+## Ergebnis des registrierten Aufrufs
+
+**shift**, ein Aufruf auf
+[e7465f6](https://github.com/MemoryDynamics/Knoten/commit/e7465f60a595afd2fc8407913426599b35e7c8d9).
+Die erste Leserantwort unterscheidet sich um hoechstens
+$1.28\cdot10^{-21}$ je Komponente. Vollstaendiges Umnummerieren
+liefert $D=1.28\cdot10^{-15}$ oder weniger. Die unabhaengig
+festgelegte lineare Variation hat $S=3.466900\cdot10^{-5}$.
+
+| $n$ | $n^5[x_{A,2}]$ | $n[x_{A,n/4}]$ | $n[x_{A,n/2}]$ | $n[x_{A,3n/4}]$ | $n[x_{A,n}]$ | $e_n/S$ |
+|---|---:|---:|---:|---:|---:|---:|
+| 128 | 0.000241564 | 9.7801e-8 | 1.7661e-6 | 9.6748e-6 | 3.3071e-5 | 4.609 % |
+| 256 | 0.000241586 | 1.0708e-7 | 1.8484e-6 | 9.9774e-6 | 3.3864e-5 | 2.321 % |
+| 512 | 0.000241585 | 1.1201e-7 | 1.8907e-6 | 1.0131e-5 | 3.4265e-5 | 1.165 % |
+| Prognose | 0.000241592 | 1.1714e-7 | 1.9337e-6 | 1.0287e-5 | 3.4669e-5 | |
+
+Der Fehler bezieht sich auf das **Maximum** der Vorhersage.
+Der punktweise relative Fehler beim ersten Viertel betraegt
+fein noch 4.38 Prozent. Der unskalierte Abstand am Ende sinkt
+von $5.17\cdot10^{-7}$ auf $1.34\cdot10^{-7}$.
+Die fruehe rohe Differenz ist fein nur $1.37\cdot10^{-17}$.
+Eine Neusummation des unterscheidenden ersten B-Writes mit
+60 Dezimalstellen **aus den gespeicherten Orten** bestaetigt
+alle fruehen Kontraste relativ besser als $2.0\cdot10^{-5}$.
+Das gewinnt keine verlorenen Stellen der Orte zurueck; die
+Abweichung vom fruehen Koeffizienten nimmt in den Rohdaten
+nicht durchgehend monoton ab.
+
+[Kennzahlen](fifo_critical_initial_shift_2026-12-31.json),
+[alle Positionen](fifo_critical_initial_shift_2026-12-31.npy)
+und [Archivpruefung](../../../../tests/test_fifo_critical_initial_shift_archive.py)
+einschliesslich der 9216 aktiven Schritte. Kein zweiter Ziellauf.
+
+**Gelernt:** Die Zuordnung von Startortkorrektur und Geschwindigkeit
+erklaert den fuehrenden Rest der beiden Praeparationen klassisch;
+statt weitere $H=3$-Umordnungen zu suchen, die kollektive
+Impulsbilanz mit der benoetigten Quanten- und Gravitationsantwort
+vergleichen.
