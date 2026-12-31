@@ -45,7 +45,7 @@ Folgeversuche streichen und erst dann das naechste Gate waehlen.
 Technische Abbrueche zaehlen dabei nicht als fachliche Abschluesse.
 Bei einem Widerspruch oder Richtungswechsel frueher kuratieren.
 Zehn Zyklen sind mit jeweils **4/4** fachlich abgeschlossenen
-Gates kuratiert. Die neue Runde steht bei **2/4**; derzeit
+Gates kuratiert. Die neue Runde steht bei **3/4**; derzeit
 ist kein neuer Modelllauf geoeffnet.
 
 Der [Autoresearch-Pilot](../../reports/project/meta/preregistration/receiver_balance_autoresearch_pilot_2026-12-15.md#ergebnis-des-piloten)
@@ -445,14 +445,22 @@ schliesst fuer die gepruefte langsame Auslese einen universellen
 Schroedinger-Poisson-Abschluss aus. Kein allgemeiner Ausschluss
 anderer Gedaechtnis- oder Feldzustaende.
 
-**Naechster Pruefpunkt, kein Lauf:** Kann ein Strom aus den
-vorhandenen Altersmarken auf einem festen langsamen Zeitintervall
-eine vom korrigierten Kopfstrom verschiedene, endliche Wirkung
-tragen? Zuerst beschraenkte, auf gleichfoermigen Geschichten
-korrekt normierte Auslesen gegen blosses Umgewichten der
-Speicherplaetze abgrenzen. Nur einen Kandidaten weiterverfolgen,
-wenn seine eigene Bilanz das fehlende Vorzeichen und die Groesse
-der Luecke erklaeren kann.
+**[Gate REF-DENSITY-01](../../reports/project/meta/preregistration/fifo_three_time_density_gate_2026-12-31.md#ergebnis-des-registrierten-aufrufs)**
+abgeschlossen. Drei Dichtewerte genuegen ohne Wahl des Stroms.
+Bei 200 Schreibern erreicht selbst die guenstigste positive
+Altersauslese 10.69 Prozent des Betrags der freien
+Referenzkruemmung. [Gleiche Vervielfachung](../../reports/reference/fifo_three_time_density_2026-12-31.md#5-endliches-beispiel-reicht-beliebig-haeufiges-kopieren)
+schliesst die Luecke bei fester Gesamtlesestaerke nicht.
+
+**Naechster Pruefpunkt, kein Lauf:** Bleibt beim selben
+Kaltstart die Bewegung der Speicherorte auch dann zu klein,
+wenn die Speicherdauer auf der langsamen Zeitskala endlich
+bleibt ($H\delta$ fest statt $H$ fest)? Bei gleicher Gesamtmasse
+der Gewichte und kritischer Eigenkopplung zuerst die Reichweite
+aller Marken direkt abschaetzen, ohne eine kurzzeitige
+Stromprojektion vorauszusetzen. Keine Masken- oder Kopfzahlsuche.
+Nach dem naechsten fachlichen Gate zuerst kuratieren.
+
 Die dichte Mittelung ist eine Referenzannahme und keine Herleitung
 aus einer einzigen Spur.
 [Referenz und nativer Pfad](architecture_decision.md#entscheidung-nach-den-paar-gates)

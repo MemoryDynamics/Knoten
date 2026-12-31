@@ -307,3 +307,6 @@ sind keine nachgewiesenen Elementarteilchen.
 [Rechenkontrollen](../../tests/test_fifo_three_time_density.py)
 pruefen die freie Loesung, die Summenidentitaet und die
 numerischen Obergrenzen.
+Der [registrierte Abgleich](../project/meta/preregistration/fifo_three_time_density_gate_2026-12-31.md#ergebnis-des-registrierten-aufrufs)
+fuer $b=1$ ergibt im guenstigsten Fall $-0.004465055$.
+Die Schranke fuer andere Kopienzahlen bleibt analytisch.

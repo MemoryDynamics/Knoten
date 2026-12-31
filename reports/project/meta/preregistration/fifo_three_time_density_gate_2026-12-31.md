@@ -84,3 +84,47 @@ hoechstens 120 Sekunden, keine Suche oder Wiederholung. JSON
 und NPY mit Achsen Zeit $-2,\ldots,64$, Kopf, Koordinate.
 Die Verallgemeinerungen zu anderen Kopfzahlen und zum
 Kontinuum bleiben analytisch.
+
+## Ergebnis des registrierten Aufrufs
+
+**separated**, einmaliger Lauf auf
+[abda376](https://github.com/MemoryDynamics/Knoten/commit/abda3765d7662ed6aade2cf2b72a90a0cf963d32).
+Kein Nachstellen der Auslese. Alle Werte in festen Modelleinheiten.
+
+| Auslese | $D(0)$ | $D(1/4)$ | $D(1/2)$ | $\mathcal D$ |
+|---|---:|---:|---:|---:|
+| Korrigierter Ort | 0.864374941 | 0.864246892 | 0.863870519 | -0.003973199 |
+| Geometrische Altersgewichte | 0.864374941 | 0.864249758 | 0.863876267 | -0.003972937 |
+| Guenstigste Alterswahl fuer die Kruemmung | 0.864374941 | 0.864260706 | 0.863867405 | -0.004465055 |
+| Freie Welle (analytisch) | 0.864374941 | 0.862854579 | 0.858724724 | -0.041751894 |
+
+Der maximale skalierte Schritt hat Betrag $0.00464928$;
+das Maximum des Betrags geteilt durch die jeweilige Endzeit
+ist $0.0115868<0.060$. Der groesste transversale Ueberlapp
+ist $0.04131042$. Die Anziehungsgrenze $0.01028263$, der
+Altersrest $0.00003431$ und der Ausleseverlust $0.00088654$
+geben zusammen $F=-0.01120347$. Damit gilt
+
+$$
+\mathcal D_{\min}>F>F_*=-0.018772>Q/2=-0.020875947\ldots
+$$
+
+Selbst die guenstigste Wahl erreicht auf dieser Bahn nur
+$10.69$ Prozent des Betrags der Referenzkruemmung. Das ist
+**kein** Anteil an einer hergeleiteten Quantentheorie. Die
+Aussage fuer jede gleiche Kopienzahl beruht auf $F_*$ in
+[Abschnitt 5](../../../reference/fifo_three_time_density_2026-12-31.md#5-endliches-beispiel-reicht-beliebig-haeufiges-kopieren),
+nicht auf einer Extrapolation dieser Prozentzahl. Weder wurden
+andere Kopfzahlen simuliert noch wurde die Kopplung mit der
+Anzahl erhoeht.
+
+[Kennzahlen](fifo_three_time_density_gate_2026-12-31.json),
+[alle Orte](fifo_three_time_density_gate_2026-12-31.npy) und
+[Archivkontrolle](../../../../tests/test_fifo_three_time_density_gate_archive.py)
+mit unabhaengiger Quadratur der Startorte und alterweise
+rekonstruierten 12800 Kopfupdates.
+
+**Gelernt:** Selbst freie Altersgewichte reichen in diesem
+Kaltstart nicht aus; vor weiteren Laeufen ist zu klaeren, ob
+eine auf der Beobachtungszeitskala endliche Speicherdauer
+die Ortswirkung ueberhaupt vergroessern kann.
